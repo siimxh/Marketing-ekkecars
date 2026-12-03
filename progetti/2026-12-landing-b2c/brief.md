@@ -1,0 +1,33 @@
+# Landing B2C – brief
+
+> Stato al 3 dicembre 2026: **quadro deciso** nella sessione di regia. Copy, sezioni e design si decidono nella sessione dedicata.
+
+## Cos'è
+Una landing per il servizio B2C di ekkecars, **alternativa** al nuovo sito che Dafne sta facendo con l'AI (https://ekkecars.nouvest.com/sito). Non è una modifica di quel sito: è una pagina diversa, che Simone fa per migliorarsi e per proporla poi a Loris e Beppe.
+
+**Stato: proposta personale.** Non è commissionata e nessuno l'ha approvata.
+
+## Decisioni (sessione di regia, 03/12/2026)
+
+| Tema | Decisione |
+|-|-|
+| Traffico | Organico e diretto. Racconta ekkecars in generale, non è la destinazione di un'ad specifica |
+| Rapporto con nouvest | Alternativa indipendente. Nouvest resta il sito "ufficiale" in lavorazione |
+| Stile | Un misto: da nouvest si prendono soprattutto **colori** (fondo scuro #0b0e14) e forse i **font** (Inter, Space Grotesk). Le **strutture** sono diverse |
+| Lingue | Prima **italiano**. Il tedesco si fa quando l'italiano è finito |
+| Cosa si produce | Copy + **pagina HTML funzionante** in `pagina/`, più screenshot da telefono e da computer |
+| Condivisione | Screenshot sempre. Un link di anteprima solo quando lo chiede Simone (la pagina porta il nome di un'azienda vera e non è commissionata) |
+| Materiale visivo | Niente preso dai social di ekkecars senza l'ok di Simone. Quale materiale usare si decide in sessione |
+
+## Da decidere in sessione
+1. Pagina unica o piccolo sito con più pagine.
+2. Azione di conversione principale (form a più passi tipo configuratore, calendario con Loris, WhatsApp, telefono).
+3. Skill di scrittura.
+4. Se il form chiede reddito e tipo di impiego (nouvest lo fa; il repo dice che la solvibilità non va nelle CTA).
+5. Sezioni, ordine, prove (recensioni, 408 auto vendute, nomi dei clienti).
+6. Materiale visivo.
+
+## Da dove partire
+- `contesto/` per intero: è la fonte di verità. Claim nuovi confermati il 03/12: restituzione entro 14 giorni, garanzia minima 12 mesi, 408 auto vendute.
+- Il sito attuale https://ekkecars.ch/ (vecchio, da concessionaria) e la nuova versione https://ekkecars.nouvest.com/sito, per capire cosa c'è già e cosa manca: nouvest non ha pain, né il meccanismo del concessionario classico, né i claim forti (48 ore, 20 giorni, "trattiamo noi").
+- `archivio/` per il lessico e le regole emerse dalle campagne precedenti (in particolare `archivio/2026-11-cinque-concetti/idee.md`, regole in cima).

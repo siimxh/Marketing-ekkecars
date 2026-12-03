@@ -35,6 +35,8 @@ Al momento non c'è un focus prioritario tra le aree.
 | **Vincenzo** | Media buyer |
 | **Ivan Lao** | Automazioni |
 
+Persone esterne: **Hamza** non lavora con ekkecars: è un esterno con cui Simone si confronta sul marketing (es. la call del 14/11 sulla riattivazione).
+
 ### Come lavorare con Simone e Loris
 - Italiano, tono informale, diretto, ironico.
 - Feedback franchi, senza giri di parole.
@@ -119,6 +121,9 @@ Progetto pianificato, non operativo: sito di annunci di proprietà dove il team 
 - Meta Ads, lead form Meta
 - CRM: GoHighLevel
 - Funnel/siti: WordPress
+- **Sito B2C attuale:** https://ekkecars.ch/ (WordPress + WooCommerce, posizionamento da concessionaria, vecchio rispetto al repo)
+- **Nuovo sito in lavorazione:** https://ekkecars.nouvest.com/sito (+ `/sito/service-network`, versioni DE sotto `/sito/de`). Lo fa Dafne con l'AI, in Next.js; deve solo cambiare i copy. Stile: fondo scuro #0b0e14, font Inter e Space Grotesk
+- **Social:** YouTube https://www.youtube.com/@ekkecars · Instagram https://www.instagram.com/ekkecars/
 - Gestione marketing: ClickUp
 - WhatsApp e chiamate per il follow-up
 - AutoScout24 per la ricerca auto

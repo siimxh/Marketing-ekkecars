@@ -1,27 +1,28 @@
 # Marketing ekkecars
 
-Repo di lavoro per le campagne pubblicitarie di ekkecars (B2C, Meta Ads).
+Repo di lavoro di Simone per il marketing B2C di ekkecars: ads, riattivazioni, sito e landing.
+Molti progetti qui sono **proposte personali** di Simone, non lavori commissionati: lo stato di ogni progetto è scritto sotto e nel suo README.
 
-- **Chi lavora qui:** Simone e Loris creano copy, concetti e campagne.
-- **Chi decide:** Beppe (Giuseppe) ha l'ultima parola prima della messa online.
+- **Chi lavora qui:** Simone (marketing). Loris rivede i lavori commissionati.
+- **Chi decide:** Beppe (Giuseppe) ha l'ultima parola prima di qualsiasi messa online.
+- Le regole per le sessioni di Claude sono in `CLAUDE.md`.
 
-## Come usare il repo
+## Struttura
 
-Prima di scrivere qualsiasi copy, leggi `contesto/` per intero. È la fonte di verità.
-**Se un'informazione non c'è, va chiesta, non inventata.**
-
-| Cartella / file | Cosa contiene |
+| Cartella | Cosa contiene |
 |-|-|
-| `contesto/01-azienda.md` | Chi è ekkecars, team, modello B2C, processo di vendita, altre aree di business |
-| `contesto/02-avatar-pain-obiezioni.md` | Cliente ideale, pain point, obiezioni ricorrenti |
-| `contesto/03-fatti-e-claim.md` | I fatti e i claim confermati, il metodo ekkecars, la social proof (versione unica) |
-| `contesto/04-regole-di-scrittura.md` | Lessico, tono, struttura dei body, CTA, rassicurazioni, metodo di lavoro |
-| `contesto/05-libreria-copy.md` | Hook approvati e CTA definitiva, pronti da riusare |
-| `campagne/` | Una cartella per campagna: brief, idee, copy in lavorazione e approvati |
-| `archivio/` | Lavori chiusi o mai andati online, con lo storico di cosa è stato bocciato e perché |
+| `contesto/` | La fonte di verità su azienda, avatar, fatti e claim, regole di scrittura, copy approvati. Vale per tutti i progetti B2C |
+| `progetti/` | I progetti attivi, uno per cartella `AAAA-MM-nome/` |
+| `archivio/` | I progetti chiusi o fermi, con lo storico delle decisioni. Vedi `archivio/README.md` |
 
-## Campagne in corso
+## Progetti attivi
 
-`campagne/2026-11-cinque-concetti/` – 5 video con Beppe frontman, stesso adset, stessa CTA. Obiettivo: far trovare a Meta il concetto vincente, poi espanderlo con più angoli, hook e CTA.
+| Progetto | Stato | Cosa |
+|-|-|-|
+| `progetti/2026-12-landing-b2c/` | Proposta personale | Landing B2C alternativa al nuovo sito, per traffico organico e diretto |
 
-`campagne/2026-11-riattivazione-whatsapp/` – riattivazione WhatsApp dei lead B2C vecchi (5 messaggi, 21/11 → 12/12). Progetto separato dalle Meta Ads.
+## Drive
+
+Cartella "EKKECARS Marketing by Simo": `Progetti/` e `Archivio/` con gli stessi nomi del repo, più `Lead (privato)/`.
+I dati personali dei lead (nomi, telefoni) stanno **solo** nel Google Sheet "ARCHIVIO LEAD EKKECARS", mai in git:
+https://docs.google.com/spreadsheets/d/1wDC43KmiTfoLDz4ZZPKkvjcGv-gtEpaYqUEWFkPeTSQ/edit

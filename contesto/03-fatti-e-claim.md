@@ -8,6 +8,7 @@
 |-|-|
 | Anno di nascita | Dal **2020** |
 | Clienti serviti | **Centinaia** |
+| Auto vendute | **408** ("oltre 400 auto vendute", dato di dicembre 2026) |
 | Ricerca | Tra **fornitori fidati in tutta Europa**, senza vincoli di marchio né di piazzale |
 | Prezzo | **Trattiamo noi** il prezzo con i fornitori |
 | Tempistica ricerca | **In massimo 48 ore** troviamo l'auto e te la proponiamo |
@@ -16,10 +17,14 @@
 | Logistica | Importazione, trasporto e burocrazia sono affari nostri |
 | Controllo | Prima della consegna l'auto passa dai **nostri tecnici**; se c'è un difetto lo sistemiamo noi |
 | Consegna | In **20 giorni** l'auto è sotto casa del cliente |
+| Restituzione | L'auto si può **restituire entro 14 giorni** dalla firma |
+| Garanzia | Ogni auto ha una **garanzia minima di 12 mesi** |
 | Consulenza | Onesta su prezzo e leasing: sostenibilità della rata oggi + rivendibilità futura, anche quando la risposta è no |
 
+> Restituzione e garanzia sono **vere** (confermate da Simone il 03/12/2026). Nell'ad di settembre non si citavano per scelta, per non accumulare rassicurazioni: se usarle si decide progetto per progetto.
+
 ### Da NON dire
-- Garanzia "soddisfatto o rimborsato": tolta.
+- La formula "soddisfatto o rimborsato": tolta (si dice "restituzione entro 14 giorni", non altro).
 - Che siamo i più economici della Svizzera: non è vero (prima di noi ci sono i big della Svizzera interna).
 
 ## Social proof – versione unica

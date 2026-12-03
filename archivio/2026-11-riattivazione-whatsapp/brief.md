@@ -1,7 +1,7 @@
 # Riattivazione WhatsApp – brief
 
 > Stato al 14 novembre 2026: **grilling in corso** sulle regole dei copy.
-> Progetto B2C, **separato** dalle Meta Ads (`campagne/2026-11-cinque-concetti/`). Valgono comunque `contesto/01-03` (azienda, avatar, fatti e claim). Le regole di scrittura di `contesto/04` valgono solo dove confermate qui sotto.
+> Progetto B2C, **separato** dalle Meta Ads (`archivio/2026-11-cinque-concetti/`). Valgono comunque `contesto/01-03` (azienda, avatar, fatti e claim). Le regole di scrittura di `contesto/04` valgono solo dove confermate qui sotto.
 
 ## Fonti
 - `fonti/lavagna-miro.png`: lavagna Miro. **Fa fede** sulla call.
