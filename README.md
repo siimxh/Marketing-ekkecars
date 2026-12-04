@@ -20,6 +20,7 @@ Molti progetti qui sono **proposte personali** di Simone, non lavori commissiona
 | Progetto | Stato | Cosa |
 |-|-|-|
 | `progetti/2026-12-landing-b2c/` | Proposta personale | Landing B2C alternativa al nuovo sito, per traffico organico e diretto |
+| `progetti/2026-12-test-7-ingredienti/` | Proposta personale | Test del metodo dei 7 ingredienti: 3 headline da sito, 5 aperture video, 5 ad statiche |
 
 ## Drive
 
