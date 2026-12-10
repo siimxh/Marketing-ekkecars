@@ -19,8 +19,15 @@ Una landing per il servizio B2C di ekkecars, **alternativa** al nuovo sito che D
 | Condivisione | Screenshot sempre. Un link di anteprima solo quando lo chiede Simone (la pagina porta il nome di un'azienda vera e non è commissionata) |
 | Materiale visivo | Niente preso dai social di ekkecars senza l'ok di Simone. Quale materiale usare si decide in sessione |
 
+## Decisioni (grilling nella sessione landing, dal 10/12/2026)
+
+| Tema | Decisione | Data |
+|-|-|-|
+| Formato | **Pagina unica** a scorrimento, almeno per ora. Privacy e condizioni generali linkate a quelle esistenti | 10/12 |
+| Perimetro | Questa sessione fa **solo la landing B2C**. La landing B2B (Service Network) Simone forse la rifà in un'altra sessione | 10/12 |
+
 ## Da decidere in sessione
-1. Pagina unica o piccolo sito con più pagine.
+1. ~~Pagina unica o piccolo sito con più pagine.~~ Deciso: pagina unica (10/12).
 2. Azione di conversione principale (form a più passi tipo configuratore, calendario con Loris, WhatsApp, telefono).
 3. Skill di scrittura.
 4. Se il form chiede reddito e tipo di impiego (nouvest lo fa; il repo dice che la solvibilità non va nelle CTA).
