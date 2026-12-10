@@ -14,7 +14,7 @@
 - [x] Pilota: Reddit (218 voci) + recensioni Google di 5 concessionari (138 voci). 221 voci rilevanti, 17 pain, 5 schede, 6 ipotesi di segmenti
 - [x] Simone ha visto il pilota e risposto alle domande (10/12)
 - [x] Fase 2, Svizzera: Reddit DE/FR/EN, Google 10 sedi, Trustpilot 12 pagine. 315 voci, 7 pain nuovi (P18-P24), schede F-H
-- [ ] Google Doc: aggiungere la fase 2 (per ora c'è solo il pilota)
+- [x] Google Doc: fase 2 aggiunta in cima, il pilota segue dopo un'interruzione di pagina (10/12)
 - [ ] Fase 3: Italia (Reddit, forum, gruppi Facebook pubblici)
 - [ ] Fase finale: confronto con tutto il lavoro passato del repo (avatar, pain, tono, copy) per trovare gli errori principali
 
