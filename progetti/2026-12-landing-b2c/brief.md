@@ -28,6 +28,9 @@ Una landing per il servizio B2C di ekkecars, **alternativa** al nuovo sito che D
 | Conversione | **Form multi-step in fondo alla pagina, il più snello possibile**, che finisce con la **prenotazione di una call telefonica di 15 minuti sul calendario di Loris**. La call serve solo a conoscere le esigenze del cliente, prima della proposta vera | 10/12 |
 | Form, primo step | **Nome, cognome, telefono**. Email **facoltativa**. Le risposte si salvano step per step, così chi abbandona a metà resta comunque come lead | 10/12 |
 | Form, step successivi | Da definire. Simone passa la bozza di un multi-step fatto in passato | 10/12 |
+| Copy sopra il form | Deve rendere **chiarissimi** il passo successivo e il **perché parlare con Loris**: è quello che regge la richiesta di nome e telefono al primo step | 10/12 |
+| Calendario | Nella pagina un **segnaposto** per la prenotazione (il link vero di Loris non c'è). Il carico di call su Loris si affronta quando i lead aumentano | 10/12 |
+| CTA | C1a non si usa. Il copy si rifà da zero, **in parte a mano da Simone** | 10/12 |
 
 > La call con Loris fa parte della proposta di Simone: Loris non l'ha approvata. Per ora sta solo qui, non in `contesto/`.
 
