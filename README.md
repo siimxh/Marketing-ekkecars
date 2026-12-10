@@ -13,6 +13,7 @@ Molti progetti qui sono **proposte personali** di Simone, non lavori commissiona
 |-|-|
 | `contesto/` | La fonte di verità su azienda, avatar, fatti e claim, regole di scrittura, copy approvati. Vale per tutti i progetti B2C |
 | `progetti/` | I progetti attivi, uno per cartella `AAAA-MM-nome/` |
+| `strumenti/` | Asset riusabili tra progetti (es. il funnel multi-step). Sono strumenti a disposizione, **non decisioni**: ogni README dice cosa è confermato e cosa no |
 | `archivio/` | I progetti chiusi o fermi, con lo storico delle decisioni. Vedi `archivio/README.md` |
 
 ## Progetti attivi

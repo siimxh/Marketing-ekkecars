@@ -1,0 +1,707 @@
+<title>Funnel ekkecars wireframe</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter+Tight:wght@300;400;800;900&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one mobile column (max 480px) that alternates ekkecars bands (black hero, white form, warm grey method), sticky thumb-zone CTA; notes panel beside it on wide screens. Square corners, one orange accent. Single committed look, as on ekkecars.ch. */
+:root{
+  color-scheme:light;
+  --black:#121212; --anth:#1C1C1C; --ink:#1A1A1A; --white:#FFFFFF; --warm:#F2F1EE;
+  --grey:#6B6B6B; --line:#E2E2E2; --line-d:#333333; --orange:#ED7133; --orange-soft:#FDF0E8;
+  --on-dark:#F2F1EE; --on-dark-muted:#A3A09A; --error:#C2410C;
+  --f-head:"Inter Tight","Helvetica Neue",Arial,sans-serif;
+  --f-label:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --f-body:"Inter","Helvetica Neue",Arial,sans-serif;
+  --f-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:var(--warm);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.5}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Review bar (not part of the funnel) */
+.review{background:#3A3A3A;color:#F2F1EE;font-family:var(--f-mono);font-size:12px;padding-block:8px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.review-in{max-width:880px;margin:0 auto;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.review b{margin-right:4px}
+.review button{background:transparent;border:1px solid #6a6a6a;color:#F2F1EE;padding:4px 9px;cursor:pointer;font-family:var(--f-mono);font-size:12px}
+.review button[aria-current="true"],.review button[aria-pressed="true"]{background:var(--orange);border-color:var(--orange);color:#121212}
+.review .sep{flex:1}
+
+.wrap{display:flex;justify-content:center;gap:32px}
+.col{width:100%;max-width:480px;background:var(--white);min-height:100vh;display:flex;flex-direction:column}
+.notes{width:320px;flex:none;padding-block:24px;display:none}
+@media (min-width:880px){.notes{display:block}.wrap{padding-block:24px}.col{min-height:auto;box-shadow:0 0 0 1px var(--line)}}
+.notes-inner{position:sticky;top:24px;display:grid;gap:12px}
+.note{border:1px dashed #9a968f;padding:12px 14px;font-size:13px;color:#55524d}
+.note h4{margin:0 0 6px;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.note ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.notes-mobile{display:none;background:var(--warm);padding-block:12px}
+.notes-mobile.on{display:grid;gap:10px}
+@media (min-width:880px){.notes-mobile.on{display:none}}
+
+.pad{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+
+/* Copy slots: real typography, code chip shows which copy goes there */
+.slot{position:relative}
+body.codes .slot::before{content:attr(data-c);display:inline-block;font-family:var(--f-mono);font-size:10px;font-weight:600;letter-spacing:.02em;
+  background:#2B6CB0;color:#fff;padding:1px 5px;margin-right:6px;vertical-align:middle;line-height:1.5;text-transform:none}
+
+/* Header */
+.top{background:var(--black);display:flex;align-items:center;justify-content:space-between;height:60px;border-bottom:1px solid var(--line-d)}
+.top img{height:20px;width:auto;display:block}
+.back{background:none;border:0;color:var(--on-dark-muted);font-family:var(--f-label);font-weight:700;font-size:13px;min-height:44px;padding:0;cursor:pointer;letter-spacing:.02em}
+.top .ghost{width:64px}
+
+/* Progress (on dark) */
+.progress{background:var(--black);padding-block:14px 16px}
+.progress-row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.progress-row .eyebrow{color:var(--orange)}
+.progress-row .pname{font-family:var(--f-label);font-size:12px;font-weight:700;color:var(--on-dark-muted)}
+.segs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.segs i{height:3px;background:var(--line-d)}
+.segs i.on{background:var(--orange)}
+
+.eyebrow{font-family:var(--f-label);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.22em}
+
+/* Bands */
+.band{padding-block:28px}
+.dark{background:var(--black);color:var(--on-dark)}
+.warm{background:var(--warm)}
+.white{background:var(--white)}
+.stack{display:grid;gap:14px}
+.title{font-family:var(--f-head);font-weight:300;font-size:clamp(32px,9vw,40px);line-height:1;letter-spacing:-.03em;margin:0;text-wrap:balance}
+.title strong{display:block;font-weight:900}
+.title .accent{color:var(--orange)}
+.title.sm{font-size:clamp(26px,7.5vw,32px)}
+.lead{margin:0;font-size:16px;color:var(--grey);max-width:60ch}
+.dark .lead{color:var(--on-dark-muted)}
+.dark .eyebrow{color:var(--orange)}
+.warm .eyebrow,.white .eyebrow{color:var(--orange)}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:6px}
+.stat{border-left:2px solid var(--orange);padding-left:10px;display:grid;gap:2px;min-width:0}
+.stat b{font-family:var(--f-head);font-weight:900;font-size:24px;line-height:1;letter-spacing:-.02em}
+.stat span{font-family:var(--f-label);font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--on-dark-muted);line-height:1.3}
+
+/* Form */
+.form{display:grid;gap:18px}
+.field{display:grid;gap:6px}
+.field>label,.legend{font-family:var(--f-label);font-weight:700;font-size:14px;color:var(--ink)}
+.legend{margin:0 0 2px}
+.req{color:var(--orange)}
+.opt{font-weight:600;color:var(--grey);font-size:12px}
+.input{width:100%;height:54px;border:1px solid #CFCDC8;background:var(--white);padding:0 14px;font-size:16px;border-radius:0;appearance:none}
+select.input{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 18px) 24px,calc(100% - 13px) 24px;background-size:5px 5px;background-repeat:no-repeat;padding-right:32px}
+.input:focus{border-color:var(--orange);outline:none;box-shadow:inset 0 0 0 1px var(--orange)}
+.input::placeholder{color:#9C9891}
+.tel{display:grid;grid-template-columns:104px 1fr;gap:6px}
+.err{color:var(--error);font-size:13px;display:none}
+.invalid .err{display:block}
+.invalid .input{border-color:var(--error)}
+.invalid .choices .choice span{border-color:var(--error)}
+
+fieldset{border:0;margin:0;padding:0;display:grid;gap:8px;min-width:0}
+.choices{display:grid;gap:8px}
+.c2{grid-template-columns:1fr 1fr}
+.c3{grid-template-columns:repeat(3,1fr)}
+.choice{position:relative;display:block}
+.choice input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.choice span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;padding:8px 10px;border:1px solid #CFCDC8;background:var(--white);font-family:var(--f-label);font-weight:700;font-size:14px;line-height:1.2;transition:border-color .15s,background .15s}
+.choice.row span{justify-content:space-between;text-align:left;padding:0 16px}
+.choice.row span::after{content:"";width:18px;height:18px;border:1px solid #9C9891;border-radius:50%;flex:none}
+.choice input:checked+span{border-color:var(--orange);background:var(--orange-soft);box-shadow:inset 0 0 0 1px var(--orange)}
+.choice.row input:checked+span::after{border:5px solid var(--orange)}
+.choice input:focus-visible+span{outline:3px solid var(--orange);outline-offset:2px}
+
+.check{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--grey);cursor:pointer}
+.check input{width:22px;height:22px;flex:none;accent-color:var(--orange);margin:0}
+.secure{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--grey)}
+.secure svg{flex:none}
+
+.cond{display:grid;gap:12px;padding:16px;border-left:2px solid var(--orange);background:var(--warm)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.g2>*{min-width:0}
+
+/* VSL */
+.vsl{position:relative;aspect-ratio:16/9;max-width:100%;background:linear-gradient(160deg,#2a2a2a,#0e0e0e);display:grid;place-items:center;overflow:hidden}
+.vsl .play{width:64px;height:64px;border-radius:50%;background:var(--orange);display:grid;place-items:center;border:0;cursor:pointer}
+.vsl .play::after{content:"";border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.vsl .cap{position:absolute;left:12px;bottom:10px;right:12px;display:flex;justify-content:space-between;color:#d9d6cf;font-family:var(--f-label);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+
+/* Numbered list (brand: 01-04, hairlines) */
+.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:34px 1fr;gap:8px;padding:14px 0;border-bottom:1px solid var(--line)}
+.dark .steps{border-color:var(--line-d)}.dark .steps li{border-color:var(--line-d)}
+.steps .n{font-family:var(--f-label);font-weight:800;font-size:13px;color:var(--orange);padding-top:2px}
+.steps h3{margin:0;font-family:var(--f-head);font-weight:800;font-size:17px;letter-spacing:-.01em;line-height:1.2}
+.steps p{margin:3px 0 0;font-size:14px;color:var(--grey)}
+.dark .steps p{color:var(--on-dark-muted)}
+
+/* Review card */
+.quote{background:var(--anth);color:var(--on-dark);padding:18px;display:grid;gap:10px}
+.quote .q{font-family:var(--f-head);font-size:34px;line-height:.6;color:var(--orange);font-weight:900}
+.quote p{margin:0;font-size:16px;line-height:1.4}
+.quote small{font-size:12px;color:var(--on-dark-muted)}
+.quote small b{color:var(--on-dark);font-family:var(--f-label)}
+.stars{color:var(--orange);letter-spacing:2px;font-size:13px}
+
+/* Calendar */
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory;margin-right:-20px;padding-right:20px}
+.day{flex:0 0 72px;scroll-snap-align:start}
+.day span{flex-direction:column;gap:0;min-height:72px}
+.day small{font-family:var(--f-head);font-weight:900;font-size:22px;color:var(--ink);line-height:1.1}
+.day em{font-style:normal;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--grey)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.summary{border-left:2px solid var(--orange);background:var(--warm);padding:12px 14px;display:grid;gap:2px;font-size:14px}
+.summary b{font-family:var(--f-head);font-weight:900;font-size:18px}
+.ghl{border:1px dashed #9a968f;color:#6f6b64;font-family:var(--f-mono);font-size:11px;padding:8px 10px}
+
+/* Thank you */
+.done{width:60px;height:60px;border-radius:50%;background:var(--orange);display:grid;place-items:center}
+.appt{border:1px solid var(--line-d);padding:16px;display:grid;gap:4px}
+.appt b{font-family:var(--f-head);font-weight:900;font-size:22px;letter-spacing:-.02em}
+.appt span{color:var(--on-dark-muted);font-size:14px}
+.btn2{display:inline-flex;align-items:center;gap:8px;font-family:var(--f-label);font-weight:800;font-size:14px;color:inherit;background:none;border:0;padding:6px 0;border-bottom:2px solid var(--orange);cursor:pointer;justify-self:start}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.contact div{border:1px solid var(--line);padding:14px;display:grid;gap:2px}
+.contact b{font-family:var(--f-label);font-size:14px}
+.contact span{font-size:13px;color:var(--grey);user-select:all}
+
+/* Sticky CTA */
+.cta-bar{position:sticky;bottom:0;background:var(--white);border-top:1px solid var(--line);padding-block:12px calc(12px + env(safe-area-inset-bottom,0px));display:grid;gap:6px;z-index:5}
+.cta{width:100%;min-height:56px;border:0;background:var(--orange);color:#fff;font-family:var(--f-label);font-weight:800;font-size:15px;letter-spacing:.02em;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;border-radius:0}
+.cta:hover{filter:brightness(1.05)}
+.micro{font-size:12px;color:var(--grey);text-align:center}
+main{flex:1}
+.step{display:none}
+.step.on{display:block}
+</style>
+
+<style>
+/* Funnel a pagine corte: ogni pagina deve stare in una schermata di telefono, senza scroll */
+:root{--orange-text:#B5470F}
+.review{padding-block:6px}
+.review-in{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.review button,.review b{flex:none}
+.col{min-height:calc(100dvh - 38px)}
+@media (min-width:880px){.col{min-height:0}}
+[hidden]{display:none!important}
+.top{height:52px}
+.top .back{width:72px;text-align:left}
+.top .ghost{width:72px}
+.col.thanks .top{background:#fff;border-bottom:1px solid var(--line)}
+.pg{display:grid;gap:14px;align-content:start;padding-block:16px 10px}
+.step[data-step=dati] .pg{padding-block:12px 6px;gap:12px}
+.pg .title.sm{font-size:24px}
+.hero{background:var(--black);color:var(--on-dark);padding-block:14px 14px;display:grid;gap:10px}
+.hero .title{font-size:28px}
+.hero .stats{margin-top:0;grid-template-columns:.85fr 1.35fr 1fr}
+.hero .stat b{font-size:22px}
+.form{gap:12px}
+.field{gap:5px;position:relative}
+.err{position:absolute;right:0;top:0;font-size:12px;line-height:20px;font-weight:600;pointer-events:none}
+.field[data-req=privacy] .err{display:none!important}
+.invalid .check{color:var(--error)}
+.invalid .check input{outline:2px solid var(--error)}
+.input{height:48px}
+.choice span{min-height:48px}
+.choices{gap:8px}
+.brands{gap:6px}
+.brands .choice span{min-height:44px}
+.choice.wide{grid-column:1/-1}
+.cond{padding:12px;gap:10px;border-left:2px solid var(--orange);background:var(--warm)}
+.cond .legend{font-size:13px}
+.req,.steps .n,.eyebrow{color:var(--orange-text)}
+.title .accent{color:var(--orange-text)}
+.hero .title .accent{color:var(--orange)}
+.opt{color:#5A5750}
+.cta-bar{padding-block:10px calc(10px + env(safe-area-inset-bottom,0px));gap:4px}
+.cta{min-height:52px;font-size:18px}
+.micro{min-height:16px}
+.summary{padding:10px 14px}
+.days{margin-right:-20px;padding-right:20px}
+.day span{min-height:64px}
+.slots{gap:6px}
+.slots .choice span{min-height:44px}
+.done{background:#fff;border:3px solid var(--orange);width:56px;height:56px}
+.confirm{padding-block:20px 12px;gap:12px}
+.appt{padding:12px 14px}
+.appt b{font-size:20px}
+.other{margin-top:6px}
+.check{align-items:flex-start}
+.title{line-height:1.1}
+.stat span{font-size:11px;letter-spacing:.1em;line-height:1.25}
+.day em{font-size:12px}
+.vsl .cap{font-size:12px}
+.col{min-height:calc(100vh - 38px);min-height:calc(100dvh - 38px)}
+.check{min-height:44px;align-items:center}
+.cta-bar{box-shadow:0 -6px 12px -10px rgba(0,0,0,.25)}
+@media (max-height:700px){
+  .pg{gap:12px;padding-block:14px 10px}
+  .hero{padding-block:12px 12px;gap:8px}
+  .input,.choice span{min-height:46px;height:46px}
+  .choice span{height:auto}
+  .brands .choice span{min-height:42px}
+  .form{gap:11px}
+  .step[data-step=dati] .pg{gap:10px}
+}
+@media (max-height:600px){
+  .pg{gap:10px;padding-block:10px 8px}
+  .pg .title.sm{font-size:22px}
+  .hero .title{font-size:25px}
+  .hero .stat b{font-size:19px}
+  .input{height:44px}
+  .choice span{min-height:44px}
+  .brands .choice span{min-height:40px}
+  .brands{gap:5px}
+  .choices{gap:6px}
+  .cta{min-height:48px;font-size:17px}
+  .cta-bar{padding-block:8px calc(8px + env(safe-area-inset-bottom,0px))}
+  .top{height:46px}
+  .top img{height:18px}
+  .vsl{aspect-ratio:2/1}
+  .done{width:44px;height:44px}
+  .done svg{width:24px;height:24px}
+  .confirm{gap:10px;padding-block:12px 8px}
+  .appt{padding:10px 12px}
+  .day span{min-height:58px}
+  .slots .choice span{min-height:40px}
+  .summary{padding:8px 12px}
+}
+#menuBtn{display:none;position:fixed;top:6px;right:max(8px,env(safe-area-inset-right,0px));z-index:70;width:40px;height:40px;background:#3A3A3A;color:#fff;border:1px solid #6a6a6a;font-size:20px;line-height:1;cursor:pointer;border-radius:0}
+@media (max-width:480px){
+  .review{position:fixed;top:0;left:0;right:0;z-index:60;display:none;padding-right:56px}
+  body.menu-open .review{display:block}
+  #menuBtn{display:block}
+  .col{min-height:100vh;min-height:100dvh}
+}
+/* ===== DESKTOP (>=1024px): scheda larga, tutto in una schermata, CTA non sticky ===== */
+@media (min-width:1024px){
+  .wrap{padding-block:20px;gap:40px;align-items:flex-start}
+  .col{max-width:720px;min-height:0}
+  .pad{padding-left:56px;padding-right:56px}
+  .top{height:64px}
+  .top .back{width:96px;font-size:14px}.top .ghost{width:96px}
+  .top img{height:26px}
+  .hero{padding-block:36px 30px}
+  .title{font-size:48px}
+  .title.sm,.pg .title.sm{font-size:36px}
+  .hero .stats{gap:28px;margin-top:22px}
+  .stat b{font-size:30px}
+  .stat span{font-size:12px}
+  .pg.form{gap:22px;padding-top:28px;padding-bottom:12px}
+  .field label,.legend{font-size:15px}
+  .input{min-height:52px;font-size:16px}
+  .choice span{min-height:56px;font-size:15px}
+  .choice span:hover{border-color:var(--orange)}
+  .choices.c2,.choices.c3{gap:10px}
+  .cta-bar{position:static;border-top:0;box-shadow:none;padding:14px 56px 36px;max-width:none}
+  .cta{min-height:56px;font-size:17px;max-width:380px;margin-left:auto}
+  .cta-bar>*{justify-self:end;width:100%;max-width:380px}
+  .days{margin-right:0;padding-right:0;overflow-x:visible;flex-wrap:nowrap}
+  .days>*{flex:1 1 0;min-width:0}
+  .notes{width:300px}
+  #menuBtn{display:none!important}
+}
+/* codici copy: non spostano mai il layout */
+body.codes .slot{position:relative}
+body.codes .slot::before{content:attr(data-c);position:absolute;left:0;top:-12px;display:block;margin:0;font-family:var(--f-mono);font-size:9px;font-weight:600;line-height:1.5;background:#2B6CB0;color:#fff;padding:0 4px;z-index:3;white-space:nowrap}
+body.codes .cta .slot::before,body.codes .btn2.slot::before,body.codes .cap .slot::before{position:static;display:inline-block;margin:0 6px 0 0;vertical-align:1px}
+body.codes .check .slot::before{top:-13px}
+body.codes .micro.slot::before{left:auto;right:0;top:0}
+body.codes .appt .slot::before{left:auto;right:0;top:-14px}
+</style>
+
+<div class="review" role="toolbar" aria-label="Navigazione wireframe">
+  <div class="review-in">
+    <b>WIREFRAME</b>
+    <button data-go="dati">1 Dati</button>
+    <button data-go="auto">2 Auto</button>
+    <button data-go="anno">3 Anno e km</button>
+    <button data-go="budget">4 Budget</button>
+    <button data-go="pay">5 Pagamento</button>
+    <button data-go="trade">6 Permuta</button>
+    <button data-go="tradeinfo">7 Dati permuta</button>
+    <button data-go="call">8 Chiamata</button>
+    <button data-go="thanks">Conferma</button>
+    <button data-go="out">Fuori target (budget)</button>
+    <button data-go="outauto">Fuori target (auto)</button>
+    <span class="sep"></span>
+    <button id="toggleCodes" aria-pressed="false">Codici copy</button>
+    <button id="toggleNotes" aria-pressed="false">Note</button>
+  </div>
+</div>
+
+<button id="menuBtn" aria-label="Menu wireframe" aria-expanded="false">≡</button>
+<div class="wrap">
+  <div class="col" id="col">
+    <header class="top pad">
+      <button class="back" id="back">← Indietro</button>
+      <img id="logo" src="data:image/png;base64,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" alt="ekkecars">
+      <span class="ghost" aria-hidden="true"></span>
+    </header>
+
+    <div class="notes-mobile pad" id="notesMobile"></div>
+
+    <main>
+      <!-- 1 · Dati -->
+      <section class="step" data-step="dati">
+        <div class="hero pad">
+          <h1 class="title"><span class="slot" data-c="C1.1">Compila il modulo</span><strong class="accent">(2 minuti)</strong></h1>
+          <div class="stats">
+            <div class="stat"><b>4.7</b><span>Voto Google</span></div>
+            <div class="stat"><b>250+</b><span>Clienti soddisfatti</span></div>
+            <div class="stat"><b>48h</b><span>Per la proposta</span></div>
+          </div>
+        </div>
+        <div class="pg pad form">
+          <div class="field" data-req="name">
+            <label for="f-name">Nome e cognome <span class="req">*</span></label>
+            <input class="input" id="f-name" autocomplete="name" placeholder="Mario Rossi">
+            <span class="err">Inserisci nome e cognome.</span>
+          </div>
+          <div class="field" data-req="phone">
+            <label for="f-phone">Telefono <span class="req">*</span></label>
+            <div class="tel">
+              <select class="input" id="f-prefix" aria-label="Prefisso" autocomplete="tel-country-code">
+                <option>CH +41</option><option>IT +39</option><option>DE +49</option>
+              </select>
+              <input class="input" id="f-phone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="79 123 45 67">
+            </div>
+            <span class="err">Inserisci un numero valido.</span>
+          </div>
+          <div class="field" data-req="email">
+            <label for="f-email">Email <span class="req">*</span></label>
+            <input class="input" id="f-email" type="email" inputmode="email" autocomplete="email" placeholder="nome@email.ch">
+            <span class="err">Inserisci un'email valida.</span>
+          </div>
+          <div class="field" data-req="privacy">
+            <label class="check"><input type="checkbox" id="f-privacy"><span class="slot" data-c="C1.2">Accetto l'informativa privacy e il trattamento dei miei dati.</span></label>
+            <span class="err">Serve il consenso per continuare.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 · Auto -->
+      <section class="step" data-step="auto">
+        <div class="pg pad form">
+          <h2 class="title sm"><span class="slot" data-c="C2.1">Che auto stai cercando?</span><strong class="accent">È importante!</strong></h2>
+          <fieldset role="group" data-req="brand" class="field">
+            <div class="legend">Marca <span class="req">*</span></div>
+            <div class="choices c3 brands" id="brands"></div>
+            <span class="err">Scegli una marca.</span>
+          </fieldset>
+          <div class="field" data-req="model">
+            <label for="f-model" id="lblModel">Modello <span class="req">*</span></label>
+            <select class="input" id="f-model" disabled><option value="">Prima scegli la marca</option></select>
+            <input class="input other" id="f-model-other" placeholder="Scrivi il modello che cerchi" hidden>
+            <span class="err" id="errModel">Scegli o scrivi il modello.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 · Anno e km -->
+      <section class="step" data-step="anno">
+        <div class="pg pad form">
+          <h2 class="title sm"><span class="slot" data-c="C3.1">Dacci qualche info in più,</span><strong class="accent">Che anno e quanti km?</strong></h2>
+          <div class="g2">
+            <div class="field" data-req="year">
+              <label for="f-year">Anno dal <span class="req">*</span></label>
+              <input class="input num" id="f-year" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" placeholder="2024">
+              <span class="err">Inserisci un anno (es. 2020).</span>
+            </div>
+            <div class="field" data-req="km">
+              <label for="f-km">Km massimi <span class="req">*</span></label>
+              <input class="input num" id="f-km" inputmode="numeric" pattern="[0-9]*" maxlength="7" autocomplete="off" placeholder="30000">
+              <span class="err">Inserisci i km (0 se nuova).</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 · Budget -->
+      <section class="step" data-step="budget">
+        <div class="pg pad form">
+          <h2 class="title sm"><span class="slot" data-c="C4.1">Che budget hai pensato?</span><strong class="accent">Abbiamo quasi finito.</strong></h2>
+          <fieldset role="group" data-req="budget" class="field">
+            <div class="legend">Budget indicativo (CHF) <span class="req">*</span></div>
+            <div class="choices">
+              <label class="choice row"><input type="radio" name="budget" value="lt30"><span>Meno di 30'000</span></label>
+              <label class="choice row"><input type="radio" name="budget" value="30-40"><span>30'000 – 40'000</span></label>
+              <label class="choice row"><input type="radio" name="budget" value="40-50"><span>40'000 – 50'000</span></label>
+              <label class="choice row"><input type="radio" name="budget" value="50-70"><span>50'000 – 70'000</span></label>
+              <label class="choice row"><input type="radio" name="budget" value="gt70"><span>Oltre 70'000</span></label>
+            </div>
+            <span class="err">Scegli una fascia.</span>
+          </fieldset>
+        </div>
+      </section>
+
+      <!-- 5 · Pagamento + tempistica -->
+      <section class="step" data-step="pay">
+        <div class="pg pad form">
+          <h2 class="title sm"><span class="slot" data-c="C5.1">Il tipo di pagamento è importante,</span><strong class="accent">la tempistica ancora di più!</strong></h2>
+          <fieldset role="group" data-req="pay" class="field">
+            <div class="legend">Come vorresti pagare? <span class="req">*</span></div>
+            <div class="choices c2">
+              <label class="choice"><input type="radio" name="pay" value="Leasing"><span>Leasing</span></label>
+              <label class="choice"><input type="radio" name="pay" value="Unica soluzione"><span>Unica soluzione</span></label>
+            </div>
+            <span class="err">Scegli un'opzione.</span>
+          </fieldset>
+          <fieldset role="group" data-req="rate" class="field cond" id="rateBox" hidden>
+            <div class="legend">Che rata mensile avevi pensato? <span class="req">*</span></div>
+            <div class="choices c2">
+              <label class="choice"><input type="radio" name="rate" value="300-500"><span>300 – 500 CHF</span></label>
+              <label class="choice"><input type="radio" name="rate" value="500-700"><span>500 – 700 CHF</span></label>
+              <label class="choice"><input type="radio" name="rate" value="700-1000"><span>700 – 1'000 CHF</span></label>
+              <label class="choice"><input type="radio" name="rate" value="oltre 1000"><span>Oltre 1'000 CHF</span></label>
+            </div>
+            <span class="err">Scegli una rata.</span>
+          </fieldset>
+          <fieldset role="group" data-req="when" class="field">
+            <div class="legend">Quando vorresti l'auto? <span class="req">*</span></div>
+            <div class="choices c3">
+              <label class="choice"><input type="radio" name="when" value="20gg"><span>Entro 20 giorni</span></label>
+              <label class="choice"><input type="radio" name="when" value="1-3m"><span>1 – 3 mesi</span></label>
+              <label class="choice"><input type="radio" name="when" value="later"><span>Più avanti</span></label>
+            </div>
+            <span class="err">Scegli un'opzione.</span>
+          </fieldset>
+        </div>
+      </section>
+
+      <!-- 6 · Permuta sì/no -->
+      <section class="step" data-step="trade">
+        <div class="pg pad form">
+          <h2 class="title sm"><span class="slot" data-c="C6.1">Prima di acquistare la nuova,</span><strong class="accent">devi vendere la tua?</strong></h2>
+          <fieldset role="group" data-req="trade" class="field">
+            <div class="legend">Hai un'auto da dare in permuta? <span class="req">*</span></div>
+            <div class="choices c2">
+              <label class="choice"><input type="radio" name="trade" value="si"><span>Sì</span></label>
+              <label class="choice"><input type="radio" name="trade" value="no"><span>No</span></label>
+            </div>
+            <span class="err">Scegli un'opzione.</span>
+          </fieldset>
+        </div>
+      </section>
+
+      <!-- 7 · Dati permuta (solo se Sì) -->
+      <section class="step" data-step="tradeinfo">
+        <div class="pg pad form">
+          <h2 class="title sm"><span class="slot" data-c="C7.1">Che auto devi dare dentro?</span><strong class="accent">Valutazione gratuita!</strong></h2>
+          <div class="g2">
+            <div class="field" data-req="tbrand"><label for="t-brand">Marca <span class="req">*</span></label><input class="input" id="t-brand" placeholder="Es. VW"><span class="err">Obbligatorio.</span></div>
+            <div class="field" data-req="tmodel"><label for="t-model">Modello <span class="req">*</span></label><input class="input" id="t-model" placeholder="Es. Golf"><span class="err">Obbligatorio.</span></div>
+          </div>
+          <div class="g2">
+            <div class="field"><label for="t-year">Anno <span class="opt">FAC.</span></label><input class="input num" id="t-year" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" placeholder="2024"></div>
+            <div class="field"><label for="t-km">Km <span class="opt">FAC.</span></label><input class="input num" id="t-km" inputmode="numeric" pattern="[0-9]*" maxlength="7" autocomplete="off" placeholder="30000"></div>
+          </div>
+          <fieldset role="group" data-req="tlease" class="field">
+            <div class="legend">Leasing ancora aperto? <span class="req">*</span></div>
+            <div class="choices c2">
+              <label class="choice"><input type="radio" name="tlease" value="si"><span>Sì</span></label>
+              <label class="choice"><input type="radio" name="tlease" value="no"><span>No</span></label>
+            </div>
+            <span class="err">Scegli un'opzione.</span>
+          </fieldset>
+          <div class="field" data-req="tsaldo" id="saldoBox" hidden>
+            <label for="t-saldo">Saldo attuale leasing (CHF) <span class="req">*</span></label>
+            <input class="input num" id="t-saldo" inputmode="numeric" pattern="[0-9]*" autocomplete="off" placeholder="18000">
+            <span class="err">Inserisci il saldo, anche indicativo.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8 · Prenota la chiamata -->
+      <section class="step" data-step="call">
+        <div class="pg pad form">
+          <h2 class="title sm"><span class="slot" data-c="C8.1">Siamo alla fine,</span><strong class="accent">quando ci vogliamo sentire?</strong></h2>
+          <fieldset role="group" data-req="day" class="field">
+            <div class="legend">Giorno</div>
+            <div class="days" id="days"></div>
+            <span class="err">Scegli un giorno.</span>
+          </fieldset>
+          <fieldset role="group" data-req="slot" class="field">
+            <div class="legend">Orario</div>
+            <div class="slots" id="slots"></div>
+            <span class="err">Scegli un orario.</span>
+          </fieldset>
+          <div class="summary" id="sum" hidden></div>
+        </div>
+      </section>
+
+      <!-- Conferma -->
+      <section class="step" data-step="thanks">
+        <div class="pg pad confirm">
+          <div class="done" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#ED7133" stroke-width="3"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h3 class="title sm"><span class="slot" data-c="CT.1">Ci siamo!</span><strong class="accent">Ecco cosa succederà in chiamata.</strong></h3>
+          <div class="appt" id="appt"></div>
+          <p class="lead slot" data-c="CT.4" style="font-size:14px;color:var(--ink)">Riceverai un messaggio di conferma su WhatsApp, controlla se ti è arrivato!</p>
+          <div class="vsl" role="img" aria-label="Segnaposto video">
+            <button class="play" aria-label="Riproduci video (segnaposto)"></button>
+            <div class="cap"><span class="slot" data-c="V1">Beppe · cosa faremo in chiamata</span><span>0:40</span></div>
+          </div>
+          <p class="lead slot" data-c="CT.2" style="font-size:14px">Cosa faremo in chiamata</p>
+        </div>
+      </section>
+
+      <!-- Fuori target -->
+      <section class="step" data-step="out">
+        <div class="pg pad confirm">
+          <h2 class="title sm"><span class="slot" data-c="CX.1">Non possiamo aiutarti.</span><strong class="accent">Forse EKKECARS Selection sì!</strong></h2>
+          <p class="lead slot" data-c="CX.2" id="outText">Purtroppo il budget è insufficiente per il servizio ekkecars ma clicca qui sotto per sapere se abbiamo qualcosa che può fare al caso tuo!</p>
+          <button class="btn2 slot" data-c="CX.3" type="button">EKKECARS Selection ↗</button>
+        </div>
+      </section>
+    </main>
+
+    <div class="cta-bar pad" id="ctaBar">
+      <button class="cta" id="next"><span class="slot" data-c="B1" id="ctaText">Continua</span> →</button>
+    </div>
+  </div>
+
+  <aside class="notes" aria-label="Note di progetto"><div class="notes-inner" id="notes"></div></aside>
+</div>
+
+<script>
+const MODELS={
+ "Audi":["A1","A3","S3","RS3","A4","S4","RS4","A5","S5","RS5","A6","S6","RS6","A7","S7","RS7","A8","S8","Q2","Q3","RS Q3","Q5","SQ5","Q7","SQ7","Q8","SQ8","RS Q8","TT","R8"],
+ "BMW":["Serie 1","Serie 2","M2","Serie 3","M3","Serie 4","M4","Serie 5","M5","Serie 6","Serie 7","Serie 8","M8","X1","X2","X3","X4","X5","X6","X7","XM","Z4"],
+ "Mercedes":["Classe A","A 35 AMG","A 45 AMG","Classe B","Classe C","C 43 AMG","C 63 AMG","Classe E","E 53 AMG","E 63 AMG","Classe S","S 63 AMG","Classe G","G 63 AMG","Classe V","CLA","CLA 35 AMG","CLA 45 AMG","CLE","CLS","CLS 53 AMG","GLA","GLA 35 AMG","GLA 45 AMG","GLB","GLB 35 AMG","GLC","GLC 43 AMG","GLC 63 AMG","GLE","GLE 53 AMG","GLE 63 AMG","GLS","GLS 63 AMG","SL","SL 63 AMG","AMG GT"],
+ "VW":["up!","Polo","Polo GTI","Golf","Golf GTI","Golf R","T-Cross","Taigo","T-Roc","T-Roc R","Tiguan","Touran","Touareg","Passat","Arteon","Caddy","Multivan","California","Transporter","Amarok"],
+ "Porsche":["Macan","Cayenne","Panamera","911","718"],
+ "Cupra":["Formentor","Leon","Ateca","Terramar"],
+ "Seat":["Mii","Ibiza","Leon","Arona","Ateca","Tarraco","Alhambra"],
+ "Skoda":["Fabia","Scala","Octavia","Octavia RS","Superb","Kamiq","Karoq","Kodiaq"],
+ "Toyota":["Aygo X","Yaris","GR Yaris","Yaris Cross","Corolla","C-HR","RAV4","Highlander","Camry","Prius","Land Cruiser","Hilux","Proace","GR Supra","GR86"]
+};
+
+const LOGO_W='data:image/png;base64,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',LOGO_D='data:image/png;base64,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';
+const FLOW=['dati','auto','anno','budget','pay','trade','tradeinfo','call'];
+const NOTES={
+ dati:[["Pagina 1",["Il contatto è salvato già qui: chi abbandona dopo si richiama o va in remarketing.","Nel CRM: il lead entra in GoHighLevel con tag \"pagina 1\"."]],
+       ["Mobile, senza scroll",["Ogni pagina sta in una schermata di telefono: il lead non scorre mai.","Campi alti 50px e testo 16px: iPhone non fa zoom.","Tastiera numerica per il telefono, tastiera email per l'email."]]],
+ auto:[["Pagina 2",["Marche come pulsanti: un tocco invece di tre. Solo le 9 trattate più \"Altro\".","Con \"Altro\" compare un solo campo libero per marca e modello.","Modello obbligatorio. Lista per marca come su AutoScout24: modelli base (senza Avant, Coupé, Touring…), senza elettrici, con le versioni sportive vicino al modello (S3 e RS3 dopo A3, AMG dopo la classe) e \"Altro…\"."]]],
+ anno:[["Pagina 3",["Anno e km sono campi aperti: sul telefono compare solo il tastierino numerico e le lettere vengono ignorate.","Esclusione automatica: se l'anno è precedente a 5 anni fa (oggi prima del "+(new Date().getFullYear()-5)+") o i km sono oltre 80'000, premendo Continua il lead va alla pagina fuori target.","Nel CRM resta con tag \"fuori target auto\": niente chiamate dal team."]]],
+ budget:[["Pagina 4",["\"Meno di 30'000\" si può scegliere: premendo Continua il lead va alla pagina fuori target e non vede più il resto.","Nel CRM resta con tag \"fuori budget\": niente chiamate dal team."]]],
+ pay:[["Pagina 5",["Leasing apre la rata mensile (300-500 / 500-700 / 700-1'000 / oltre 1'000).","La tempistica è qui, insieme al pagamento.","\"Più avanti\" può prenotare, ma nel CRM va segnato come lead tiepido."]]],
+ trade:[["Pagina 6",["Solo Sì / No. Con No si salta direttamente alla chiamata."]]],
+ tradeinfo:[["Pagina 7 (solo se permuta Sì)",["Marca e modello obbligatori, anno e km facoltativi.","\"Leasing ancora aperto?\" Sì / No: con Sì compare il saldo attuale, obbligatorio anche se indicativo."]]],
+ call:[["Pagina 8",["È il punto di vendita della A2: il form non finisce senza prenotazione.","In produzione: calendario GoHighLevel con gli slot veri, nello stesso stile.","Solo chiamata, niente videochiamata: chiamiamo al numero della pagina 1.","Chi abbandona qui: richiamo entro un'ora o audio di Beppe."]]],
+ thanks:[["Conferma",["La VSL di Beppe spiega cosa succede in chiamata e serve ad alzare lo show rate.","Evento di conversione Meta qui: è la chiamata prenotata, non il lead.","Promemoria WhatsApp il giorno prima e il giorno stesso, da impostare in GoHighLevel."]]],
+ out:[["Fuori target",["Arriva qui chi sceglie un budget sotto i 30'000 CHF, oppure cerca un'auto con più di 5 anni o più di 80'000 km.","Il contatto è già nel CRM dalla pagina 1: tag \"fuori budget\", nessuna chiamata."]]]
+};
+const TRACK=["Un evento per ogni pagina (pagina_1 … pagina_8, chiamata_prenotata) per vedere dove si perde gente."];
+
+let cur='dati',outReason='budget';
+const MAX_AGE=5,MAX_KM=80000;
+const $=id=>document.getElementById(id);
+const val=n=>{const el=document.querySelector(`input[name="${n}"]:checked`);return el?el.value:""};
+const phone=()=>`${$('f-prefix').value.split(' ')[1]} ${$('f-phone').value.trim()||'79 123 45 67'}`;
+
+const ERR={name:'Nome non valido',phone:'Numero non valido',email:'Email non valida',model:'Scrivi il modello',year:'Errato',km:'Manca',tbrand:'Manca',tmodel:'Manca',tsaldo:'Manca'};
+document.querySelectorAll('[data-req]').forEach(f=>{const e=f.querySelector(':scope > .err');if(e)e.textContent=ERR[f.dataset.req]||'Scegli'});
+const bWrap=$('brands');
+Object.keys(MODELS).forEach(b=>bWrap.insertAdjacentHTML('beforeend',`<label class="choice"><input type="radio" name="brand" value="${b}"><span>${b}</span></label>`));
+bWrap.insertAdjacentHTML('beforeend','<label class="choice wide"><input type="radio" name="brand" value="Altro"><span>Altro</span></label>');
+
+const dWrap=$('days'),sWrap=$('slots');
+const dn=["Dom","Lun","Mar","Mer","Gio","Ven","Sab"],mn=["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"];
+let d=new Date(),k=0;
+while(k<6){d.setDate(d.getDate()+1);if(d.getDay()===0||d.getDay()===6)continue;k++;
+  const v=`${dn[d.getDay()]} ${d.getDate()} ${mn[d.getMonth()]}`;
+  dWrap.insertAdjacentHTML('beforeend',`<label class="choice day"><input type="radio" name="day" value="${v}"><span><em>${dn[d.getDay()]}</em><small>${d.getDate()}</small><em>${mn[d.getMonth()]}</em></span></label>`)}
+["09:00","10:00","11:00","14:00","15:00","16:00","17:00","18:00","18:30"].forEach(t=>sWrap.insertAdjacentHTML('beforeend',`<label class="choice"><input type="radio" name="slot" value="${t}"><span>${t}</span></label>`));
+
+document.addEventListener('change',e=>{
+  const t=e.target;
+  if(t.name==='brand'){const m=$('f-model'),o=$('f-model-other'),altro=val('brand')==='Altro';
+    $('lblModel').innerHTML=(altro?'Marca e modello':'Modello')+' <span class="req">*</span>';
+    $('errModel').textContent=altro?'Scrivi marca e modello':'Scrivi il modello';
+    m.hidden=altro;o.value='';
+    if(altro){o.hidden=false;o.placeholder='Scrivi marca e modello che cerchi';o.setAttribute('aria-label','Marca e modello')}
+    else{o.hidden=true;o.placeholder='Scrivi il modello che cerchi';m.disabled=false;
+      m.innerHTML='<option value="">Seleziona il modello</option>'+MODELS[val('brand')].map(x=>`<option>${x}</option>`).join('')+'<option value="altro">Altro…</option>'}}
+  if(t.id==='f-model'){const o=$('f-model-other');o.hidden=t.value!=='altro';if(!o.hidden)o.focus()}
+  if(t.name==='pay')$('rateBox').hidden=val('pay')!=='Leasing';
+  if(t.name==='tlease')$('saldoBox').hidden=val('tlease')!=='si';
+  if(t.name==='day'||t.name==='slot'){const dd=val('day'),ss=val('slot');$('sum').hidden=!(dd&&ss);
+    if(dd&&ss)$('sum').innerHTML=`<b>${dd} · ${ss}</b><span>Ti chiamiamo al ${phone()}</span>`}
+  const f=t.closest('.field');if(f)f.classList.remove('invalid');
+});
+document.addEventListener('input',e=>{
+  if(e.target.classList.contains('num'))e.target.value=e.target.value.replace(/\D/g,'');
+  const f=e.target.closest('.field');if(f)f.classList.remove('invalid')});
+
+function check(p){
+  const bad=[],q=id=>$(id).value.trim();
+  if(p==='dati'){if(q('f-name').length<3)bad.push('name');if(q('f-phone').replace(/\D/g,'').length<7)bad.push('phone');
+    if(!/^\S+@\S+\.\S+$/.test(q('f-email')))bad.push('email');if(!$('f-privacy').checked)bad.push('privacy')}
+  if(p==='auto'){if(!val('brand'))bad.push('brand');
+    const m=q('f-model'),altro=val('brand')==='Altro';
+    if(altro?!q('f-model-other'):(!m||(m==='altro'&&!q('f-model-other'))))bad.push('model')}
+  if(p==='anno'){const y=+q('f-year');if(q('f-year').length!==4||y<1990||y>2027)bad.push('year');if(q('f-km')==='')bad.push('km')}
+  if(p==='budget'&&!val('budget'))bad.push('budget');
+  if(p==='pay'){if(!val('pay'))bad.push('pay');if(val('pay')==='Leasing'&&!val('rate'))bad.push('rate');if(!val('when'))bad.push('when')}
+  if(p==='trade'&&!val('trade'))bad.push('trade');
+  if(p==='tradeinfo'){if(!q('t-brand'))bad.push('tbrand');if(!q('t-model'))bad.push('tmodel');
+    if(!val('tlease'))bad.push('tlease');if(val('tlease')==='si'&&!q('t-saldo'))bad.push('tsaldo')}
+  if(p==='call'){if(!val('day'))bad.push('day');if(!val('slot'))bad.push('slot')}
+  document.querySelectorAll(`[data-step="${p}"] [data-req]`).forEach(f=>f.classList.toggle('invalid',bad.includes(f.dataset.req)));
+  if(bad.length){const first=document.querySelector(`[data-step="${p}"] .invalid`);first&&first.scrollIntoView({behavior:'smooth',block:'center'})}
+  return !bad.length;
+}
+function nextOf(p){
+  if(p==='budget'&&val('budget')==='lt30'){outReason='budget';return 'out'}
+  if(p==='anno'&&(+$('f-year').value<new Date().getFullYear()-MAX_AGE||+$('f-km').value>MAX_KM)){outReason='auto';return 'out'}
+  if(p==='trade'&&val('trade')==='no')return 'call';
+  if(p==='call')return 'thanks';
+  return FLOW[FLOW.indexOf(p)+1];
+}
+function prevOf(p){
+  if(p==='call')return val('trade')==='si'?'tradeinfo':'trade';
+  if(p==='out')return outReason==='auto'?'anno':'budget';
+  const i=FLOW.indexOf(p);return i>0?FLOW[i-1]:null;
+}
+function renderNotes(p){
+  const html=(NOTES[p]||[]).map(([h,li])=>`<div class="note"><h4>${h}</h4><ul>${li.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')
+   +`<div class="note"><h4>Misurare</h4><ul>${TRACK.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
+  $('notes').innerHTML=html;$('notesMobile').innerHTML=html;
+}
+function show(p){
+  if(p==='outauto'){outReason='auto';p='out'}else if(p==='out'&&cur!=='out'&&!event_fromFlow){outReason='budget'}
+  cur=p;
+  if(p==='out'){$('outText').dataset.c=outReason==='auto'?'CX.4':'CX.2';
+    $('outText').textContent=outReason==='auto'?"Trattiamo auto recenti per poter offrire un servizio più sicuro e affidabile al cliente, ma clicca qui sotto: magari abbiamo qualcosa che fa al caso tuo!":"Purtroppo il budget è insufficiente per il servizio ekkecars ma clicca qui sotto per sapere se abbiamo qualcosa che può fare al caso tuo!"}
+  document.querySelectorAll('.step').forEach(el=>el.classList.toggle('on',el.dataset.step===p));
+  const inFlow=FLOW.includes(p),white=p==='thanks'||p==='out';
+  $('col').classList.toggle('thanks',white);
+  $('logo').src=white?LOGO_D:LOGO_W;
+  $('ctaBar').hidden=!inFlow;
+  $('back').style.visibility=(prevOf(p)&&p!=='thanks')?'visible':'hidden';
+  if(inFlow){
+    const t=$('ctaText');t.dataset.c=p==='call'?'B2':'B1';t.textContent=p==='call'?'Conferma la chiamata':'Continua';
+  }
+  if(p==='thanks'){
+    const name=$('f-name').value.trim().split(' ')[0]||'Nome';
+    $('appt').innerHTML=`<b>${val('day')||'Ven 23 ott'} · ${val('slot')||'15:00'}</b><span class="slot" data-c="CT.3">${name}, ti chiamiamo al ${phone()}</span>`;
+  }
+  document.querySelectorAll('.review [data-go]').forEach(b=>b.setAttribute('aria-current',b.dataset.go===(p==='out'&&outReason==='auto'?'outauto':p)));
+  renderNotes(p);window.scrollTo({top:0});
+}
+let event_fromFlow=false;
+$('next').addEventListener('click',()=>{if(!check(cur))return;const n=nextOf(cur);event_fromFlow=true;show(n);event_fromFlow=false});
+$('back').addEventListener('click',()=>show(prevOf(cur)));
+document.querySelectorAll('.review [data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));
+$('menuBtn').addEventListener('click',()=>{const o=document.body.classList.toggle('menu-open');$('menuBtn').setAttribute('aria-expanded',o);$('menuBtn').textContent=o?'×':'≡'});
+document.querySelectorAll('.review [data-go]').forEach(b=>b.addEventListener('click',()=>{document.body.classList.remove('menu-open');$('menuBtn').textContent='≡'}));
+$('toggleNotes').addEventListener('click',e=>{const on=$('notesMobile').classList.toggle('on');e.currentTarget.setAttribute('aria-pressed',on)});
+$('toggleCodes').addEventListener('click',e=>{const on=document.body.classList.toggle('codes');e.currentTarget.setAttribute('aria-pressed',on)});
+document.body.classList.remove('codes');
+show('dati');
+</script>
