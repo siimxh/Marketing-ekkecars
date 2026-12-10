@@ -27,8 +27,9 @@ Una landing per il servizio B2C di ekkecars, **alternativa** al nuovo sito che D
 | Perimetro | Questa sessione fa **solo la landing B2C**. La landing B2B (Service Network) Simone forse la rifà in un'altra sessione | 10/12 |
 | Conversione | **Form multi-step in fondo alla pagina, il più snello possibile**, che finisce con la **prenotazione di una call telefonica di 15 minuti sul calendario di Loris**. La call serve solo a conoscere le esigenze del cliente, prima della proposta vera | 10/12 |
 | Form, primo step | **Nome, cognome, telefono**. Email **facoltativa**. Le risposte si salvano step per step, così chi abbandona a metà resta comunque come lead | 10/12 |
-| Form, step successivi | Da definire. Simone ha passato il funnel multi-step fatto in un'altra sessione, ora in `strumenti/funnel-multistep/`: è un **candidato**, non una scelta. Va adattato (email facoltativa, form il più snello possibile) | 10/12 |
+| Form, step successivi | Da definire. Base: il multi-step di **Loris** (wireframe non finito) in `strumenti/funnel-multistep/`. Simone lo **ristruttura come strumento** in una sua versione, più snella; nel repo restano tutte e due. Email facoltativa. Dati non confermati del wireframe: si verificano più avanti | 10/12 |
 | Metodo di lavoro | La landing si costruisce **sezione per sezione**, piano, con la massima attenzione a ogni passaggio | 10/12 |
+| Reddito e impiego | **Non si chiedono.** Solo la **rata mensile** pensata, e solo per chi sceglie il leasing | 10/12 |
 | Skill di scrittura | **Non chiusa.** Andrei Pascu è la candidata più adatta, ma prima Simone vuole fare dei test sul copy che tirano fuori le skill per questo lavoro | 10/12 |
 | Copy sopra il form | Deve rendere **chiarissimi** il passo successivo e il **perché parlare con Loris**: è quello che regge la richiesta di nome e telefono al primo step | 10/12 |
 | Calendario | Nella pagina un **segnaposto** per la prenotazione (il link vero di Loris non c'è). Il carico di call su Loris si affronta quando i lead aumentano | 10/12 |
@@ -40,7 +41,7 @@ Una landing per il servizio B2C di ekkecars, **alternativa** al nuovo sito che D
 1. ~~Pagina unica o piccolo sito con più pagine.~~ Deciso: pagina unica (10/12).
 2. ~~Azione di conversione principale.~~ Deciso: form snello multi-step + call di 15 minuti con Loris (10/12). Aperti: step dopo il primo, telefono/WhatsApp come secondari.
 3. Skill di scrittura. **Rimandata ai test** (10/12): candidata Andrei Pascu.
-4. Se il form chiede reddito e tipo di impiego (nouvest lo fa; il repo dice che la solvibilità non va nelle CTA).
+4. ~~Reddito e impiego nel form.~~ Deciso: no, solo la rata mensile per il leasing (10/12).
 5. Sezioni, ordine, prove (recensioni, 408 auto vendute, nomi dei clienti).
 6. Materiale visivo.
 
