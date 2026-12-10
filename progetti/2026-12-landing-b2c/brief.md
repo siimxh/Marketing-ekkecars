@@ -25,10 +25,15 @@ Una landing per il servizio B2C di ekkecars, **alternativa** al nuovo sito che D
 |-|-|-|
 | Formato | **Pagina unica** a scorrimento, almeno per ora. Privacy e condizioni generali linkate a quelle esistenti | 10/12 |
 | Perimetro | Questa sessione fa **solo la landing B2C**. La landing B2B (Service Network) Simone forse la rifà in un'altra sessione | 10/12 |
+| Conversione | **Form multi-step in fondo alla pagina, il più snello possibile**, che finisce con la **prenotazione di una call telefonica di 15 minuti sul calendario di Loris**. La call serve solo a conoscere le esigenze del cliente, prima della proposta vera | 10/12 |
+| Form, primo step | **Nome, cognome, telefono**. Email **facoltativa**. Le risposte si salvano step per step, così chi abbandona a metà resta comunque come lead | 10/12 |
+| Form, step successivi | Da definire. Simone passa la bozza di un multi-step fatto in passato | 10/12 |
+
+> La call con Loris fa parte della proposta di Simone: Loris non l'ha approvata. Per ora sta solo qui, non in `contesto/`.
 
 ## Da decidere in sessione
 1. ~~Pagina unica o piccolo sito con più pagine.~~ Deciso: pagina unica (10/12).
-2. Azione di conversione principale (form a più passi tipo configuratore, calendario con Loris, WhatsApp, telefono).
+2. ~~Azione di conversione principale.~~ Deciso: form snello multi-step + call di 15 minuti con Loris (10/12). Aperti: step dopo il primo, telefono/WhatsApp come secondari.
 3. Skill di scrittura.
 4. Se il form chiede reddito e tipo di impiego (nouvest lo fa; il repo dice che la solvibilità non va nelle CTA).
 5. Sezioni, ordine, prove (recensioni, 408 auto vendute, nomi dei clienti).
