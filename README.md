@@ -5,7 +5,7 @@ Molti progetti qui sono **proposte personali** di Simone, non lavori commissiona
 
 - **Chi lavora qui:** Simone (marketing). Loris rivede i lavori commissionati.
 - **Chi decide:** Beppe (Giuseppe) ha l'ultima parola prima di qualsiasi messa online.
-- Le regole per le sessioni di Claude sono in `CLAUDE.md`.
+- Le regole per le sessioni di Claude sono in `CLAUDE.md`. I promemoria della regia (branch da unire) sono in `REGIA.md`.
 
 ## Struttura
 

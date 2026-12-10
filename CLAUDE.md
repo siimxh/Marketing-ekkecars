@@ -29,4 +29,4 @@ Lavori per Simone sul marketing B2C di ekkecars. Italiano, tono diretto e inform
 ## Git
 - Lavori sul branch della tua sessione e lo pushi a fine lavoro. **Non toccare `main`.**
 - `main` lo tiene la sessione di regia ("PANNELLO DI CONTROLLO KK"), che unisce i branch.
-- Le modifiche a `contesto/` segnalale nel messaggio finale a Simone, così la regia le porta su `main`.
+- Le modifiche a `contesto/` e quelle di struttura (cartelle nuove in cima al repo, cambi al `README.md` principale o a questo file) segnalale nel messaggio finale a Simone, così la regia le porta su `main`. La regia le annota in `REGIA.md`.
