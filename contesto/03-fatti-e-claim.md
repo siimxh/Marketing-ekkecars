@@ -20,6 +20,10 @@
 | Restituzione | L'auto si può **restituire entro 14 giorni** dalla firma |
 | Garanzia | Ogni auto ha una **garanzia minima di 12 mesi** |
 | Consulenza | Onesta su prezzo e leasing: sostenibilità della rata oggi + rivendibilità futura, anche quando la risposta è no |
+| Leasing | **Controlliamo noi le clausole del leasing** per il cliente (chilometri, riscatto, riconsegna) |
+| Dopo la consegna | **Ekkecars segue il cliente anche dopo** la consegna |
+
+> Leasing e "dopo la consegna" confermati da Simone il 10/12/2026 (ricerca pain). Come segue il cliente nel concreto (chi, quali canali, il service) non è ancora specificato: non inventare dettagli.
 
 > Restituzione e garanzia sono **vere** (confermate da Simone il 03/12/2026). Nell'ad di settembre non si citavano per scelta, per non accumulare rassicurazioni: se usarle si decide progetto per progetto.
 

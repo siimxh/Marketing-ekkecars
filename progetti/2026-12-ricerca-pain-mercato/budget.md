@@ -40,3 +40,33 @@
 | YouTube | Commenti a video svizzeri su leasing e acquisto | 0,40 |
 | Trustpilot | Servizi online svizzeri (Carvolution, gowago, AutoScout24, Comparis) | 0,30 |
 | Riserva | | 0,40 |
+
+## Fase 2 (10/12) – spesa reale
+
+| Data | Canale | Cosa | Voci | Costo $ |
+|-|-|-|-:|-:|
+| 10/12 | Reddit | r/zurich, r/bern, r/basel (DE), URL di ricerca | 76 (~10 utili) | 0,172 |
+| 10/12 | Reddit | r/geneva, r/lausanne, r/romandie (FR) | 64 (~8 utili) | 0,252 |
+| 10/12 | Reddit | r/askswitzerland, 6 ricerche (ignorate dallo strumento: post recenti generici) | 100 (~10 utili) | 0,400 |
+| 10/12 | Google Maps | 10 sedi (Romandia, Ticino, Basilea, Berna, usato), 1-3★ dal 2020 | 180 | 0,198 |
+| 10/12 | Web-fetch | 12 pagine Trustpilot + 2 moneyland | ~200 | ~0,05-0,15 (stima, a evento) |
+| | | **Totale fase 2** | | **~1,10** |
+| | | **Totale finora (pilota + fase 2)** | | **~1,90-2,00 su 5** |
+
+I run veri (Reddit e Google) sommano 1,81 $ (`usageTotalUsd` di 11 run). Le chiamate web-fetch non risultano nella lista dei run e sono stimate: il dato esatto è nella console Apify → Usage.
+
+## Resa per canale (pilota + fase 2)
+
+| Canale | Speso $ | Voci codificate | $ per voce |
+|-|-:|-:|-:|
+| Reddit | 1,38 | 98 | ~0,014 |
+| Google Maps | 0,42 | 307 | ~0,0014 |
+| Trustpilot (web-fetch) | ~0,10 | 131 | ~0,001 |
+
+**Lezioni**
+- Reddit in tedesco e francese è vuoto sulle auto: smettere di spenderci. r/askswitzerland ignora le ricerche quando si chiedono più post.
+- Trustpilot con web-fetch costa quasi niente e porta le voci su leasing, abo e riconsegna. Si filtra con `?stars=1&stars=2` e si sfoglia con `?page=2`.
+- La ricerca Google Maps per città sbaglia spesso posto: meglio dare il nome esatto della sede.
+
+## Resto del test
+Restano **~3 $** dei 5 del test. Proposta: **fase 3 Italia** (~1-1,5 $: Trustpilot e recensioni Google di concessionari e leasing italiani, forum come quattroruote) e una riserva per completare la Svizzera italiana (Google Ticino ~0,5 $).
