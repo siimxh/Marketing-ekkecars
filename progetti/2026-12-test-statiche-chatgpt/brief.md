@@ -24,6 +24,16 @@ Produrre e rivedere concept statici per il B2C di ekkecars e avere materiale con
 
 Vedi [feedback immagine per immagine](feedback.md).
 
+## Revisione del 10 dicembre 2026
+
+- Una statica deve offrire subito un risultato per cui valga la pena cliccare. Le promesse più interessanti sono economiche o fanno evitare una rinuncia concreta sull’auto.
+- Il tono può essere competitivo e diretto. Su N01 si testa una sfida chiara, «Sfidaci a batterlo», con un’offerta da confrontare come esito del clic.
+- Nel leasing far vedere il caso di rata bassa e prezzo alto per tenere l’auto. Usare le condizioni effettive dell’offerta per descrivere l’acquisto a fine contratto.
+- Ascolto, consulenza, consegna, valutazione gratuita della permuta e prova sociale possono sostenere una promessa principale. Dare loro spazio in funzione dell’esito che interessa al cliente.
+- Se il pain richiede di raccontare una storia per farlo riconoscere, valutare il video. Brand e stili visivi possono variare da una creatività all’altra.
+
+Vedi [N01–N10, riscontro e direzione](feedback-n01-n10.md).
+
 ## Contesto
 
 Per servizio, pubblico, fatti e scrittura, vedi [contesto B2C](../../contesto/).
