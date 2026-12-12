@@ -5,6 +5,7 @@
 ## Link
 - **Google Doc del report:** https://docs.google.com/document/d/18wBnNK3Qe3JLgoPgg9a4qsDTvya4pn_3KuiyLlxtCRQ/edit
 - Decisioni: `brief.md`
+- **Guida per rifare la ricerca in un'altra sessione:** `GUIDA-METODO.md`
 - Report del pilota: `report/01-pilota.md` · fase 2: `report/02-fase2.md`
 - Spesa Apify per canale: `budget.md`
 - Dati codificati (anonimi): `fonti/voci-codificate.csv` · script di codifica: `fonti/codifica-pilota.py` · ID dei dataset Apify: `fonti/README.md`
