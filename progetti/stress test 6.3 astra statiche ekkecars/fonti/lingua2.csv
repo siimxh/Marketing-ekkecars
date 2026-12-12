@@ -1,0 +1,324 @@
+id,lingua,nota
+352,FR,
+353,FR,
+354,FR,Possibile +P2. Costi e perdita di visibilità dello storico alla rivendita.
+355,FR,Verificare +P17 per fatturazione di servizi dichiarati in garanzia.
+356,FR,
+357,FR,
+358,FR,
+359,FR,
+360,FR,
+361,FR,"Togliere P18. Giudizio finale e assistenza, nessun addebito esplicito."
+362,FR,
+363,FR,
+364,FR,
+365,FR,Richiesta di noleggio van. Separare da vendita B2C.
+366,FR,
+367,FR,Oscurare nomi se citato.
+368,FR,
+369,FR,Aggiungere P3. Tentativi di contatto ripetuti senza risposta.
+370,FR,
+371,FR,
+372,FR,
+373,FR,
+374,FR,
+375,FR,
+376,FR,"Dubbio P16. Invecchiamento e costi di manutenzione, svalutazione non esplicita."
+377,FR,Possibile +P3. Prenotazione fallita via più canali.
+378,ND,"Catalano. Esperienza di viaggio in Svizzera, fuori dalle quattro lingue."
+379,FR,
+380,FR,
+381,FR,
+382,EN,
+383,FR,P17 da verificare. Testo interrotto prima della risposta.
+384,FR,
+385,FR,
+386,ND,Polacco. Ipotizzabile anche P3. Fuori dalle quattro lingue.
+387,FR,
+388,FR,"Valutare P10 al posto di P9. Tempistica della prima rata, non una commissione."
+389,FR,"Aggiungere P3. P17 da confermare, non indica il tipo di garanzia."
+390,FR,
+391,FR,P1 certo. P17 non esplicito nel frammento.
+392,FR,Possibile +P4 per rifornimento promesso.
+393,FR,Possibile +P17. Copertura riconosciuta ma smarrito il documento.
+394,FR,
+395,FR,
+396,FR,
+397,FR,"Fattura già saldata, non necessariamente nuovo addebito."
+398,FR,
+399,FR,
+400,DE,"Togliere P21 salvo prova. Freni dopo un anno, nessuna difformità iniziale documentata."
+401,DE,
+402,IT,
+403,IT,Aggiungere P7 e P1. P17 non documentato. Acquisto sotto soglia.
+404,IT,
+405,IT,
+406,IT,
+407,IT,P21 ambiguo. Non specifica usato né difformità.
+408,EN,
+409,DE,"P17 da confermare. Nel frammento compare guasto, non rifiuto della garanzia."
+410,DE,P17 da confermare. Risposta troncata.
+411,DE,Escludere dal campione auto. È una moto.
+412,DE,
+413,DE,
+414,DE,
+415,DE,
+416,DE,"P3 certo, manca una clausola contestata per P10."
+417,DE,
+418,DE,
+419,DE,"P9 dubbio. Sollecito, importo addebitato non visibile."
+420,DE,
+421,DE,"P1 improprio. Critica al prodotto, apprezza il garage."
+422,DE,P10 più aderente di P18 se P18 richiede addebiti. Meno km del previsto.
+423,DE,
+424,DE,
+425,DE,"Possibile +P1, aggiornamento fallito."
+426,DE,Possibile +P21 per difetto alla prima uscita.
+427,DE,
+428,DE,
+429,DE,
+430,DE,P9 non dimostrato. Recapito non aggiornato.
+431,DE,"P4 da verificare, manca esito sulla polizza."
+432,DE,"Ricondurre a costi di utilizzo P12. Ricarica pubblica, non officina."
+433,DE,
+434,DE,
+435,DE,
+436,DE,Scortesia al telefono. Non è assenza di risposta.
+437,DE,
+438,DE,
+439,DE,
+440,DE,
+441,IT,Testo troncato. Acquisto sotto soglia.
+442,ND,"Ungherese. Auto assente, verificare +P23, fuori dalle quattro lingue."
+443,DE,
+444,DE,
+445,DE,Oscurare cognome se citato.
+446,DE,"Esportazione, non importazione. Testo troncato."
+447,DE,
+448,DE,
+449,DE,
+450,DE,
+451,DE,"Risposta poco utile, differente da mancata risposta."
+452,DE,
+453,DE,
+454,DE,"Aggiungere P3, nessuna risposta per settimane."
+455,DE,
+456,DE,
+457,DE,
+458,DE,
+459,DE,P1 anziché P6. Visita per problema al veicolo.
+460,DE,Possibile +P23 se si includono le prenotazioni disattese.
+461,DE,
+462,DE,
+463,DE,Prezzo annunciato prima. Distinguere costo sgradito da costo nascosto.
+464,DE,
+465,DE,
+466,DE,
+467,DE,Possibile +P1 per qualità del lavoro.
+468,DE,
+469,DE,
+470,DE,
+471,DE,
+472,DE,
+473,DE,
+474,DE,
+475,DE,
+476,DE,
+477,DE,
+478,DE,
+479,DE,"Verificare +P1, ripetuti tentativi di riparazione."
+480,DE,
+481,DE,
+482,DE,Aggiungere P5. Contrasto prima e dopo acquisto.
+483,DE,
+484,DE,
+485,DE,
+486,DE,"Arrivo a vuoto. Disponibilità differita, non auto già venduta."
+487,DE,"Date interne incompatibili, non dedurre durata."
+488,DE,
+489,DE,
+490,FR,Possibile +P1 e P2. Acquisto sotto soglia.
+491,FR,
+492,EN,Acquisto sotto soglia.
+493,DE,
+494,DE,
+495,DE,"Escludere dal conteggio stretto P2. Solo giudizio di prezzo, nessuna officina esplicita."
+496,DE,
+497,DE,
+498,DE,
+499,DE,
+500,DE,
+501,DE,
+502,DE,
+503,DE,"Testo troncato, manca confronto tra le due offerte. Oscurare iniziale."
+504,DE,
+505,DE,Richiesta tra sedi. Manca risposta del venditore.
+506,DE,
+507,DE,
+508,DE,"P1 più documentato di P17, non emerge rifiuto di garanzia."
+509,DE,
+510,DE,
+511,DE,P1 anziché P6. Prenotazione di assistenza.
+512,DE,
+513,DE,
+514,DE,"Possibile +P1, cinque tentativi senza soluzione."
+515,EN,"Classificato sulla parte visibile, inglese."
+516,DE,
+517,DE,
+518,DE,
+519,DE,
+520,DE,Possibile +P3 per irreperibilità.
+521,DE,
+522,DE,
+523,DE,
+524,DE,
+525,DE,
+526,DE,
+527,DE,
+528,DE,P3 e P17 non verificabili nel frammento.
+529,DE,Sostituire P7 con P3. Non si parla di valutazione.
+530,FR,Aggiungere P7 e P3. Offerta di ritiro e richiamo mancato.
+531,FR,P24 sì. Distinguere manutenzione gratuita da garanzia.
+532,DE,
+533,DE,
+534,DE,
+535,DE,"Più frammenti, periodo ambiguo. Verificare unità e P2."
+536,EN,
+537,FR,
+538,EN,
+539,ND,Solo sintesi. Non è chiaro il problema.
+540,EN,
+541,EN,
+542,ND,Solo sintesi. Differenza tra offerte non documentata.
+543,EN,
+544,DE,
+545,ND,
+546,DE,
+547,ND,
+548,DE,
+549,DE,
+550,ND,
+551,ND,
+552,ND,
+553,DE,
+554,ND,
+555,IT,Lingua segnalata. P10 non ricostruibile dal solo estratto.
+556,ND,
+557,DE,
+558,ND,
+559,ND,
+560,DE,
+561,ND,
+562,DE,
+563,DE,"Data originale ambigua, non inferire giorno."
+564,DE,P18 generico. Critica il servizio a fine contratto senza importo.
+565,EN,
+566,DE,
+567,FR,
+568,DE,
+569,ND,"Possibile P23. Venduta durante il viaggio, annuncio non confermato."
+570,DE,
+571,ND,
+572,ND,
+573,DE,
+574,ND,
+575,EN,"Lingua segnalata, nessuna citazione testuale."
+576,DE,
+577,EN,
+578,EN,
+579,ND,
+580,ND,
+581,FR,
+582,DE,
+583,FR,Lingua segnalata nella sintesi originale.
+584,ND,
+585,DE,
+586,FR,
+587,DE,
+588,IT,
+589,FR,Verificare possibile sovrapposizione con ID 358. Non unire senza prova.
+590,DE,
+591,ND,Garanzia non esplicita nella sintesi.
+592,FR,"La fine del leasing è esplicita, un addebito no."
+593,ND,
+594,DE,
+595,ND,
+596,ND,Spagnolo secondo la sintesi. Fuori dalle quattro lingue.
+597,IT,
+598,FR,Lingua segnalata nella sintesi originale.
+599,ND,
+600,FR,
+601,FR,
+602,EN,
+603,ND,Vendita via piattaforma non equivale a permuta.
+604,ND,
+605,EN,
+606,ND,
+607,DE,
+608,DE,
+609,DE,
+610,FR,
+611,FR,Lingua segnalata nella sintesi originale.
+612,ND,
+613,ND,
+614,ND,
+615,FR,Lingua segnalata nella sintesi originale.
+616,ND,
+617,FR,
+618,FR,
+619,ND,
+620,ND,
+621,ND,"Una voce, anche se riporta più casi."
+622,ND,
+623,ND,
+624,DE,
+625,EN,
+626,FR,Lingua segnalata nella sintesi originale.
+627,IT,Lingua segnalata nella sintesi originale.
+628,ND,
+629,ND,
+630,ND,
+631,DE,"Voce generica, officina non esplicita."
+632,DE,
+633,DE,
+634,ND,
+635,ND,
+636,DE,
+637,ND,
+638,DE,
+639,ND,
+640,DE,Togliere P24 se richiede importazione. Veicolo di altro rivenditore.
+641,ND,
+642,DE,
+643,ND,
+644,DE,
+645,ND,
+646,ND,
+647,DE,
+648,DE,
+649,ND,
+650,ND,
+651,ND,
+652,ND,
+653,ND,
+654,ND,
+655,DE,Abbonamento. Non utilizzare la cifra come costo di leasing.
+656,DE,
+657,ND,
+658,ND,
+659,DE,
+660,DE,
+661,ND,
+662,ND,
+663,DE,"Percezioni dichiarate, non dati verificati di provenienza o tasso."
+664,ND,
+665,DE,
+666,ND,
+667,ND,
+668,DE,
+669,ND,
+670,DE,
+671,ND,
+672,ND,
+673,DE,
+674,ND,
