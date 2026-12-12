@@ -9,3 +9,4 @@ Proposta personale · 12 dicembre 2026 · B2C Svizzera
 - Spesa esterna 0 $. Nessuna autorizzazione presunta per strumenti a pagamento. I costi storici restano nel progetto originale. Verifica del pilota storico già discusso il 10/12, poi estensione pubblica gratuita, come da richiesta di proseguire. Nessun aggiornamento al vecchio documento condiviso o a main.
 - Il limite pratico è l'accesso a fonti verificabili, nella finestra di esecuzione. Si registrano anche le lacune. Non si può censire ogni esperienza svizzera.
 - Decisione editoriale. Ogni problema deve cambiare una scelta d'acquisto e avere una risposta documentata in contesto/03. Voci singole e ipotesi non documentate non diventano statistiche di vendita.
+- Conferma esplicita 12/12. Esclusivamente risorse gratuite, tetto esterno zero.
