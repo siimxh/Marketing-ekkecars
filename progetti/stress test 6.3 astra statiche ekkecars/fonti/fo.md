@@ -20,7 +20,7 @@ Le discussioni si ritrovano tramite gli URL per voce nel CSV. Selezione per tito
 
 ## Decisioni di codifica e scoperte
 
-- P25 «Con i bambini, quale auto ci basta?» include la necessità concreta di spazio, seggiolini o uso familiare. Un'auto citata da un genitore senza problema non basta. 9 voci in sei discussioni. Il post 7321/1 parla di un'offerta da 68 mila franchi e del rischio di pentirsene. Il post 8120/1 ha budget 25 mila. Il mercato osservato è più largo del target.
+- P25 «Con i bambini, quale auto ci basta?» include la necessità concreta di spazio, seggiolini o uso familiare. Un'auto citata da un genitore senza problema non basta. 9 voci in sette discussioni. Il post 7321/1 parla di un'offerta da 68 mila franchi e del rischio di pentirsene. Il post 8120/1 ha budget 25 mila. Il mercato osservato è più largo del target.
 - P26 «Ho dovuto scegliere in fretta» è un segnale provvisorio con un solo caso francese, 5356/9. Mai promettere consegna in 48 ore. Si può proporre la ricerca e l'offerta entro 48 ore.
 - P27 «Come la ricarico dove parcheggio?» comprende anche l'ansia per la batteria usando ricariche rapide. Le quattro voci provengono dallo stesso thread, 8704. Nessuna prova per promettere installazione o durata della batteria.
 - P10 indica dubbi sulle clausole, P18 il conto alla fine, reale o temuto. In 438101/10 gli 8’400 franchi sono un esempio ipotetico, non una fattura. In 144282/1 un cliente racconta la grandine il giorno prima della riconsegna e una fattura assicurativa contestata. In 204107/14 il cliente non vorrebbe l'auto se non potesse acquistarla. Importa anche la tempistica della domanda, prima di scegliere il leasing.
