@@ -1,0 +1,35 @@
+id|seconda|terza|icona1|icona2
+A1|Parcheggio|Manutenzione|Wallet|SquareParking
+A2|Chilometri|Prezzo proposto|FileText|Handshake
+A3|Possibilità di riscatto|Regole di riconsegna|CalendarDays|FileCheck
+B1|Rata mensile|Margine per le spese|CreditCard|Gauge
+B2|Stessi chilometri|Stessa durata|Banknote|Coins
+B3|Km che farai|Facilità di rivendita|FileText|CarFront
+C1|Seggiolini da montare|Passeggino chiuso|Baby|Luggage
+C2|Posti disponibili|Dotazioni incluse|CarFront|Users
+C3|Posti necessari|Budget massimo|Timer|ListChecks
+D1|Condizioni di acquisto|Termine per decidere|Calculator|KeyRound
+D2|Viaggi del weekend|Viaggi per le vacanze|FileText|Route
+D3|Come si valuta l’usura|Come si calcola il costo|Clock|Wrench
+E1|Come contattarlo|A chi segnalare difetti|PenLine|Headphones
+E2|Documenti del veicolo|Controllo dei tecnici|Camera|Search
+E3|Quali guasti copre|Cosa resta escluso|CalendarDays|ShieldCheck
+F1|Pratiche doganali|Documenti per la Svizzera|MapPinned|FolderCheck
+F2|Uso precedente|Documenti disponibili|Globe|KeyRound
+F3|Chilometri simili|Stesse dotazioni|Banknote|ListMinus
+G1|Dotazioni presenti?|Prezzo confermato?|Route|Video
+G2|Trazione|Optional irrinunciabili|Warehouse|ListChecks
+G3|Pari anticipo|Stesso chilometraggio|Percent|FilePen
+H1|Km percorsi|Stato dell’auto|CarFront|KeyRound
+H2|Tempo per le visite|Valutazione in permuta|Megaphone|ArrowLeftRight
+H3|Quando ti serve l’altra|Margine per ritardi|CalendarMinus|CalendarCheck
+I1|Colonnine sul percorso|Km fra due ricariche|PlugZap|Unplug
+I2|Chilometri previsti|Quando vuoi rivenderla|Wallet|TrendingDown
+I3|Viaggi più lunghi|Possibilità di ricarica|Building2|Mountain
+A4|Rata che vuoi rispettare|Margine per le spese|Wallet|Shield
+B4|Decisione della finanziaria|Cosa succede se rifiuta|FilePen|Landmark
+D4|Km inclusi ogni anno|Costo dei km in più|Gauge|Route
+E4|Cosa vuoi evitare|Budget per il cambio|CarFront|Layers
+H4|Valore della tua auto|Prezzo della prossima|Wrench|Calculator
+I4|Garanzia applicabile|Chilometri percorsi|Gauge|BatteryCharging
+G4|Dotazioni incluse|Condizioni di pagamento|MessageCircle|FileCheck
