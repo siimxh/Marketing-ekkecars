@@ -34,3 +34,7 @@ Il budget esterno è zero. La misurazione della finestra di cinque ore rimane lo
 ### Dopo il blocco 02
 
 La copia privata 02 sostituisce le precedenti solo per CH. Contiene 196 voci. NI conserva la sua copia 01C.2 da 100 voci. Tenere il file integrazioni-storiche-escluse.json separato dalle importazioni. Se si riparte su database vuoti e sincronizzati, per CH importare CH-01C1-001.json, poi i due CH-01C3-*.json, infine i cinque CH-02-*.json. Verificare che siano presenti gli otto lotti. In alternativa ripristinare direttamente la copia SQLite di CH. I controlli pubblici si eseguono con `python3 strumenti/verifica_02.py`. I controlli completi usano `python3 strumenti/verifica_02.py --copia /percorso/cartella` sul pacchetto estratto. Non inserire gli archivi privati in Git.
+
+### Dopo 07
+
+La copia CH 03 sostituisce la 02 e contiene 201 voci. NI ha ancora la copia 01C.2. I blocchi statistici 04–07 si riproducono tramite i manifesti delle fonti e gli script nei rispettivi rapporti. Le serie mobili USTRA vengono aggiornate sullo stesso indirizzo. Non sovrascrivere una versione precedente se le impronte cambiano.

@@ -12,3 +12,5 @@ Dopo 02, leggere [il rapporto sugli acquisti](../02-SVIZZERA/02-archivio-testimo
 [03 · Controllo prezzi](../02-SVIZZERA/02-archivio-testimonianze/03.md) · CH 201 voci. I quattro casi storici sono esterni. Escludere spese miste e distinguere esportazione e domicilio. Proseguire senza richiesta di lettura del limite per blocco secondo ultima indicazione di Simone.
 
 [04 · Cantoni e finanziamento](../02-SVIZZERA/03-statistiche/04.md) · [05 · Nuovo per provincia](../03-NORD-ITALIA/03-statistiche/05.md). Manifesti dei documenti statistici separati dai registri delle testimonianze. Ustat esclude le importazioni di usato. I rapporti mensili italiani non distinguono il conducente dal proprietario.
+
+[06 · Usato importato e canali del nuovo](../02-SVIZZERA/03-statistiche/06.md) · [07 · Cambi di detentore](../02-SVIZZERA/03-statistiche/07.md). La prima immatricolazione in Italia non identifica la regione del venditore. Un cambio di detentore può avvenire senza vendita.

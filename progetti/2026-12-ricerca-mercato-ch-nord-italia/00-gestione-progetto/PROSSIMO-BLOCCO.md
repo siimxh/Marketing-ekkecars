@@ -1,5 +1,5 @@
-# 06 · Importazioni svizzere
+# 08 · Nord Italia, racconti delle scelte
 
 Proposta personale · Spesa esterna cumulata 0 $. Proseguire senza misurazioni del limite. CH 201, NI 100, TF 0.
 
-Ricostruire gli ingressi di usato dai dati aperti USTRA. Controllare i codici di cantone, distinguere prima immatricolazione dal Paese venditore e mantenere a parte i canali di importazione del nuovo CH e Liechtenstein. Poi controllare cambi di detentore e tornare ai racconti di acquisto.
+Estendere AutoPareri oltre gli indici 1–5, con riferimento esplicito a una situazione italiana localizzata. Tenere separati acquisti, scelte in corso, timori sulle regole locali e norme effettive. Non trasformare prezzi italiani nella fascia svizzera.

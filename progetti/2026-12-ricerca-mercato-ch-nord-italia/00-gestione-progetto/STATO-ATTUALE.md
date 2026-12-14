@@ -1,6 +1,6 @@
 # Stato al 14 dicembre 2026
 
-**Proposta personale · Blocco 05 concluso · Fonti esterne 0 $.**
+**Proposta personale · Blocco 07 concluso · Fonti esterne 0 $.**
 
 Branch `codex/ricerca-ch-nord-italia` a partire dalla versione pubblica Astra `dad4072`. I due commit locali successivi di Astra restano sul loro branch. Nessuna modifica a contesto, alle creative o ai dati preesistenti.
 
@@ -22,3 +22,5 @@ Le 674 righe del progetto iniziale includono 105 rimandi privi di estratto. I se
 Il progetto interno sulle conversazioni è sotto `archivio/2026-11-riattivazione-whatsapp/lead/`. Il controllo locale Astra si trova nel commit `d9283cf`, sotto `report/05-*` del progetto precedente. Non pubblicare né importare questi dati. Le ipotesi di `contesto/02` e i fatti aziendali di `contesto/03` restano distinti dalle osservazioni. Nessun dataset NI autonomo tra i dieci CSV verificati.
 
 [04 · Cantoni e finanziamento](../02-SVIZZERA/03-statistiche/04.md) · [05 · Nuovo per provincia](../03-NORD-ITALIA/03-statistiche/05.md). Manifesti dei documenti statistici separati dai registri delle testimonianze. Ustat esclude le importazioni di usato. I rapporti mensili italiani non distinguono il conducente dal proprietario.
+
+[06 · Usato importato e canali del nuovo](../02-SVIZZERA/03-statistiche/06.md) · [07 · Cambi di detentore](../02-SVIZZERA/03-statistiche/07.md). La prima immatricolazione in Italia non identifica la regione del venditore. Un cambio di detentore può avvenire senza vendita.

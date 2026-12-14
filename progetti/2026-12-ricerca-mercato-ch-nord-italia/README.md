@@ -1,6 +1,6 @@
 # Acquisto e possesso dell’auto in Svizzera e nel Nord Italia
 
-**Proposta personale · 14 dicembre 2026 · Blocco 05 concluso · Spesa esterna cumulata 0 $.**
+**Proposta personale · 14 dicembre 2026 · Blocco 07 concluso · Spesa esterna cumulata 0 $.**
 
 [Stato](00-gestione-progetto/STATO-ATTUALE.md) · [Come riprendere](00-gestione-progetto/istruzioni-ripresa.md) · [Brief](brief.md) · [Metodo e schema](01-metodologia-comune/README.md) · [Inventario storico](00-gestione-progetto/inventario-storico.csv)
 
@@ -17,3 +17,5 @@
 [Guida rapida](07-MEMORIA-AI/LEGGIMI-PRIMA.md) · [Prossimo blocco](00-gestione-progetto/PROSSIMO-BLOCCO.md)
 
 [04 · Cantoni e finanziamento](02-SVIZZERA/03-statistiche/04.md) · [05 · Nuovo per provincia](03-NORD-ITALIA/03-statistiche/05.md). Manifesti dei documenti statistici separati dai registri delle testimonianze. Ustat esclude le importazioni di usato. I rapporti mensili italiani non distinguono il conducente dal proprietario.
+
+[06 · Usato importato e canali del nuovo](02-SVIZZERA/03-statistiche/06.md) · [07 · Cambi di detentore](02-SVIZZERA/03-statistiche/07.md). La prima immatricolazione in Italia non identifica la regione del venditore. Un cambio di detentore può avvenire senza vendita.
