@@ -11,3 +11,5 @@ Archivio indipendente. Il database locale è in `02-archivio-testimonianze/local
 [Controlli URL](01-fonti/controlli-01B.csv) · [Copertura](01-fonti/copertura-01B.csv) · [Mappa e lacune](../00-gestione-progetto/MAPPA-01B.md). Nessuna testimonianza acquisita.
 
 [01C.1 concluso · 100 interventi su 13 discussioni](02-archivio-testimonianze/01C1.md)
+
+[01C.3 concluso · 15 recensioni ticinesi da 12 schede](02-archivio-testimonianze/01C3.md) · Totale CH 115 voci.

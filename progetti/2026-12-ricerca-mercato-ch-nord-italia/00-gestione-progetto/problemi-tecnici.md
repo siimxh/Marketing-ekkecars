@@ -12,3 +12,7 @@ Spesa cumulata 0 $. Primo controllo di rete nella sandbox non disponibile. Prose
 - Reddit ha restituito un contenitore generico per 13 indirizzi CH e 14 NI. Tutti marcati parziali. FinanzaOnline forum richiede verifica del browser.
 - Recuperati percorsi alternativi per USTRA, Ustat TI, ASSL, auto-svizzera, IVASS, ANFIA, ACI parco, Ayvens Italia, normativa doganale e diversi uffici cantonali. Conservati anche i tentativi falliti. La vecchia URL TCS italiana non sostituisce la pagina tedesca.
 - Verificare a parte le fonti dinamiche, i paywall e gli articoli dei media. Non aggirare restrizioni. Registrare nuovi controlli in un file datato, senza modificare la fotografia 01B.
+
+## 01C.3 · 14 dicembre 2026
+
+local.ch CH-F0287–0292. Sei elenchi leggibili, 38 schede lette, 37 HTTP 429 e 34 senza esito registrato. Arresto durante il lotto. Nessun nuovo tentativo dopo lo stop. Per una ripresa futura usare il registro privato e fermare la coda alla prima risposta 429. I commenti hanno una doppia presentazione HTML. [Controlli e dettaglio](../02-SVIZZERA/02-archivio-testimonianze/01C3.md).

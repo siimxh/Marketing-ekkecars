@@ -1,7 +1,7 @@
-# 01C.3 · Pilota recensioni in attesa
+# Proposta 01C.4 · Controprova recensioni svizzere
 
-Proposta personale · Spesa esterna cumulata 0 $. Piloti forum CH e NI conclusi. Attendere la lettura del residuo e il via dell’utente per il blocco successivo.
+Proposta personale · Spesa esterna cumulata 0 $. Attendere la lettura del residuo e il via dell’utente. Verificare lo [stato](STATO-ATTUALE.md) e le [copie](istruzioni-ripresa.md). CH 115 voci, NI 100, TF 0.
 
-Prima di procedere verificare [stato](STATO-ATTUALE.md), [mappa](MAPPA-01B.md) e [copie](istruzioni-ripresa.md). Se mancano gli archivi privati, recuperare CH-01C1-001 e NI-01C2-001. Conservare separati CH, NI e TF.
+Il [pilota local.ch](../02-SVIZZERA/02-archivio-testimonianze/01C3.md) ha restituito solo due recensioni a 1–3 stelle, sulla stessa scheda. Per la controprova testare l’accesso pubblico gratuito a recensioni critiche su Trustpilot CH, con priorità alle testimonianze italiane. Partire da CH-F0082. Controllare le condizioni di accesso, la lingua e l’ordine effettivi. Verificare la sovrapposizione con lo storico prima di importare. Separare le esperienze con filiale esplicita da quelle attribuibili solo al mercato CH. Non assegnare al Ticino una voce in base alla lingua.
 
-Verificare su una fonte gratuita di recensioni se si possono ottenere in modo riproducibile data, sede, valutazione e un breve estratto anonimizzato. Distinguere il luogo dell’esperienza dalla residenza. Documentare la resa, il criterio di ordinamento, gli scarti e le eventuali restrizioni. Non iniziare la classificazione dei problemi prima del consolidamento.
+Misurare la resa e le lacune del nuovo campione. Mantenere separati i criteri di selezione. Nessuna classifica dei problemi in questo passaggio. Non riprendere in automatico le richieste limitate su local.ch.
