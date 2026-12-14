@@ -1,17 +1,17 @@
 # Stato al 14 dicembre 2026
 
-**Proposta personale · 01C.1 completato · Fonti esterne 0 $.**
+**Proposta personale · 01C.2 completato · Fonti esterne 0 $.**
 
 Branch `codex/ricerca-ch-nord-italia` a partire dalla versione pubblica Astra `dad4072`. I due commit locali successivi di Astra restano sul loro branch. Nessuna modifica a contesto, alle creative o ai dati preesistenti.
 
 | Voce | Situazione |
 |---|---|
 | Base precedente | 10 CSV indicizzati e verificati con SHA-256. Nessuna copia negli archivi nuovi. |
-| CH / NI / TF | 283, 218 e 43 indirizzi a registro rispettivamente. CH 1 lotto di 100 estratti. NI e TF vuoti. Nessuna classificazione avviata. |
+| CH / NI / TF | 283, 218 e 43 indirizzi a registro rispettivamente. CH 1 lotto di 100 estratti. NI 1 lotto di 100 estratti. TF vuoto. Nessuna classificazione avviata. |
 | Controlli | Test su dati sintetici in cartelle temporanee. Verifica di integrità e copia locale separata per mercato. |
-| Arresto | Prima di 01C.2. Controllare il residuo della finestra con l’utente prima di pianificare i blocchi successivi. |
+| Arresto | Prima di 01C.3. Controllare il residuo della finestra con l’utente prima di pianificare i blocchi successivi. |
 
-[Pilota CH](../02-SVIZZERA/02-archivio-testimonianze/01C1.md) · [Mappa 01B](MAPPA-01B.md) · [Limiti tecnici](problemi-tecnici.md) · [Ripresa](istruzioni-ripresa.md)
+[Pilota NI](../03-NORD-ITALIA/02-archivio-testimonianze/01C2.md) · [Pilota CH](../02-SVIZZERA/02-archivio-testimonianze/01C1.md) · [Mappa 01B](MAPPA-01B.md) · [Limiti tecnici](problemi-tecnici.md) · [Ripresa](istruzioni-ripresa.md)
 
 ### Mappa dello storico
 

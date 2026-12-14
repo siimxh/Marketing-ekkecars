@@ -9,3 +9,7 @@ Archivio indipendente. Il database locale è in `02-archivio-testimonianze/local
 ## 01B concluso
 
 [Controlli URL](01-fonti/controlli-01B.csv) · [Copertura](01-fonti/copertura-01B.csv) · [Mappa e lacune](../00-gestione-progetto/MAPPA-01B.md). Nessuna testimonianza acquisita.
+
+## 01C.2 concluso
+
+[Pilota AutoPareri](02-archivio-testimonianze/01C2.md) · 100 interventi in 10 discussioni. Cinque regioni con almeno un riferimento. Leggere i limiti prima di usare i dati.

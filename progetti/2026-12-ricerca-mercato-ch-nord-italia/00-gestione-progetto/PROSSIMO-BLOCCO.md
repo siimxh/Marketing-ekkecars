@@ -1,7 +1,7 @@
-# 01C.2 · Pilota Nord Italia in attesa
+# 01C.3 · Pilota recensioni in attesa
 
-Proposta personale · Spesa esterna 0 $. Il primo campione CH è stato archiviato. Verificare il residuo della finestra prima del prossimo avvio.
+Proposta personale · Spesa esterna cumulata 0 $. Piloti forum CH e NI conclusi. Attendere la lettura del residuo e il via dell’utente per il blocco successivo.
 
-Solo alla ripartenza richiesta, testare una fonte italiana, iniziando da AutoPareri NI-F0359. Cercare fino a 100 interventi con riferimento documentabile a una delle otto regioni. Registrare separatamente i candidati senza area certa e fermarsi se la fonte non basta. Non assegnare al Nord i commenti solo perché italiani. Riportare la resa territoriale anche se bassa. Nessun dato di NI nel database CH.
+Prima di procedere verificare [stato](STATO-ATTUALE.md), [mappa](MAPPA-01B.md) e [copie](istruzioni-ripresa.md). Se mancano gli archivi privati, recuperare CH-01C1-001 e NI-01C2-001. Conservare separati CH, NI e TF.
 
-Leggere [mappa](MAPPA-01B.md) e [ripresa](istruzioni-ripresa.md). Tenere privati i dati ed esportare una copia ripristinabile. Se il database CH non è disponibile recuperare il pacchetto privato del lotto CH-01C1-001 prima di procedere. Non avviare recensioni o analisi in questo blocco.
+Verificare su una fonte gratuita di recensioni se si possono ottenere in modo riproducibile data, sede, valutazione e un breve estratto anonimizzato. Distinguere il luogo dell’esperienza dalla residenza. Documentare la resa, il criterio di ordinamento, gli scarti e le eventuali restrizioni. Non iniziare la classificazione dei problemi prima del consolidamento.
