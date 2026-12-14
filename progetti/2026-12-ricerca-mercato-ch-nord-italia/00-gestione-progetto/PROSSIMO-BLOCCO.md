@@ -1,5 +1,5 @@
-# 08 · Nord Italia, racconti delle scelte
+# 11 · Controllo degli archivi
 
-Proposta personale · Spesa esterna cumulata 0 $. Proseguire senza misurazioni del limite. CH 201, NI 100, TF 0.
+Proposta personale · Spesa esterna cumulata 0 $. Proseguire senza misurazioni del limite. CH 201, NI 127, TF 0.
 
-Estendere AutoPareri oltre gli indici 1–5, con riferimento esplicito a una situazione italiana localizzata. Tenere separati acquisti, scelte in corso, timori sulle regole locali e norme effettive. Non trasformare prezzi italiani nella fascia svizzera.
+Ricostruire i totali da ogni lotto, controllare esiti e importi già disponibili. Verificare l’eventuale sovrapposizione con lo storico e i limiti geografici prima di cominciare la classificazione dei problemi. Conservare separatamente le versioni statistiche usate.

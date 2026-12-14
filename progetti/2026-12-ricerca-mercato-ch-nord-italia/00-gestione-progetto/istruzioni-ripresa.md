@@ -38,3 +38,5 @@ La copia privata 02 sostituisce le precedenti solo per CH. Contiene 196 voci. NI
 ### Dopo 07
 
 La copia CH 03 sostituisce la 02 e contiene 201 voci. NI ha ancora la copia 01C.2. I blocchi statistici 04–07 si riproducono tramite i manifesti delle fonti e gli script nei rispettivi rapporti. Le serie mobili USTRA vengono aggiornate sullo stesso indirizzo. Non sovrascrivere una versione precedente se le impronte cambiano.
+
+La copia NI 08 successiva contiene entrambi i lotti e sostituisce la 01C.2. Ripristino verificato di 127 voci. Per CH usare la 03 con 201 voci. I manifesti delle fonti statistiche non sono lotti di voci.

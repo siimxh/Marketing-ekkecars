@@ -15,3 +15,5 @@ Archivio indipendente. Il database locale è in `02-archivio-testimonianze/local
 [Pilota AutoPareri](02-archivio-testimonianze/01C2.md) · 100 interventi in 10 discussioni. Cinque regioni con almeno un riferimento. Leggere i limiti prima di usare i dati.
 
 [05 · Nuove autovetture](03-statistiche/05.md) · 72 mesi, 47 province delle otto regioni, 2020–2025.
+
+[08 · Scelte e aggiornamenti](02-archivio-testimonianze/08.md) · 127 voci NI complessive. [09 · Passaggi netti regionali](03-statistiche/09.md).

@@ -1,13 +1,13 @@
 # Stato al 14 dicembre 2026
 
-**Proposta personale · Blocco 07 concluso · Fonti esterne 0 $.**
+**Proposta personale · Blocco 10 concluso · Fonti esterne 0 $.**
 
 Branch `codex/ricerca-ch-nord-italia` a partire dalla versione pubblica Astra `dad4072`. I due commit locali successivi di Astra restano sul loro branch. Nessuna modifica a contesto, alle creative o ai dati preesistenti.
 
 | Voce | Situazione |
 |---|---|
 | Base precedente | 10 CSV indicizzati e verificati con SHA-256. Nessuna copia negli archivi nuovi. |
-| CH / NI / TF | 283, 218 e 43 indirizzi a registro rispettivamente. CH 9 lotti di 201 voci complessive, incluse le 5 del blocco 03. NI 1 lotto di 100 estratti. TF vuoto. Nessuna classificazione avviata. |
+| CH / NI / TF | 283, 218 e 43 indirizzi a registro rispettivamente. CH 9 lotti di 201 voci complessive, incluse le 5 del blocco 03. NI 2 lotti di 127 estratti. TF vuoto. Nessuna classificazione avviata. |
 | Controlli | Test su dati sintetici in cartelle temporanee. Verifica di integrità e copia locale separata per mercato. |
 | Prosecuzione | Su richiesta di Simone proseguire senza chiedere il consumo per blocco. Nessuna lettura del limite disponibile. |
 
@@ -24,3 +24,5 @@ Il progetto interno sulle conversazioni è sotto `archivio/2026-11-riattivazione
 [04 · Cantoni e finanziamento](../02-SVIZZERA/03-statistiche/04.md) · [05 · Nuovo per provincia](../03-NORD-ITALIA/03-statistiche/05.md). Manifesti dei documenti statistici separati dai registri delle testimonianze. Ustat esclude le importazioni di usato. I rapporti mensili italiani non distinguono il conducente dal proprietario.
 
 [06 · Usato importato e canali del nuovo](../02-SVIZZERA/03-statistiche/06.md) · [07 · Cambi di detentore](../02-SVIZZERA/03-statistiche/07.md). La prima immatricolazione in Italia non identifica la regione del venditore. Un cambio di detentore può avvenire senza vendita.
+
+[08 · Seguito delle scelte italiane](../03-NORD-ITALIA/02-archivio-testimonianze/08.md) · [09 · Passaggi netti](../03-NORD-ITALIA/03-statistiche/09.md) · [10 · Verifiche doganali](../04-FRONTALIERI-E-TRANSFRONTALIERI/10-validazione/10.md). NI 127 voci. Una correzione pubblicata dopo la domanda iniziale può cambiare il territorio e la decisione.
