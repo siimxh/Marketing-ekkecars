@@ -16,3 +16,7 @@ Spesa cumulata 0 $. Primo controllo di rete nella sandbox non disponibile. Prose
 ## 01C.3 · 14 dicembre 2026
 
 local.ch CH-F0287–0292. Sei elenchi leggibili, 38 schede lette, 37 HTTP 429 e 34 senza esito registrato. Arresto durante il lotto. Nessun nuovo tentativo dopo lo stop. Per una ripresa futura usare il registro privato e fermare la coda alla prima risposta 429. I commenti hanno una doppia presentazione HTML. [Controlli e dettaglio](../02-SVIZZERA/02-archivio-testimonianze/01C3.md).
+
+## 01C.4 · 14 dicembre 2026
+
+Trustpilot CH-F0082–0093. Accessibilità pubblica dei profili e possibilità di estrazione sono distinte. [Condizioni verificate](https://legal.trustpilot.com/for-reviewers/terms-of-use-for-consumers). Autorizzazione espressa per l’estrazione sistematica non documentata. [Verifica sul materiale preesistente](../02-SVIZZERA/02-archivio-testimonianze/01C4.md). Nessuna nuova richiesta alle pagine di recensioni in 01C.4. Spesa 0 $.

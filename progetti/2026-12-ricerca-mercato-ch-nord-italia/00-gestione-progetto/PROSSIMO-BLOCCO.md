@@ -1,7 +1,7 @@
-# Proposta 01C.4 · Controprova recensioni svizzere
+# Proposta 02.1 · Acquisto in Svizzera, priorità Ticino
 
-Proposta personale · Spesa esterna cumulata 0 $. Attendere la lettura del residuo e il via dell’utente. Verificare lo [stato](STATO-ATTUALE.md) e le [copie](istruzioni-ripresa.md). CH 115 voci, NI 100, TF 0.
+Proposta personale · Spesa esterna cumulata 0 $. Attendere la lettura del residuo e il via dell’utente. Verificare [stato](STATO-ATTUALE.md), [copie](istruzioni-ripresa.md) e [mappa](MAPPA-01B.md). Totali CH 115 voci, NI 100, TF 0. Le 233 righe storiche di Trustpilot rimangono a parte.
 
-Il [pilota local.ch](../02-SVIZZERA/02-archivio-testimonianze/01C3.md) ha restituito solo due recensioni a 1–3 stelle, sulla stessa scheda. Per la controprova testare l’accesso pubblico gratuito a recensioni critiche su Trustpilot CH, con priorità alle testimonianze italiane. Partire da CH-F0082. Controllare le condizioni di accesso, la lingua e l’ordine effettivi. Verificare la sovrapposizione con lo storico prima di importare. Separare le esperienze con filiale esplicita da quelle attribuibili solo al mercato CH. Non assegnare al Ticino una voce in base alla lingua.
+Nella prossima raccolta gratuita cercare episodi svizzeri in cui chi acquista descrive la decisione, le alternative e il budget. Priorità alle testimonianze ticinesi. Controllare le fonti pubbliche in italiano a partire da ACSI CH-F0010, Patti chiari CH-F0011 e dalla sezione multilingue CH-F0376. Distinguere citazioni dirette, interventi personali e sintesi redazionali. Verificare condizioni d’uso e sovrapposizioni con lo storico. Tenere separati luogo dell’episodio, mercato di acquisto e residenza.
 
-Misurare la resa e le lacune del nuovo campione. Mantenere separati i criteri di selezione. Nessuna classifica dei problemi in questo passaggio. Non riprendere in automatico le richieste limitate su local.ch.
+Archiviare prima di misurare. Registrare importo, valuta, natura e limiti solo quando documentati. Distinguere budget, prezzo pagato, rata e costi di officina. Includere anche i casi senza cifra e quelli contrari alle ipotesi. Riportare la resa per fonte, quante voci hanno una cifra d’acquisto esplicita e quante hanno un esito. Nessuna classificazione di problemi o avatar. Non rilanciare automaticamente i due canali di recensioni limitati.
