@@ -1,6 +1,6 @@
 # Stato al 14 dicembre 2026
 
-**Proposta personale · Blocco 03 concluso · Fonti esterne 0 $.**
+**Proposta personale · Blocco 05 concluso · Fonti esterne 0 $.**
 
 Branch `codex/ricerca-ch-nord-italia` a partire dalla versione pubblica Astra `dad4072`. I due commit locali successivi di Astra restano sul loro branch. Nessuna modifica a contesto, alle creative o ai dati preesistenti.
 
@@ -20,3 +20,5 @@ Branch `codex/ricerca-ch-nord-italia` a partire dalla versione pubblica Astra `d
 Le 674 righe del progetto iniziale includono 105 rimandi privi di estratto. I sei lotti di Astra sono già inclusi nelle 672 righe di replica. I due file lingua aggiungono metadati. Dopo quattro duplicati esclusi si ritrovano 1’342 righe e 831 codificate. Queste cifre servono solo alla riconciliazione. Non sono persone uniche né risultati della nuova raccolta. Non sommare versioni dello stesso file.
 
 Il progetto interno sulle conversazioni è sotto `archivio/2026-11-riattivazione-whatsapp/lead/`. Il controllo locale Astra si trova nel commit `d9283cf`, sotto `report/05-*` del progetto precedente. Non pubblicare né importare questi dati. Le ipotesi di `contesto/02` e i fatti aziendali di `contesto/03` restano distinti dalle osservazioni. Nessun dataset NI autonomo tra i dieci CSV verificati.
+
+[04 · Cantoni e finanziamento](../02-SVIZZERA/03-statistiche/04.md) · [05 · Nuovo per provincia](../03-NORD-ITALIA/03-statistiche/05.md). Manifesti dei documenti statistici separati dai registri delle testimonianze. Ustat esclude le importazioni di usato. I rapporti mensili italiani non distinguono il conducente dal proprietario.

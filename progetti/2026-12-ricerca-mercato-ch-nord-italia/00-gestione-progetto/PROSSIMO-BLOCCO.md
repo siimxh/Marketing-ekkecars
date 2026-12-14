@@ -1,5 +1,5 @@
-# 04 · Statistiche CH e Ticino
+# 06 · Importazioni svizzere
 
-Proposta personale · Spesa esterna cumulata 0 $. Proseguire senza pause di misurazione. Leggere [stato](STATO-ATTUALE.md) e [copie](istruzioni-ripresa.md). Al termine di 03, CH 201, NI 100, TF 0.
+Proposta personale · Spesa esterna cumulata 0 $. Proseguire senza misurazioni del limite. CH 201, NI 100, TF 0.
 
-Ricostruire la serie delle automobili nuove dai fogli Ustat e controllare i totali con la tavola storica. Separare parco, nuove immatricolazioni e sondaggio soci TCS. Poi serie mensile delle province del Nord Italia in un archivio separato. Nessuna nuova creatività.
+Ricostruire gli ingressi di usato dai dati aperti USTRA. Controllare i codici di cantone, distinguere prima immatricolazione dal Paese venditore e mantenere a parte i canali di importazione del nuovo CH e Liechtenstein. Poi controllare cambi di detentore e tornare ai racconti di acquisto.

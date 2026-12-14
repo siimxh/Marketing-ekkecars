@@ -1,0 +1,12 @@
+fonte,anno_pubblicazione,pagina,base,indicatore,territorio,unita,valore
+CH-F0383,2025,1,soci_intervistati,partecipanti,CH,persone,1154
+CH-F0383,2025,1,rispondenti_finanziamento,contanti_o_bonifico,CH,percentuale,80
+CH-F0383,2025,1,rispondenti_finanziamento,leasing_in_corso,CH,percentuale,10
+CH-F0383,2025,1,rispondenti_finanziamento,acquisto_dopo_leasing,CH,percentuale,10
+CH-F0383,2025,1,regione_linguistica,leasing,CH-DE,percentuale,8
+CH-F0383,2025,1,regione_linguistica,leasing,CH-FR,percentuale,13
+CH-F0383,2025,1,regione_linguistica,leasing,CH-IT,percentuale,18
+CH-F0383,2025,1,intervistati,confronto_metodi_prima_acquisto,CH,percentuale,22
+CH-F0383,2025,1,intervistati,vincolo_pluriennale_pesante,CH,percentuale,60
+CH-F0383,2025,1,scelta_leasing,possibilita_auto_moderna,CH,percentuale,46
+CH-F0383,2025,1,scelta_leasing,cambiamento_situazione_a_breve,CH,percentuale,17

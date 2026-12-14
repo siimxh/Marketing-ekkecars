@@ -12,7 +12,7 @@ Molti progetti qui sono **proposte personali** di Simone, non lavori commissiona
 | Cartella | Cosa contiene |
 |-|-|
 | `contesto/` | La fonte di verità su azienda, avatar, fatti e claim, regole di scrittura, copy approvati. In `contesto/brand/` logo, colori e font. Vale per tutti i progetti B2C |
-| [Ricerca Svizzera e Nord Italia](progetti/2026-12-ricerca-mercato-ch-nord-italia/) | Proposta personale | Blocco 03 concluso. Archivi separati con 201 voci CH e 100 NI |
+| [Ricerca Svizzera e Nord Italia](progetti/2026-12-ricerca-mercato-ch-nord-italia/) | Proposta personale | Blocco 05 concluso. Archivi separati con 201 voci CH e 100 NI |
 | `progetti/` | I progetti attivi, uno per cartella `AAAA-MM-nome/` |
 | `archivio/` | I progetti chiusi o fermi, con lo storico delle decisioni. Vedi `archivio/README.md` |
 

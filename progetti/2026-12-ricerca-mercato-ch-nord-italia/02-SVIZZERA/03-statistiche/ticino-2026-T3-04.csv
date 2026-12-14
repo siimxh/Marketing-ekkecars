@@ -1,0 +1,7 @@
+fonte,numero,pagina,territorio,serie,trimestre,base,delta_unita,delta_percentuale,stato
+CH-F0035,2026-37,1,TI,automobili,2026-T3,2025-T3,268,8.7,provvisorio
+CH-F0035,2026-37,1,TI,elettriche,2026-T3,2025-T3,215,63.6,provvisorio
+CH-F0035,2026-37,1,TI,ibride_normali,2026-T3,2025-T3,205,15.9,provvisorio
+CH-F0035,2026-37,1,TI,ibride_plug_in,2026-T3,2025-T3,52,14.6,provvisorio
+CH-F0035,2026-37,1,TI,benzina,2026-T3,2025-T3,-163,-17.4,provvisorio
+CH-F0035,2026-37,1,TI,diesel,2026-T3,2025-T3,-41,-24.8,provvisorio

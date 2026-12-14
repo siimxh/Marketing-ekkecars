@@ -19,3 +19,5 @@ Archivio indipendente. Il database locale è in `02-archivio-testimonianze/local
 [Blocco 02 · Decisioni di acquisto](02-archivio-testimonianze/02.md) · 81 nuove voci, 61 gruppi. Totale CH 196 voci.
 
 [03 · Verifica della soglia](02-archivio-testimonianze/03.md) · Cinque nuovi estratti. Totale CH 201 voci.
+
+[04 · Cantoni e finanziamento](03-statistiche/04.md) · 2018–2025, T3 2026 separato e sondaggio soci TCS.
