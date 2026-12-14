@@ -1,9 +1,7 @@
-# 01C · Pilota da autorizzare
+# 01C.2 · Pilota Nord Italia in attesa
 
-Proposta personale · In attesa · Spesa cumulata 0 $. Il blocco 01B è chiuso.
+Proposta personale · Spesa esterna 0 $. Il primo campione CH è stato archiviato. Verificare il residuo della finestra prima del prossimo avvio.
 
-Dopo una ripartenza esplicita, leggere la [mappa](MAPPA-01B.md) e le [istruzioni di ripresa](istruzioni-ripresa.md). Concordare una destinazione privata persistente prima di salvare materiale che non può entrare nel repo pubblico. I registri pubblici sono già sincronizzabili.
+Solo alla ripartenza richiesta, testare una fonte italiana, iniziando da AutoPareri NI-F0359. Cercare fino a 100 interventi con riferimento documentabile a una delle otto regioni. Registrare separatamente i candidati senza area certa e fermarsi se la fonte non basta. Non assegnare al Nord i commenti solo perché italiani. Riportare la resa territoriale anche se bassa. Nessun dato di NI nel database CH.
 
-Proposta per il pilota. Campionare separatamente discussioni e recensioni per CH e NI. Confrontare contenuti neutri, positivi e negativi, senza partire dall’ipotesi del piazzale. Per TF verificare la disponibilità di storie di acquisto o importazione con entrambi i mercati espliciti. Non confondere gli indici con i post. Controllare anche eventuali doppioni con Astra prima di attribuire novità a un episodio.
-
-Misurare per ogni ingresso tentativi, testi disponibili, casi distinti, zona documentabile, importi interpretabili e decisioni osservabili. Salvare prima delle elaborazioni. Fermarsi a fine pilota per valutare la resa, il consumo e la copertura. Nessuna attivazione automatica delle fasi successive.
+Leggere [mappa](MAPPA-01B.md) e [ripresa](istruzioni-ripresa.md). Tenere privati i dati ed esportare una copia ripristinabile. Se il database CH non è disponibile recuperare il pacchetto privato del lotto CH-01C1-001 prima di procedere. Non avviare recensioni o analisi in questo blocco.
