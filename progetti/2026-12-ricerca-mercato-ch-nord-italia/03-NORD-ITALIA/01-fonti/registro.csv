@@ -1,1 +1,219 @@
 id,canale,url,territorio,stato,verifica,limite
+NI-F0094,forum,https://forum.quattroruote.it/,IT-filtro,accessibile,2026-12-14,Quattroruote Forum · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0095,forum,https://www.autopareri.com/forums/,IT-filtro,accessibile,2026-12-14,AutoPareri · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0096,forum,https://www.bmwpassion.com/forum/,IT-filtro,accessibile,2026-12-14,BMWPassion · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0097,forum,https://forum.audirsclub.it/,IT-filtro,bloccata,2026-12-14,Audi RS Club · lingua obiettivo IT · GET HTTPS 403 · Errore o accesso limitato alla data del test
+NI-F0098,forum,https://www.vwgolfcommunity.com/vb/,IT-filtro,bloccata,2026-12-14,VW Golf Community · lingua obiettivo IT · GET HTTPS 403 · Errore o accesso limitato alla data del test
+NI-F0099,forum,https://www.mercedesclub.it/forum/,IT-filtro,bloccata,2026-12-14,"Mercedes Club Italia · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0100,forum,https://forum.clubalfa.it/,IT-filtro,accessibile,2026-12-14,Club Alfa · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0101,forum,https://forum.alfavirtualclub.it/,IT-filtro,parziale,2026-12-14,Alfa Romeo Forum · lingua obiettivo IT · GET HTTPS 200 · Errore applicativo
+NI-F0102,forum,https://www.volvoclub.it/forum/,IT-filtro,accessibile,2026-12-14,VolvoClub · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0103,forum,https://www.forumelettrico.it/forum/,IT-filtro,bloccata,2026-12-14,Forum Elettrico · lingua obiettivo IT · GET HTTPS 202 · Errore o accesso limitato alla data del test
+NI-F0104,forum,https://www.teslari.it/forum/,IT-filtro,accessibile,2026-12-14,Tesla Owners Italia · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0105,forum,https://www.hybrid-synergy.eu/,IT-filtro,bloccata,2026-12-14,Hybrid Synergy Forum · lingua obiettivo IT · GET HTTPS 503 · Errore o accesso limitato alla data del test
+NI-F0106,forum,https://www.toyotaclubitalia.it/,IT-filtro,accessibile,2026-12-14,Toyota Club · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0107,forum,https://www.fiatforum.com/,IT-filtro,accessibile,2026-12-14,Fiat Forum · lingua obiettivo EN · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0108,forum,https://forum.elaborare.com/,IT-filtro,accessibile,2026-12-14,Forum Elaborare · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0109,forum,https://forum.finanzaonline.com/,IT-filtro,bloccata,2026-12-14,FinanzaOnline · lingua obiettivo IT · GET HTTPS 200 · Controllo browser
+NI-F0110,forum,https://www.alvolante.it/forum,IT-filtro,accessibile,2026-12-14,Forum di alVolante · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0111,forum,https://forum.alfemminile.com/,IT-filtro,accessibile,2026-12-14,Alfemminile Famiglia · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0112,forum,https://forum.gravidanzaonline.it/,IT-filtro,accessibile,2026-12-14,Forum Mamme · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0113,forum,https://www.skodaclub.it/,IT-filtro,accessibile,2026-12-14,Forum Skoda · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0114,forum,https://www.daciaforum.it/,IT-filtro,bloccata,2026-12-14,"Dacia Forum · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0115,forum,https://www.metanoauto.com/,IT-filtro,bloccata,2026-12-14,"Auto a metano · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0116,offerte,https://www.jeep-official.it/,IT-filtro,accessibile,2026-12-14,"Jeep Italia ufficiale · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0117,forum,https://www.porschemania.it/,IT-filtro,accessibile,2026-12-14,Porsche Mania · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0118,consumatori,https://www.altroconsumo.it/auto-e-moto,IT-filtro,accessibile,2026-12-14,Altroconsumo auto · lingua obiettivo IT · GET HTTPS 200 · Distinguere reclami e decisioni
+NI-F0119,consumatori,https://www.altroconsumo.it/reclamare/bacheca-dei-reclami,IT-filtro,accessibile,2026-12-14,Altroconsumo reclami · lingua obiettivo IT · GET HTTPS 200 · Distinguere reclami e decisioni
+NI-F0120,consumatori,https://www.federconsumatori.it/,IT-filtro,accessibile,2026-12-14,Federconsumatori · lingua obiettivo IT · GET HTTPS 200 · Distinguere reclami e decisioni
+NI-F0121,consumatori,https://codacons.it/,IT-filtro,parziale,2026-12-14,Codacons · lingua obiettivo IT · GET HTTPS 200 · Solo pre-home
+NI-F0122,consumatori,https://www.adiconsum.it/,IT-filtro,accessibile,2026-12-14,Adiconsum · lingua obiettivo IT · GET HTTPS 200 · Distinguere reclami e decisioni
+NI-F0123,consumatori,https://www.consumatori.it/,IT-filtro,accessibile,2026-12-14,Unione Nazionale Consumatori · lingua obiettivo IT · GET HTTPS 200 · Distinguere reclami e decisioni
+NI-F0124,consumatori,https://www.aduc.it/,IT-filtro,accessibile,2026-12-14,ADUC · lingua obiettivo IT · GET HTTPS 200 · Distinguere reclami e decisioni
+NI-F0125,consumatori,https://sosonline.aduc.it/,IT-filtro,accessibile,2026-12-14,ADUC Cara Aduc · lingua obiettivo IT · GET HTTPS 200 · Distinguere reclami e decisioni
+NI-F0126,consumatori,https://www.cittadinanzattiva.it/,IT-filtro,accessibile,2026-12-14,Cittadinanzattiva · lingua obiettivo IT · GET HTTPS 200 · Distinguere reclami e decisioni
+NI-F0127,consumatori,https://www.consumatori.it/reclami/,IT-filtro,accessibile,2026-12-14,Consumatori.it guida reclami · lingua obiettivo IT · GET HTTPS 200 · Distinguere reclami e decisioni
+NI-F0128,consumatori,https://www.consumer.bz.it/it,TAA,bloccata,2026-12-14,Centro Tutela Consumatori Utenti · lingua obiettivo IT · GET HTTPS 418 · Errore o accesso limitato alla data del test
+NI-F0129,consumatori,https://www.federconsumatori.lombardia.it/,LOM,accessibile,2026-12-14,Federconsumatori Lombardia · lingua obiettivo IT · GET HTTPS 200 · Distinguere reclami e decisioni
+NI-F0130,consumatori,https://www.federconsumatori.piemonte.it/,PIE,bloccata,2026-12-14,"Federconsumatori Piemonte · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0131,consumatori,https://www.federconsumatorier.it/,EMR,bloccata,2026-12-14,Federconsumatori Emilia Romagna · lingua obiettivo IT · GET HTTPS 503 · Errore o accesso limitato alla data del test
+NI-F0132,norme,https://www.agcm.it/pubblicazioni/bollettino-settimanale,IT-filtro,accessibile,2026-12-14,AGCM bollettini · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+NI-F0133,norme,https://www.arbitrobancariofinanziario.it/decisioni/,IT-filtro,accessibile,2026-12-14,ABF decisioni · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+NI-F0134,norme,https://www.ivass.it/,IT-filtro,accessibile,2026-12-14,IVASS · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+NI-F0135,norme,https://economiapertutti.bancaditalia.it/,IT-filtro,accessibile,2026-12-14,Banca d’Italia tutela · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+NI-F0136,norme,https://www.arbitroassicurativo.org/,IT-filtro,accessibile,2026-12-14,Arbitro Assicurativo · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+NI-F0137,norme,https://www.mimit.gov.it/it/mercato-e-consumatori,IT-filtro,accessibile,2026-12-14,MIMIT consumatori · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+NI-F0138,norme,https://www.normattiva.it/,IT-filtro,accessibile,2026-12-14,Normattiva · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+NI-F0139,statistiche,https://www.aci.it/laci/studi-e-ricerche/dati-e-statistiche.html,IT-filtro,bloccata,2026-12-14,ACI studi e statistiche · lingua obiettivo IT · GET HTTPS 503 · Errore o accesso limitato alla data del test
+NI-F0140,statistiche,https://opv.aci.it/,IT-filtro,bloccata,2026-12-14,ACI open data · lingua obiettivo IT · GET HTTPS 302 · Redirect HTTP non seguito
+NI-F0141,statistiche,https://statistiche.aci.it/,IT-filtro,bloccata,2026-12-14,"ACI statistica · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0142,statistiche,https://esploradati.istat.it/,IT-filtro,accessibile,2026-12-14,"ISTAT dati · lingua obiettivo IT · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+NI-F0144,statistiche,https://dati.mit.gov.it/,IT-filtro,bloccata,2026-12-14,MIT open data · lingua obiettivo IT · GET HTTPS 503 · Errore o accesso limitato alla data del test
+NI-F0145,statistiche,https://www.ilportaledellautomobilista.it/,IT-filtro,accessibile,2026-12-14,"Portale automobilista · lingua obiettivo IT · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+NI-F0146,statistiche,https://www.bancaditalia.it/pubblicazioni/economie-regionali/,IT-filtro,accessibile,2026-12-14,"Banca d’Italia economie regionali · lingua obiettivo IT · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+NI-F0147,statistiche,https://www.ivass.it/pubblicazioni-e-statistiche/statistiche/,IT-filtro,bloccata,2026-12-14,IVASS statistiche · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+NI-F0148,settore,https://unrae.it/dati-statistici/immatricolazioni,IT-filtro,accessibile,2026-12-14,UNRAE immatricolazioni · lingua obiettivo IT · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+NI-F0149,settore,https://unrae.it/dati-statistici/usato,IT-filtro,bloccata,2026-12-14,UNRAE usato · lingua obiettivo IT · GET HTTPS 500 · Errore o accesso limitato alla data del test
+NI-F0150,settore,https://www.anfia.it/it/automobile-in-cifre,IT-filtro,bloccata,2026-12-14,ANFIA studi · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+NI-F0151,settore,https://www.assilea.it/,IT-filtro,parziale,2026-12-14,ASSILEA · lingua obiettivo IT · GET HTTPS 200 · Risposta di 89 byte
+NI-F0152,settore,https://www.aniasa.it/,IT-filtro,accessibile,2026-12-14,ANIASA · lingua obiettivo IT · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+NI-F0153,settore,https://www.osservatoriofindomestic.it/,IT-filtro,accessibile,2026-12-14,Osservatorio Findomestic · lingua obiettivo IT · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+NI-F0154,settore,https://www.assofin.it/,IT-filtro,accessibile,2026-12-14,Assofin · lingua obiettivo IT · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+NI-F0155,settore,https://www.facile.it/assicurazioni/osservatorio/rc-auto.html,IT-filtro,bloccata,2026-12-14,Facile osservatorio RC Auto · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+NI-F0156,settore,https://www.federauto.eu/,IT-filtro,accessibile,2026-12-14,Federauto · lingua obiettivo IT · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+NI-F0157,settore,https://www.motus-e.org/,IT-filtro,accessibile,2026-12-14,Motus-E · lingua obiettivo IT · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+NI-F0158,settore,https://www.quattroruotepro.it/,IT-filtro,accessibile,2026-12-14,Quattroruote Professional · lingua obiettivo IT · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+NI-F0159,annunci,https://www.autoscout24.it/,IT-filtro,accessibile,2026-12-14,"AutoScout24 · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+NI-F0160,annunci,https://www.subito.it/annunci-italia/vendita/auto/,IT-filtro,accessibile,2026-12-14,"Subito Auto · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+NI-F0161,annunci,https://www.automobile.it/,IT-filtro,accessibile,2026-12-14,"Automobile.it · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+NI-F0162,annunci,https://www.autouncle.it/it/,IT-filtro,accessibile,2026-12-14,"AutoUncle · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+NI-F0163,annunci,https://www.quattroruote.it/auto-usate/,IT-filtro,accessibile,2026-12-14,"Quattroruote usato · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+NI-F0164,annunci,https://www.autoxy.it/,IT-filtro,accessibile,2026-12-14,"AutoXY · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+NI-F0165,annunci,https://www.autohero.com/it/,IT-filtro,accessibile,2026-12-14,"Autohero · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+NI-F0166,annunci,https://www.brumbrum.it/,IT-filtro,accessibile,2026-12-14,"brumbrum · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+NI-F0167,offerte,https://www.noicompriamoauto.it/,IT-filtro,accessibile,2026-12-14,"Noicompriamoauto · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0168,offerte,https://www.auto1.com/it/home,IT-filtro,accessibile,2026-12-14,"Auto1 · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0169,offerte,https://www.arval.it/,IT-filtro,bloccata,2026-12-14,Arval · lingua obiettivo IT · GET HTTPS 403 · Errore o accesso limitato alla data del test
+NI-F0170,offerte,https://www.ayvens.com/it-it/,IT-filtro,accessibile,2026-12-14,"Ayvens · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0171,offerte,https://www.leasys.com/it/italiano,IT-filtro,accessibile,2026-12-14,"Leasys · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0172,offerte,https://www.drivalia.it/,IT-filtro,accessibile,2026-12-14,"Drivalia · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0173,offerte,https://www.facile.it/,IT-filtro,accessibile,2026-12-14,"Facile.it · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0174,offerte,https://www.finrent.it/,IT-filtro,bloccata,2026-12-14,Finrent · lingua obiettivo IT · GET HTTPS 503 · Errore o accesso limitato alla data del test
+NI-F0175,offerte,https://www.audi.it/it/usato/,IT-filtro,accessibile,2026-12-14,"Audi Prima Scelta plus · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0176,offerte,https://www.bmw.it/it/fastlane/bmw-usato.html,IT-filtro,bloccata,2026-12-14,BMW Premium Selection · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+NI-F0177,offerte,https://www.mercedes-benz.it/passengercars/buy/used-car.html,IT-filtro,bloccata,2026-12-14,Mercedes Certified · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+NI-F0178,offerte,https://www.autotorino.it/,LOM,accessibile,2026-12-14,"Gruppo Autotorino · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0179,offerte,https://www.barchetti.it/,TAA,accessibile,2026-12-14,"Gruppo Barchetti · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0180,offerte,https://www.gruppobossoni.it/,LOM,accessibile,2026-12-14,"Gruppo Bossoni · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0182,offerte,https://www.spaziogroup.com/,PIE,accessibile,2026-12-14,"Gruppo Spazio · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0183,offerte,https://www.ceccatomotors.com/,VEN,accessibile,2026-12-14,"Gruppo Ceccato · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0184,offerte,https://www.automaster.it/,EMR,accessibile,2026-12-14,"Automaster Ferrara · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0185,offerte,https://www.debona.it/,VEN,accessibile,2026-12-14,"Gruppo De Bona · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0186,media,https://www.automoto.it/,IT-filtro,accessibile,2026-12-14,"Automoto · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0187,media,https://it.motor1.com/,IT-filtro,parziale,2026-12-14,Motor1 · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0188,media,https://www.quattroruote.it/,IT-filtro,accessibile,2026-12-14,"Quattroruote · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0189,media,https://www.alvolante.it/,IT-filtro,accessibile,2026-12-14,"alVolante · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0190,media,https://www.hdmotori.it/,IT-filtro,parziale,2026-12-14,HDmotori · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0191,media,https://www.drivek.it/,IT-filtro,accessibile,2026-12-14,"DriveK · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0192,media,https://www.vaielettrico.it/,IT-filtro,accessibile,2026-12-14,"Vaielettrico · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0193,media,https://www.sicurauto.it/,IT-filtro,accessibile,2026-12-14,"Sicurauto · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0194,recensioni,https://www.google.it/maps,IT-filtro,bloccata,2026-12-14,Google Maps Italia · lingua obiettivo IT · GET HTTPS 429 · Errore o accesso limitato alla data del test
+NI-F0195,trustpilot,https://it.trustpilot.com/review/autohero.com/it,IT-filtro,accessibile,2026-12-14,"Autohero Italia · lingua obiettivo IT · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+NI-F0196,trustpilot,https://it.trustpilot.com/review/www.autoscout24.it,IT-filtro,accessibile,2026-12-14,"AutoScout24 · lingua obiettivo IT · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+NI-F0197,trustpilot,https://it.trustpilot.com/review/www.subito.it,IT-filtro,accessibile,2026-12-14,"Subito · lingua obiettivo IT · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+NI-F0198,trustpilot,https://it.trustpilot.com/review/www.noicompriamoauto.it,IT-filtro,accessibile,2026-12-14,"Noicompriamoauto · lingua obiettivo IT · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+NI-F0199,trustpilot,https://it.trustpilot.com/review/www.arval.it,IT-filtro,accessibile,2026-12-14,"Arval · lingua obiettivo IT · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+NI-F0202,trustpilot,https://it.trustpilot.com/review/drivalia.it,IT-filtro,accessibile,2026-12-14,"Drivalia · lingua obiettivo IT · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+NI-F0203,trustpilot,https://it.trustpilot.com/review/www.facile.it,IT-filtro,accessibile,2026-12-14,"Facile.it · lingua obiettivo IT · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+NI-F0204,trustpilot,https://it.trustpilot.com/review/www.autotorino.it,IT-filtro,accessibile,2026-12-14,"Autotorino · lingua obiettivo IT · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+NI-F0205,trustpilot,https://it.trustpilot.com/review/www.brumbrum.it,IT-filtro,accessibile,2026-12-14,"Brumbrum · lingua obiettivo IT · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+NI-F0234,statistiche,https://www.dati.lombardia.it/,LOM,parziale,2026-12-14,Dati Lombardia · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0235,statistiche,https://www.dati.piemonte.it/,PIE,accessibile,2026-12-14,"Dati Piemonte · lingua obiettivo IT · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+NI-F0236,statistiche,https://statistica.regione.veneto.it/,VEN,accessibile,2026-12-14,"Statistica Veneto · lingua obiettivo IT · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+NI-F0237,statistiche,https://statistica.regione.emilia-romagna.it/,EMR,accessibile,2026-12-14,"Statistica Emilia Romagna · lingua obiettivo IT · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+NI-F0238,statistiche,https://statistica.provincia.tn.it/,TAA,bloccata,2026-12-14,"ISPAT Trento · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0239,statistiche,https://astat.provincia.bz.it/it/,TAA,accessibile,2026-12-14,"ASTAT Bolzano · lingua obiettivo DE · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+NI-F0240,statistiche,https://www.dati.friuliveneziagiulia.it/,FVG,parziale,2026-12-14,Dati Friuli Venezia Giulia · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0241,statistiche,https://statistica.regione.liguria.it/,LIG,bloccata,2026-12-14,Statistica Liguria · lingua obiettivo IT · GET HTTPS 403 · Errore o accesso limitato alla data del test
+NI-F0242,statistiche,https://www.regione.vda.it/statistica/,VDA,bloccata,2026-12-14,Statistica Valle d’Aosta · lingua obiettivo IT · GET HTTPS 403 · Errore o accesso limitato alla data del test
+NI-F0243,media,https://www.varesenews.it/,LOM,accessibile,2026-12-14,"VareseNews · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0244,media,https://comozero.it/,LOM,accessibile,2026-12-14,"ComoZero · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0245,media,https://www.milanotoday.it/,LOM,accessibile,2026-12-14,"MilanoToday · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0246,media,https://www.bergamonews.it/,LOM,accessibile,2026-12-14,"BergamoNews · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0247,media,https://www.bresciatoday.it/,LOM,accessibile,2026-12-14,"BresciaToday · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0248,media,https://www.lecconews.news/,LOM,accessibile,2026-12-14,"LeccoNews · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0249,media,https://www.sondriotoday.it/,LOM,accessibile,2026-12-14,"SondrioToday · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0250,media,https://www.torinotoday.it/,PIE,accessibile,2026-12-14,"TorinoToday · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0251,media,https://www.novaratoday.it/,PIE,accessibile,2026-12-14,"NovaraToday · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0252,media,https://www.lastampa.it/,PIE,accessibile,2026-12-14,"La Stampa · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0253,media,https://aostasera.it/,VDA,accessibile,2026-12-14,"AostaSera · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0254,media,https://www.genovatoday.it/,LIG,accessibile,2026-12-14,"GenovaToday · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0255,media,https://www.veronasera.it/,VEN,accessibile,2026-12-14,"VeronaSera · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0256,media,https://www.padovaoggi.it/,VEN,accessibile,2026-12-14,"PadovaOggi · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0257,media,https://www.veneziatoday.it/,VEN,accessibile,2026-12-14,"VeneziaToday · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0258,media,https://www.trentotoday.it/,TAA,accessibile,2026-12-14,"TrentoToday · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0259,media,https://www.altoadige.it/,TAA,accessibile,2026-12-14,"Alto Adige · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0260,media,https://www.triesteprima.it/,FVG,accessibile,2026-12-14,"TriestePrima · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0261,media,https://www.udinetoday.it/,FVG,accessibile,2026-12-14,"UdineToday · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0262,media,https://www.bolognatoday.it/,EMR,accessibile,2026-12-14,"BolognaToday · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0263,media,https://www.modenatoday.it/,EMR,accessibile,2026-12-14,"ModenaToday · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0264,media,https://www.parmatoday.it/,EMR,accessibile,2026-12-14,"ParmaToday · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0337,reddit,https://www.reddit.com/r/ItalyMotori/,IT-filtro,parziale,2026-12-14,r/ItalyMotori · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0338,reddit,https://www.reddit.com/r/ItaliaPersonalFinance/,IT-filtro,parziale,2026-12-14,r/ItaliaPersonalFinance · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0339,reddit,https://www.reddit.com/r/Italia/,IT-filtro,parziale,2026-12-14,r/Italia · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0340,reddit,https://www.reddit.com/r/italy/,IT-filtro,parziale,2026-12-14,r/italy · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0341,reddit,https://www.reddit.com/r/milano/,LOM,parziale,2026-12-14,r/milano · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0342,reddit,https://www.reddit.com/r/como/,LOM,parziale,2026-12-14,r/como · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0343,reddit,https://www.reddit.com/r/torino/,PIE,parziale,2026-12-14,r/torino · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0344,reddit,https://www.reddit.com/r/bologna/,EMR,parziale,2026-12-14,r/bologna · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0345,reddit,https://www.reddit.com/r/genova/,LIG,parziale,2026-12-14,r/genova · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0346,reddit,https://www.reddit.com/r/venezia/,VEN,parziale,2026-12-14,r/venezia · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0347,reddit,https://www.reddit.com/r/trento/,TAA,parziale,2026-12-14,r/trento · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0348,reddit,https://www.reddit.com/r/trieste/,FVG,parziale,2026-12-14,r/trieste · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0349,reddit,https://www.reddit.com/r/padova/,VEN,parziale,2026-12-14,r/padova · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0350,reddit,https://www.reddit.com/r/verona/,VEN,parziale,2026-12-14,r/verona · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+NI-F0351,annunci,https://www.subito.it/annunci-lombardia/vendita/auto/,LOM,accessibile,2026-12-14,"Subito lombardia · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+NI-F0352,annunci,https://www.subito.it/annunci-piemonte/vendita/auto/,PIE,accessibile,2026-12-14,"Subito piemonte · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+NI-F0353,annunci,https://www.subito.it/annunci-veneto/vendita/auto/,VEN,accessibile,2026-12-14,"Subito veneto · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+NI-F0354,annunci,https://www.subito.it/annunci-emilia-romagna/vendita/auto/,EMR,accessibile,2026-12-14,"Subito emilia-romagna · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+NI-F0355,annunci,https://www.subito.it/annunci-trentino-alto-adige/vendita/auto/,TAA,accessibile,2026-12-14,"Subito trentino-alto-adige · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+NI-F0356,annunci,https://www.subito.it/annunci-friuli-venezia-giulia/vendita/auto/,FVG,accessibile,2026-12-14,"Subito friuli-venezia-giulia · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+NI-F0357,annunci,https://www.subito.it/annunci-liguria/vendita/auto/,LIG,accessibile,2026-12-14,"Subito liguria · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+NI-F0358,annunci,https://www.subito.it/annunci-valle-d-aosta/vendita/auto/,VDA,accessibile,2026-12-14,"Subito valle-d-aosta · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+NI-F0359,forum,https://www.autopareri.com/forums/forum/22-consigli-per-lacquisto-dellauto/,IT-filtro,accessibile,2026-12-14,AutoPareri scelta auto · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0360,forum,https://www.autopareri.com/forums/forum/83-assicurazioni-contratti-e-finanziamenti-garanzie/,IT-filtro,accessibile,2026-12-14,AutoPareri contratti · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0361,forum,https://www.autopareri.com/forums/forum/10-riparazione-manutenzione-e-cura-dellauto/,IT-filtro,accessibile,2026-12-14,AutoPareri manutenzione · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0362,forum,https://forum.quattroruote.it/forums/zona-franca/,IT-filtro,accessibile,2026-12-14,Quattroruote Zona Franca · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0363,statistiche,https://www.ivass.it/pubblicazioni-e-statistiche/index.html,IT-filtro,accessibile,2026-12-14,"IVASS indice · lingua obiettivo IT · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+NI-F0364,statistiche,https://www.ivass.it/pubblicazioni-e-statistiche/statistiche/reportistica-reclami/2026-sem/index.html,IT-filtro,accessibile,2026-12-14,"IVASS reclami · lingua obiettivo IT · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+NI-F0365,statistiche,https://www.anfia.it/it/attivita/studi-e-statistiche,IT-filtro,accessibile,2026-12-14,"ANFIA studi e statistiche · lingua obiettivo IT · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+NI-F0366,statistiche,https://aci.gov.it/,IT-filtro,bloccata,2026-12-14,ACI portale pubblico · lingua obiettivo IT · GET HTTPS 503 · Errore o accesso limitato alla data del test
+NI-F0367,statistiche,https://aci.gov.it/il-club/studi-e-ricerche/,IT-filtro,bloccata,2026-12-14,ACI statistica e ricerca · lingua obiettivo IT · GET HTTPS 503 · Errore o accesso limitato alla data del test
+NI-F0368,statistiche,https://opv.aci.it/WEBDMCircolante/,IT-filtro,accessibile,2026-12-14,"ACI veicoli circolanti · lingua obiettivo IT · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+NI-F0369,statistiche,https://www.istat.it/,IT-filtro,accessibile,2026-12-14,"ISTAT portale · lingua obiettivo IT · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+NI-F0370,statistiche,https://www.dati.gov.it/,IT-filtro,accessibile,2026-12-14,"Dati.gov.it · lingua obiettivo IT · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+NI-F0371,statistiche,https://www.statistica.provincia.tn.it/,TAA,bloccata,2026-12-14,ISPAT · lingua obiettivo IT · GET HTTPS 503 · Errore o accesso limitato alla data del test
+NI-F0372,statistiche,https://dati.regione.liguria.it/,LIG,accessibile,2026-12-14,"Dati aperti Liguria · lingua obiettivo IT · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+NI-F0373,statistiche,https://dati.regione.vda.it/,VDA,bloccata,2026-12-14,"Dati aperti Valle d’Aosta · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0374,trustpilot,https://it.trustpilot.com/review/ayvens.com/it-it,IT-filtro,accessibile,2026-12-14,"Ayvens Italia · lingua obiettivo IT · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+NI-F0375,trustpilot,https://it.trustpilot.com/review/leasys.com/it/italiano,IT-filtro,bloccata,2026-12-14,Leasys Italia · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+NI-F0403,offerte,https://finder.porsche.com/it/it-IT,IT-filtro,accessibile,2026-12-14,"Porsche Finder IT · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0404,offerte,https://www.toyota.it/auto-usate,IT-filtro,accessibile,2026-12-14,"Toyota Approved · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0405,offerte,https://www.spoticar.it/,IT-filtro,accessibile,2026-12-14,"Spoticar · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0411,video,https://www.youtube.com/@Quattroruote,IT-filtro,bloccata,2026-12-14,"Quattroruote · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0412,video,https://www.youtube.com/@automotoit,IT-filtro,bloccata,2026-12-14,"Automoto · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0413,video,https://www.youtube.com/@Motor1Italia,IT-filtro,bloccata,2026-12-14,"Motor1 Italia · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0414,video,https://www.youtube.com/@HDmotori,IT-filtro,bloccata,2026-12-14,"HDmotori · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0415,video,https://www.youtube.com/@DriveK,IT-filtro,bloccata,2026-12-14,"DriveK · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0416,video,https://www.youtube.com/@alVolante,IT-filtro,bloccata,2026-12-14,"alVolante · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0421,social,https://www.facebook.com/search/groups/?q=auto%20usate%20lombardia,LOM,bloccata,2026-12-14,Facebook occasioni Lombardia · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+NI-F0422,social,https://www.instagram.com/explore/tags/autousate/,IT-filtro,bloccata,2026-12-14,Instagram auto usate · lingua obiettivo IT · GET HTTPS 200 · Login richiesto
+NI-F0423,social,https://www.tiktok.com/tag/autousate,IT-filtro,bloccata,2026-12-14,TikTok auto usate · lingua obiettivo IT · GET HTTPS 200 · Login richiesto
+NI-F0424,social,https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=auto,IT-filtro,bloccata,2026-12-14,Meta inserzioni IT · lingua obiettivo IT · GET HTTPS 403 · Errore o accesso limitato alla data del test
+NI-F0462,settore,https://unrae.it/sala-stampa/autovetture/7051/il-mercato-dellauto-usata-cresce-anche-a-dicembre-73-il-2024-si-chiude-con-5410,IT-filtro,accessibile,2026-12-14,UNRAE mercato usato · lingua obiettivo IT · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+NI-F0469,forum,https://www.forum4x4.it/,IT-filtro,bloccata,2026-12-14,"Forum 4x4 · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0470,forum,https://forum.motor1.com/,IT-filtro,accessibile,2026-12-14,Forum Motor1 · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0471,forum,https://www.forumpassionepeugeot.it/,IT-filtro,accessibile,2026-12-14,Passione Peugeot · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0472,forum,https://www.hyundai-club.eu/,IT-filtro,accessibile,2026-12-14,Forum Hyundai · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0473,forum,https://www.renaultclub.it/,IT-filtro,accessibile,2026-12-14,Forum Renault · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0474,forum,https://www.idaf.it/,IT-filtro,parziale,2026-12-14,Ford Idaf · lingua obiettivo IT · GET HTTPS 200 · Solo pagina introduttiva
+NI-F0475,forum,https://www.mazdaclub.it/forum/,IT-filtro,accessibile,2026-12-14,Mazda Club Italia · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0476,forum,https://www.mercedesbenzclub.it/forum/,IT-filtro,accessibile,2026-12-14,Mercedes Benz Club Italia · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0477,forum,https://www.kia-club.it/,IT-filtro,bloccata,2026-12-14,"Forum Kia · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0478,forum,https://www.teslaclubitaly.it/,IT-filtro,bloccata,2026-12-14,Tesla Club Italy · lingua obiettivo IT · GET HTTPS 503 · Errore o accesso limitato alla data del test
+NI-F0479,forum,https://www.qashqaimania.it/,IT-filtro,bloccata,2026-12-14,"Forum Nissan Qashqai · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0480,forum,https://www.fuoristrada.it/,IT-filtro,accessibile,2026-12-14,Forum Fuoristrada · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+NI-F0481,media,https://elettronauti.it/,IT-filtro,accessibile,2026-12-14,"Elettronauti · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0487,offerte,https://www.cogneauto.it/,VDA,bloccata,2026-12-14,"Concessionario Valle d’Aosta · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0488,offerte,https://www.ginospa.com/,PIE,accessibile,2026-12-14,"Gruppo Gino · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0489,offerte,https://www.fratelligiacomel.it/,LOM,accessibile,2026-12-14,"Gruppo F.lli Giacomel · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0490,offerte,https://www.gruppobiasotti.it/,LIG,bloccata,2026-12-14,"Gruppo Biasotti · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+NI-F0491,offerte,https://www.ferriauto.it/,FVG,accessibile,2026-12-14,"Gruppo Ferri Auto · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0492,offerte,https://www.destefani.net/,EMR,accessibile,2026-12-14,"Gruppo De Stefani · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+NI-F0512,forum,https://www.clubalfa.it/forum/,IT-filtro,bloccata,2026-12-14,Forum automobile ClubAlfa acquisto · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+NI-F0513,forum,https://www.sicurauto.it/forum/,IT-filtro,bloccata,2026-12-14,Forum concessioni e acquisto · lingua obiettivo IT · GET HTTPS 410 · Errore o accesso limitato alla data del test
+NI-F0514,media,https://www.finanzaonline.com/,IT-filtro,accessibile,2026-12-14,"FinanzaOnline portale · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+NI-F0515,directory,https://www.paginegialle.it/lombardia/como/automobili.html,LOM,accessibile,2026-12-14,"PagineGialle concessionari Como · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+NI-F0516,directory,https://www.paginegialle.it/lombardia/varese/automobili.html,LOM,accessibile,2026-12-14,"PagineGialle concessionari Varese · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+NI-F0517,directory,https://www.paginegialle.it/lombardia/milano/automobili.html,LOM,accessibile,2026-12-14,"PagineGialle concessionari Milano · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+NI-F0518,directory,https://www.paginegialle.it/piemonte/torino/automobili.html,PIE,accessibile,2026-12-14,"PagineGialle concessionari Torino · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"

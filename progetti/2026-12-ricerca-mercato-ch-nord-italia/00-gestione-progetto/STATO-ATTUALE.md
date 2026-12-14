@@ -1,15 +1,17 @@
 # Stato al 14 dicembre 2026
 
-**Proposta personale · 01A completato · Fonti esterne 0 $.**
+**Proposta personale · 01B completato · Fonti esterne 0 $.**
 
 Branch `codex/ricerca-ch-nord-italia` a partire dalla versione pubblica Astra `dad4072`. I due commit locali successivi di Astra restano sul loro branch. Nessuna modifica a contesto, alle creative o ai dati preesistenti.
 
 | Voce | Situazione |
 |---|---|
 | Base precedente | 10 CSV indicizzati e verificati con SHA-256. Nessuna copia negli archivi nuovi. |
-| CH / NI / TF | Per ciascuno 0 fonti, 0 lotti, 0 testimonianze. Nessuna classificazione avviata. |
+| CH / NI / TF | 283, 218 e 43 indirizzi a registro rispettivamente. 0 lotti, 0 testimonianze. Nessuna classificazione avviata. |
 | Controlli | Test su dati sintetici in cartelle temporanee. Verifica di integrità e copia locale separata per mercato. |
-| Arresto | Prima di 01B. Controllare il residuo della finestra con l’utente prima di pianificare i blocchi successivi. |
+| Arresto | Prima di 01C. Controllare il residuo della finestra con l’utente prima di pianificare i blocchi successivi. |
+
+[Mappa 01B](MAPPA-01B.md) · [Limiti tecnici](problemi-tecnici.md) · [Ripresa](istruzioni-ripresa.md)
 
 ### Mappa dello storico
 

@@ -1,1 +1,284 @@
 id,canale,url,territorio,stato,verifica,limite
+CH-F0001,forum,https://forum.mustachianpost.com/,CH,accessibile,2026-12-14,Mustachian Post · lingua obiettivo EN · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+CH-F0002,forum,https://swissforum.co.uk/,CH,accessibile,2026-12-14,Swiss Forum · lingua obiettivo EN · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+CH-F0003,forum,https://www.englishforum.ch/,CH,bloccata,2026-12-14,English Forum storico · lingua obiettivo EN · GET HTTPS 503 · Errore o accesso limitato alla data del test
+CH-F0004,forum,https://www.asphalte.ch/forum/,CH,accessibile,2026-12-14,Asphalte · lingua obiettivo FR · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+CH-F0005,forum,https://tff-forum.de/,CH,accessibile,2026-12-14,TFF Forum · lingua obiettivo DE · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+CH-F0006,forum,https://www.goingelectric.de/forum/,CH,accessibile,2026-12-14,GoingElectric · lingua obiettivo DE · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+CH-F0007,forum,https://www.motor-talk.de/,CH,accessibile,2026-12-14,Motor Talk · lingua obiettivo DE · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+CH-F0008,forum,https://www.moneyland.ch/de/forum,CH,accessibile,2026-12-14,Moneyland forum · lingua obiettivo DE · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+CH-F0009,forum,https://www.autoforum.ch/,CH,bloccata,2026-12-14,"Autoforum · lingua obiettivo DE · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+CH-F0010,consumatori,https://www.acsi.ch/,TI,accessibile,2026-12-14,ACSI · lingua obiettivo IT · GET HTTPS 200 · Distinguere reclami e decisioni
+CH-F0011,consumatori,https://www.rsi.ch/la1/programmi/informazione/patti-chiari/,TI,accessibile,2026-12-14,RSI Patti chiari · lingua obiettivo IT · GET HTTPS 200 · Distinguere reclami e decisioni
+CH-F0012,consumatori,https://www.frc.ch/,CH,accessibile,2026-12-14,FRC · lingua obiettivo FR · GET HTTPS 200 · Distinguere reclami e decisioni
+CH-F0013,consumatori,https://www.bonasavoir.ch/,CH,bloccata,2026-12-14,Bon à Savoir · lingua obiettivo FR · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0014,consumatori,https://www.rts.ch/emissions/abe/,CH,bloccata,2026-12-14,RTS À bon entendeur · lingua obiettivo FR · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0015,consumatori,https://www.ktipp.ch/,CH,bloccata,2026-12-14,K-Tipp · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0016,consumatori,https://www.beobachter.ch/,CH,accessibile,2026-12-14,Beobachter · lingua obiettivo DE · GET HTTPS 200 · Distinguere reclami e decisioni
+CH-F0017,consumatori,https://www.konsumentenschutz.ch/,CH,accessibile,2026-12-14,Konsumentenschutz · lingua obiettivo DE · GET HTTPS 200 · Distinguere reclami e decisioni
+CH-F0018,consumatori,https://www.srf.ch/sendungen/kassensturz-espresso,CH,accessibile,2026-12-14,SRF Kassensturz · lingua obiettivo DE · GET HTTPS 200 · Distinguere reclami e decisioni
+CH-F0019,consumatori,https://www.srf.ch/audio/espresso,CH,accessibile,2026-12-14,SRF Espresso · lingua obiettivo DE · GET HTTPS 200 · Distinguere reclami e decisioni
+CH-F0020,media,https://www.rsi.ch/,TI,accessibile,2026-12-14,"RSI · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0021,media,https://www.tio.ch/,TI,accessibile,2026-12-14,"Ticinonline · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0022,media,https://www.ticinonews.ch/,TI,accessibile,2026-12-14,"Ticinonews · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0023,media,https://www.cdt.ch/,TI,accessibile,2026-12-14,"Corriere del Ticino · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0024,media,https://www.laregione.ch/,TI,accessibile,2026-12-14,"La Regione · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0025,media,https://www.ticinolibero.ch/,TI,accessibile,2026-12-14,"Ticino Libero · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0026,media,https://www.ticino7.ch/,TI,accessibile,2026-12-14,"Ticino7 · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0027,media,https://ilbernina.ch/,GR,accessibile,2026-12-14,"Il Bernina · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0028,media,https://www.labregaglia.ch/,GR,accessibile,2026-12-14,"La Bregaglia · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0030,statistiche,https://www.bfs.admin.ch/bfs/it/home/statistiche/mobilita-trasporti.html,CH,parziale,2026-12-14,UST mobilità e trasporti · lingua obiettivo IT · GET HTTPS 200 · Solo selettore DE/FR
+CH-F0031,statistiche,https://www.pxweb.bfs.admin.ch/,CH,accessibile,2026-12-14,"UST STAT-TAB · lingua obiettivo DE · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+CH-F0032,statistiche,https://www.astra.admin.ch/astra/it/home/documentazione/dati-veicoli.html,CH,bloccata,2026-12-14,USTRA veicoli · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0033,statistiche,https://opendata.swiss/it/,CH,bloccata,2026-12-14,Opendata Svizzera · lingua obiettivo IT · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0034,statistiche,https://www.are.admin.ch/are/it/home/mobilita/basi-e-dati/mcmt.html,CH,bloccata,2026-12-14,ARE microcensimento · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0035,statistiche,https://www3.ti.ch/DFE/DR/USTAT/,TI,bloccata,2026-12-14,Ustat Ticino · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0036,statistiche,https://www.gr.ch/IT/istituzioni/amministrazione/dvs/awt/statistica/Seiten/default.aspx,GR,bloccata,2026-12-14,Grigioni statistica · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0037,settore,https://www.auto.swiss/,CH,accessibile,2026-12-14,auto-schweiz · lingua obiettivo DE · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+CH-F0038,settore,https://www.auto.swiss/statistiken/,CH,bloccata,2026-12-14,auto-schweiz statistiche · lingua obiettivo DE · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0039,settore,https://www.leasingverband.ch/,CH,accessibile,2026-12-14,ASSL leasing · lingua obiettivo DE · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+CH-F0040,settore,https://www.leasingverband.ch/de/slv/services/abnutzungsstandards,CH,accessibile,2026-12-14,ASSL standard usura · lingua obiettivo DE · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+CH-F0041,settore,https://www.leasingverband.ch/de/slv/services/werbekonvention,CH,accessibile,2026-12-14,ASSL condizioni pubblicità · lingua obiettivo DE · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+CH-F0042,settore,https://www.agvs-upsa.ch/,CH,accessibile,2026-12-14,UPSA · lingua obiettivo DE · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+CH-F0043,settore,https://www.auto-i.ch/,CH,bloccata,2026-12-14,Auto-i-dat · lingua obiettivo DE · GET HTTPS 503 · Errore o accesso limitato alla data del test
+CH-F0044,settore,https://eurotax.ch/,CH,parziale,2026-12-14,"Eurotax · lingua obiettivo DE · GET HTTPS 200 · Reindirizza a JD Power, nessun listino libero verificato"
+CH-F0045,settore,https://swissmarketplace.group/de/,CH,accessibile,2026-12-14,SMG AutoScout24 · lingua obiettivo DE · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+CH-F0046,settore,https://www.tcs.ch/it/test-consigli/consigli/acquisto-vendita-veicoli/,CH,bloccata,2026-12-14,TCS costi · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0047,settore,https://www.tcs.ch/it/il-tcs/stampa/comunicati-stampa-2025/l-acquisto-diretto-va-per-la-maggiore.php,CH,accessibile,2026-12-14,TCS ricerca finanziamento auto · lingua obiettivo IT · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+CH-F0048,settore,https://www.tcs.ch/it/il-tcs/sezioni/ticino/,TI,accessibile,2026-12-14,TCS Ticino · lingua obiettivo IT · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+CH-F0049,settore,https://it.comparis.ch/carfinder,CH,accessibile,2026-12-14,Comparis auto · lingua obiettivo IT · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+CH-F0050,norme,https://www.seco.admin.ch/seco/it/home/Werbe_Geschaeftsmethoden.html,CH,bloccata,2026-12-14,SECO consumatori · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0051,norme,https://www.konsum.admin.ch/it/risposte-a-domande-frequenti-faq,CH,accessibile,2026-12-14,Ufficio federale del consumo · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0052,norme,https://www.fedlex.admin.ch/it/,CH,accessibile,2026-12-14,Fedlex · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0053,norme,https://bankingombudsman.ch/it/,CH,accessibile,2026-12-14,Ombudsman banche · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0054,norme,https://www.versicherungsombudsman.ch/it/,CH,bloccata,2026-12-14,Ombudsman assicurazioni · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0055,norme,https://www.bger.ch/it/,CH,parziale,2026-12-14,Tribunale federale · lingua obiettivo IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0056,annunci,https://www.autoscout24.ch/it,CH,accessibile,2026-12-14,"AutoScout24 · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+CH-F0057,annunci,https://www.tutti.ch/it,CH,accessibile,2026-12-14,"tutti · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+CH-F0058,annunci,https://www.anibis.ch/it,CH,accessibile,2026-12-14,"anibis · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+CH-F0059,annunci,https://www.carmarket.ch/it,CH,accessibile,2026-12-14,"Carmarket · lingua obiettivo IT · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+CH-F0061,offerte,https://www.carvolution.com/it,CH,bloccata,2026-12-14,Carvolution · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0062,annunci,https://www.autouncle.ch/de/,CH,accessibile,2026-12-14,"AutoUncle · lingua obiettivo DE · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+CH-F0063,annunci,https://www.autolina.ch/,CH,parziale,2026-12-14,Autolina · lingua obiettivo DE · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0064,annunci,https://www.ricardo.ch/de/c/autos-69957/,CH,accessibile,2026-12-14,"AutoRicardo · lingua obiettivo DE · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+CH-F0065,annunci,https://www.carforst.ch/,CH,bloccata,2026-12-14,"Car Forst candidato · lingua obiettivo DE · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+CH-F0066,offerte,https://www.amag.ch/it.html,CH,accessibile,2026-12-14,"AMAG occasioni · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0067,offerte,https://www.emilfrey.ch/it,CH,accessibile,2026-12-14,"Emil Frey · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0068,offerte,https://gowago.ch/it,CH,accessibile,2026-12-14,"Gowago · lingua obiettivo DE · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0069,offerte,https://clyde.ch/it,CH,accessibile,2026-12-14,"Clyde · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0070,offerte,https://www.carify.com/it,CH,accessibile,2026-12-14,"CARIFY · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0071,offerte,https://www.flatdrive.ch/,CH,accessibile,2026-12-14,"FlatDrive · lingua obiettivo DE · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0072,offerte,https://www.bank-now.ch/it,CH,accessibile,2026-12-14,"BANK-now · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0073,offerte,https://www.cembra.ch/it/,CH,accessibile,2026-12-14,"Cembra · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0074,offerte,https://www.migrosbank.ch/it/,CH,accessibile,2026-12-14,"Banca Migros · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0075,offerte,https://www.leaseteq.com/,CH,parziale,2026-12-14,LeaseTeq · lingua obiettivo DE · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0076,offerte,https://www.auto-schiess.ch/,CH,accessibile,2026-12-14,"Auto Schiess · lingua obiettivo DE · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0077,offerte,https://www.autokunz.ch/,CH,accessibile,2026-12-14,"Auto Kunz · lingua obiettivo DE · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0078,offerte,https://www.auto-discount-uster.ch/,CH,bloccata,2026-12-14,Auto Discount Uster · lingua obiettivo DE · GET HTTPS 302 · Redirect HTTP non seguito
+CH-F0079,offerte,https://www.vonrotz.ch/,CH,accessibile,2026-12-14,"Auto Welt von Rotz · lingua obiettivo DE · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0080,offerte,https://www.autosense.ch/,CH,accessibile,2026-12-14,"autoSense · lingua obiettivo DE · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0081,recensioni,https://www.google.ch/maps,CH,bloccata,2026-12-14,Google Maps CH · lingua obiettivo DE+FR+IT+EN · GET HTTPS 429 · Errore o accesso limitato alla data del test
+CH-F0082,trustpilot,https://ch.trustpilot.com/review/www.amag.ch,CH,accessibile,2026-12-14,"AMAG · lingua obiettivo DE+FR+IT+EN · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+CH-F0083,trustpilot,https://ch.trustpilot.com/review/amag-leasing.ch,CH,accessibile,2026-12-14,"AMAG Leasing · lingua obiettivo DE+FR+IT+EN · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+CH-F0084,trustpilot,https://ch.trustpilot.com/review/www.auto-schiess.ch,CH,accessibile,2026-12-14,"Auto Schiess · lingua obiettivo DE+FR+IT+EN · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+CH-F0085,trustpilot,https://ch.trustpilot.com/review/autoscout24.ch,CH,accessibile,2026-12-14,"AutoScout24 · lingua obiettivo DE+FR+IT+EN · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+CH-F0086,trustpilot,https://ch.trustpilot.com/review/www.bank-now.ch,CH,accessibile,2026-12-14,"BANK-now · lingua obiettivo DE+FR+IT+EN · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+CH-F0087,trustpilot,https://ch.trustpilot.com/review/carify.com,CH,accessibile,2026-12-14,"CARIFY · lingua obiettivo DE+FR+IT+EN · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+CH-F0088,trustpilot,https://ch.trustpilot.com/review/www.carvolution.com,CH,accessibile,2026-12-14,"Carvolution · lingua obiettivo DE+FR+IT+EN · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+CH-F0089,trustpilot,https://ch.trustpilot.com/review/clyde.ch,CH,accessibile,2026-12-14,"Clyde · lingua obiettivo DE+FR+IT+EN · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+CH-F0090,trustpilot,https://ch.trustpilot.com/review/www.emilfrey.ch,CH,accessibile,2026-12-14,"Emil Frey · lingua obiettivo DE+FR+IT+EN · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+CH-F0091,trustpilot,https://ch.trustpilot.com/review/www.flatdrive.ch,CH,accessibile,2026-12-14,"FlatDrive · lingua obiettivo DE+FR+IT+EN · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+CH-F0092,trustpilot,https://ch.trustpilot.com/review/leaseteq.com,CH,accessibile,2026-12-14,"LeaseTeq · lingua obiettivo DE+FR+IT+EN · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+CH-F0093,trustpilot,https://ch.trustpilot.com/review/gowago.ch,CH,accessibile,2026-12-14,"Gowago · lingua obiettivo DE+FR+IT+EN · GET HTTPS 200 · Profilo aziendale, paese del recensore da verificare"
+CH-F0265,statistiche,https://www.bfs.admin.ch/de/mobilitaet-und-verkehr,CH,bloccata,2026-12-14,UST Verkehr · lingua obiettivo DE · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0266,statistiche,https://www.swissstats.bfs.admin.ch/,CH,parziale,2026-12-14,UST dati interattivi · lingua obiettivo DE · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0267,statistiche,https://www.astra.admin.ch/de,CH,accessibile,2026-12-14,"USTRA · lingua obiettivo DE · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+CH-F0268,statistiche,https://www.are.admin.ch/de,CH,accessibile,2026-12-14,"ARE · lingua obiettivo DE · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+CH-F0269,statistiche,https://www4.ti.ch/dfe/dr/ustat/ufficio,TI,accessibile,2026-12-14,"Ustat TI portale · lingua obiettivo IT · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+CH-F0270,statistiche,https://www.gr.ch/DE/institutionen/verwaltung/dvs/awt/Seiten/home.aspx,GR,bloccata,2026-12-14,Grigioni Amt für Wirtschaft · lingua obiettivo DE · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0271,norme,https://www.kmu.admin.ch/kmu/it/home/consigli-pratici/gestire-una-pmi/e-commerce/gestire-un-sito-e-commerce/obblighi-legali-svizzera/diritto-di-recesso.html,CH,bloccata,2026-12-14,SECO PMIs · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0272,norme,https://versicherungsombudsman.ch/,CH,accessibile,2026-12-14,Ombudsman assicurazioni portale · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0273,settore,https://www.tcs.ch/it/test-consigli/consigli/,CH,accessibile,2026-12-14,TCS guida auto · lingua obiettivo IT · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+CH-F0274,settore,https://www.auto.swiss/statistik/,CH,accessibile,2026-12-14,Auto-svizzera dati · lingua obiettivo DE · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+CH-F0275,offerte,https://www.carvolution.com/de,CH,parziale,2026-12-14,Carvolution DE · lingua obiettivo DE · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0276,offerte,https://www.adu.ch/,CH,accessibile,2026-12-14,"Auto Discount Uster DE · lingua obiettivo DE · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0277,media,https://www.blick.ch/auto/,CH,accessibile,2026-12-14,"Blick Auto · lingua obiettivo DE · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0278,media,https://www.20min.ch/,CH,accessibile,2026-12-14,"20 Minuten · lingua obiettivo DE · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0279,media,https://www.watson.ch/,CH,accessibile,2026-12-14,"Watson · lingua obiettivo DE · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0280,media,https://automobilrevue.ch/,CH,accessibile,2026-12-14,"Automobil Revue · lingua obiettivo DE · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0281,media,https://auto-illustrierte.ch/,CH,accessibile,2026-12-14,"Auto Illustrierte · lingua obiettivo DE · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0282,media,https://www.lematin.ch/,CH,accessibile,2026-12-14,"Le Matin · lingua obiettivo FR · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0283,media,https://www.20min.ch/fr,CH,accessibile,2026-12-14,"20 minutes CH · lingua obiettivo FR · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0284,media,https://www.letemps.ch/,CH,accessibile,2026-12-14,"Le Temps · lingua obiettivo FR · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0285,media,https://revueautomobile.ch/,CH,accessibile,2026-12-14,"Revue Automobile · lingua obiettivo FR · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0286,media,https://www.rtr.ch/,GR,accessibile,2026-12-14,"RTR · lingua obiettivo RM · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0287,directory,https://www.local.ch/it/q/lugano/garage,TI,accessibile,2026-12-14,"local.ch lugano · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0288,directory,https://www.local.ch/it/q/mendrisio/garage,TI,accessibile,2026-12-14,"local.ch mendrisio · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0289,directory,https://www.local.ch/it/q/bellinzona/garage,TI,accessibile,2026-12-14,"local.ch bellinzona · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0290,directory,https://www.local.ch/it/q/locarno/garage,TI,accessibile,2026-12-14,"local.ch locarno · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0291,directory,https://www.local.ch/it/q/chiasso/garage,TI,accessibile,2026-12-14,"local.ch chiasso · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0292,directory,https://www.local.ch/it/q/biasca/garage,TI,accessibile,2026-12-14,"local.ch biasca · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0293,directory,https://www.local.ch/it/q/ascona/garage,TI,accessibile,2026-12-14,"local.ch ascona · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0294,directory,https://www.local.ch/it/q/poschiavo/garage,GR,accessibile,2026-12-14,"local.ch poschiavo · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0295,directory,https://www.local.ch/it/q/roveredo/garage,GR,parziale,2026-12-14,"local.ch roveredo · lingua obiettivo IT · GET HTTPS 200 · Confermare il comune, esistono omonimi"
+CH-F0296,directory,https://www.local.ch/it/q/bregaglia/garage,GR,accessibile,2026-12-14,"local.ch bregaglia · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0297,directory,https://www.local.ch/fr/q/geneve/garage,GE,accessibile,2026-12-14,"local.ch geneve · lingua obiettivo FR · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0298,directory,https://www.local.ch/fr/q/lausanne/garage,VD,accessibile,2026-12-14,"local.ch lausanne · lingua obiettivo FR · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0299,directory,https://www.local.ch/fr/q/delemont/garage,JU,accessibile,2026-12-14,"local.ch delemont · lingua obiettivo FR · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0300,directory,https://www.local.ch/fr/q/neuchatel/garage,NE,accessibile,2026-12-14,"local.ch neuchatel · lingua obiettivo FR · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0301,directory,https://www.local.ch/fr/q/fribourg/garage,FR,accessibile,2026-12-14,"local.ch fribourg · lingua obiettivo FR · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0302,directory,https://www.local.ch/fr/q/sion/garage,VS,accessibile,2026-12-14,"local.ch sion · lingua obiettivo FR · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0303,directory,https://www.local.ch/fr/q/bienne/garage,BE,accessibile,2026-12-14,"local.ch bienne · lingua obiettivo FR · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0304,directory,https://www.local.ch/de/q/zurich/garage,ZH,accessibile,2026-12-14,"local.ch zurich · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0305,directory,https://www.local.ch/de/q/bern/garage,BE,accessibile,2026-12-14,"local.ch bern · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0306,directory,https://www.local.ch/de/q/luzern/garage,LU,accessibile,2026-12-14,"local.ch luzern · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0307,directory,https://www.local.ch/de/q/altdorf/garage,UR,parziale,2026-12-14,local.ch altdorf · lingua obiettivo DE · GET HTTPS 200 · Confermare il cantone per omonimie
+CH-F0308,directory,https://www.local.ch/de/q/schwyz/garage,SZ,accessibile,2026-12-14,"local.ch schwyz · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0309,directory,https://www.local.ch/de/q/sarnen/garage,OW,accessibile,2026-12-14,"local.ch sarnen · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0310,directory,https://www.local.ch/de/q/stans/garage,NW,accessibile,2026-12-14,"local.ch stans · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0311,directory,https://www.local.ch/de/q/glarus/garage,GL,accessibile,2026-12-14,"local.ch glarus · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0312,directory,https://www.local.ch/de/q/zug/garage,ZG,accessibile,2026-12-14,"local.ch zug · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0313,directory,https://www.local.ch/de/q/solothurn/garage,SO,accessibile,2026-12-14,"local.ch solothurn · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0314,directory,https://www.local.ch/de/q/basel/garage,BS,accessibile,2026-12-14,"local.ch basel · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0315,directory,https://www.local.ch/de/q/liestal/garage,BL,accessibile,2026-12-14,"local.ch liestal · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0316,directory,https://www.local.ch/de/q/schaffhausen/garage,SH,accessibile,2026-12-14,"local.ch schaffhausen · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0317,directory,https://www.local.ch/de/q/herisau/garage,AR,accessibile,2026-12-14,"local.ch herisau · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0318,directory,https://www.local.ch/de/q/appenzell/garage,AI,accessibile,2026-12-14,"local.ch appenzell · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0319,directory,https://www.local.ch/de/q/st-gallen/garage,SG,accessibile,2026-12-14,"local.ch st-gallen · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0320,directory,https://www.local.ch/de/q/chur/garage,GR,accessibile,2026-12-14,"local.ch chur · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0321,directory,https://www.local.ch/de/q/aarau/garage,AG,accessibile,2026-12-14,"local.ch aarau · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0322,directory,https://www.local.ch/de/q/frauenfeld/garage,TG,accessibile,2026-12-14,"local.ch frauenfeld · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0323,directory,https://www.local.ch/de/q/brig/garage,VS,accessibile,2026-12-14,"local.ch brig · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0324,reddit,https://www.reddit.com/r/Switzerland/,CH,parziale,2026-12-14,r/Switzerland · lingua obiettivo EN+DE+FR+IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0325,reddit,https://www.reddit.com/r/askswitzerland/,CH,parziale,2026-12-14,r/askswitzerland · lingua obiettivo EN+DE+FR+IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0326,reddit,https://www.reddit.com/r/SwissPersonalFinance/,CH,parziale,2026-12-14,r/SwissPersonalFinance · lingua obiettivo EN+DE+FR+IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0327,reddit,https://www.reddit.com/r/Ticino/,TI,parziale,2026-12-14,r/Ticino · lingua obiettivo EN+DE+FR+IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0328,reddit,https://www.reddit.com/r/zurich/,ZH,parziale,2026-12-14,r/zurich · lingua obiettivo EN+DE+FR+IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0329,reddit,https://www.reddit.com/r/geneva/,GE,parziale,2026-12-14,r/geneva · lingua obiettivo EN+DE+FR+IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0330,reddit,https://www.reddit.com/r/Lausanne/,VD,parziale,2026-12-14,r/Lausanne · lingua obiettivo EN+DE+FR+IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0331,reddit,https://www.reddit.com/r/basel/,BS,parziale,2026-12-14,r/basel · lingua obiettivo EN+DE+FR+IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0332,reddit,https://www.reddit.com/r/bern/,BE,parziale,2026-12-14,r/bern · lingua obiettivo EN+DE+FR+IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0333,reddit,https://www.reddit.com/r/luzern/,LU,parziale,2026-12-14,r/luzern · lingua obiettivo EN+DE+FR+IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0334,reddit,https://www.reddit.com/r/zug/,ZG,parziale,2026-12-14,r/zug · lingua obiettivo EN+DE+FR+IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0335,reddit,https://www.reddit.com/r/Fribourg/,FR,parziale,2026-12-14,r/Fribourg · lingua obiettivo EN+DE+FR+IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0336,reddit,https://www.reddit.com/r/stgallen/,SG,parziale,2026-12-14,r/stgallen · lingua obiettivo EN+DE+FR+IT · GET HTTPS 200 · Contenitore senza titolo specifico verificabile
+CH-F0376,forum,https://forum.mustachianpost.com/c/deutsch-francais-italiano/45,CH,accessibile,2026-12-14,Mustachian Post lingue CH · lingua obiettivo DE+FR+IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+CH-F0377,forum,https://www.asphalte.ch/forum/viewforum.php?f=23,CH,accessibile,2026-12-14,Asphalte sezione 23 · lingua obiettivo FR · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+CH-F0378,statistiche,https://www.bfs.admin.ch/de,CH,accessibile,2026-12-14,"UST portale · lingua obiettivo DE · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+CH-F0379,statistiche,https://www.bfs.admin.ch/de/mobilitaet-verkehr,CH,bloccata,2026-12-14,UST mobilità · lingua obiettivo DE · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0380,statistiche,https://www.astra.admin.ch/astra/de/home/dokumentation/daten-informationsprodukte/fahrzeugdaten.html,CH,bloccata,2026-12-14,USTRA parco veicoli · lingua obiettivo DE · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0381,statistiche,https://www.are.admin.ch/are/de/home/mobilitaet/grundlagen-und-daten/mzmv.html,CH,bloccata,2026-12-14,ARE mobilità · lingua obiettivo DE · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0382,statistiche,https://www.admin.ch/it/newnsb/pLxqEPgZ41-h,CH,accessibile,2026-12-14,"UST immatricolazioni 2025 · lingua obiettivo IT · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+CH-F0383,settore,https://www.tcs.ch/assets/docs/presse/2025/20250716-medienmitteilung-autofinanzierung.pdf,CH,accessibile,2026-12-14,"TCS sondaggio finanziamento metodologia · lingua obiettivo DE · GET HTTPS 200 · PDF identificato, nessuna estrazione"
+CH-F0384,settore,https://www.leasingverband.ch/de/downloadFileContent?id=AA0FE98B-635A-4002-A812-778BDF541DDB,CH,accessibile,2026-12-14,"ASSL statistiche 2025 · lingua obiettivo DE · GET HTTPS 200 · PDF identificato, nessuna estrazione"
+CH-F0385,settore,https://swissmarketplace.group/de/media-release/autoscout24-jahresdaten-2025-wachsende-auswahl-sinkende-preise-und-zunehmender-wettbewerb/,CH,accessibile,2026-12-14,SMG statistiche annuali annunci · lingua obiettivo DE · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+CH-F0386,settore,https://res.cloudinary.com/comparis-cms/image/upload/v1704709972/press/de/2024/01/20240109_MM_Autoaufpump_DE_vdc6we.pdf,CH,accessibile,2026-12-14,"Comparis finanziamento · lingua obiettivo DE · GET HTTPS 200 · PDF identificato, nessuna estrazione"
+CH-F0387,norme,https://www.kmu.admin.ch/it/che-cose-il-diritto-di-recesso,CH,accessibile,2026-12-14,SECO recesso · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0388,associazioni,https://www.upsa-ti.ch/,TI,accessibile,2026-12-14,UPSA Ticino · lingua obiettivo IT · GET HTTPS 200 · Verificare competenza territoriale e servizi
+CH-F0389,associazioni,https://www.acs.ch/it/sezioni/ticino/,TI,accessibile,2026-12-14,ACS Ticino · lingua obiettivo IT · GET HTTPS 200 · Verificare competenza territoriale e servizi
+CH-F0390,norme,https://www.ti.ch/circolazione,TI,accessibile,2026-12-14,Sezione della circolazione · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0391,offerte,https://www.kessel.ch/,TI,accessibile,2026-12-14,"Gruppo Kessel · lingua obiettivo EN+IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0392,offerte,https://www.pichierri.ch/,TI,bloccata,2026-12-14,Gruppo Pichierri · lingua obiettivo IT · GET HTTPS 503 · Errore o accesso limitato alla data del test
+CH-F0394,offerte,https://www.winteler.ch/,TI,accessibile,2026-12-14,"Gruppo Winteler · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0395,offerte,https://www.autocentroticino.ch/,TI,bloccata,2026-12-14,"Auto Centro Ticino · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+CH-F0396,offerte,https://www.garagemaffei.ch/,TI,bloccata,2026-12-14,"Garage Maffei · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+CH-F0397,offerte,https://www.garagesport.ch/,TI,accessibile,2026-12-14,"Garage Sport Lugano · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0398,offerte,https://www.migrol.ch/de/,CH,accessibile,2026-12-14,"Migrol Auto Service · lingua obiettivo DE · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0399,offerte,https://www.bmw.ch/it/,CH,accessibile,2026-12-14,"BMW Svizzera · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0400,offerte,https://www.audi.ch/it/,CH,accessibile,2026-12-14,"Audi Svizzera · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0401,offerte,https://www.mercedes-benz.ch/it/,CH,accessibile,2026-12-14,"Mercedes Svizzera · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0402,offerte,https://finder.porsche.com/ch/it-CH,CH,accessibile,2026-12-14,"Porsche Finder CH · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0406,video,https://www.youtube.com/@RSI,TI,bloccata,2026-12-14,"RSI · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+CH-F0407,video,https://www.youtube.com/@pattichiari,TI,bloccata,2026-12-14,"Patti chiari · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+CH-F0408,video,https://www.youtube.com/@SRFKassensturz,CH,bloccata,2026-12-14,"SRF Kassensturz · lingua obiettivo DE · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+CH-F0409,video,https://www.youtube.com/@TCSschweiz,CH,bloccata,2026-12-14,"TCS Svizzera · lingua obiettivo DE · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+CH-F0410,video,https://www.youtube.com/@RTS,CH,bloccata,2026-12-14,"RTS · lingua obiettivo FR · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+CH-F0417,social,https://www.facebook.com/search/groups/?q=auto%20ticino,TI,bloccata,2026-12-14,Facebook gruppi Ticino · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0418,social,https://www.instagram.com/explore/tags/autoticino/,TI,bloccata,2026-12-14,Instagram Ticino · lingua obiettivo IT · GET HTTPS 200 · Login richiesto
+CH-F0419,social,https://www.tiktok.com/tag/autoticino,TI,bloccata,2026-12-14,TikTok Ticino · lingua obiettivo IT · GET HTTPS 200 · Login richiesto
+CH-F0420,social,https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CH&q=leasing,TI,bloccata,2026-12-14,Meta inserzioni CH · lingua obiettivo IT · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0432,media,https://www.tagesanzeiger.ch/,ZH,bloccata,2026-12-14,Zürich Tages Anzeiger · lingua obiettivo DE · GET HTTPS 302 · Catena di reindirizzamenti
+CH-F0433,media,https://www.bernerzeitung.ch/,BE,bloccata,2026-12-14,Berner Zeitung · lingua obiettivo DE · GET HTTPS 302 · Catena di reindirizzamenti
+CH-F0434,media,https://www.luzernerzeitung.ch/,LU,bloccata,2026-12-14,Luzerner Zeitung · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0435,media,https://www.urnerzeitung.ch/,UR,bloccata,2026-12-14,Urner Zeitung · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0436,media,https://www.bote.ch/,SZ,accessibile,2026-12-14,"Bote der Urschweiz · lingua obiettivo DE · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0437,media,https://www.obwaldnerzeitung.ch/,OW,bloccata,2026-12-14,Obwaldner Zeitung · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0438,media,https://www.nidwaldnerzeitung.ch/,NW,bloccata,2026-12-14,Nidwaldner Zeitung · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0439,media,https://www.suedostschweiz.ch/,GL,accessibile,2026-12-14,"Südostschweiz · lingua obiettivo DE · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0440,media,https://www.zugerzeitung.ch/,ZG,bloccata,2026-12-14,Zuger Zeitung · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0441,media,https://www.solothurnerzeitung.ch/,SO,bloccata,2026-12-14,Solothurner Zeitung · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0442,media,https://www.bazonline.ch/,BS,bloccata,2026-12-14,Basler Zeitung · lingua obiettivo DE · GET HTTPS 302 · Catena di reindirizzamenti
+CH-F0443,media,https://www.bzbasel.ch/,BL,bloccata,2026-12-14,Basellandschaftliche Zeitung · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0444,media,https://www.shn.ch/,SH,accessibile,2026-12-14,"Schaffhauser Nachrichten · lingua obiettivo DE · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0445,media,https://www.appenzellerzeitung.ch/,AR,bloccata,2026-12-14,Appenzeller Zeitung · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0446,media,https://www.appenzell24.ch/,AI,accessibile,2026-12-14,"Appenzell24 · lingua obiettivo DE · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0447,media,https://www.tagblatt.ch/,SG,bloccata,2026-12-14,St. Galler Tagblatt · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0448,media,https://www.aargauerzeitung.ch/,AG,bloccata,2026-12-14,Aargauer Zeitung · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0449,media,https://www.thurgauerzeitung.ch/,TG,bloccata,2026-12-14,Thurgauer Zeitung · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0450,media,https://www.tdg.ch/,GE,bloccata,2026-12-14,Tribune de Genève · lingua obiettivo FR · GET HTTPS 302 · Catena di reindirizzamenti
+CH-F0451,media,https://www.24heures.ch/,VD,bloccata,2026-12-14,24 heures · lingua obiettivo FR · GET HTTPS 302 · Catena di reindirizzamenti
+CH-F0452,media,https://www.lqj.ch/,JU,accessibile,2026-12-14,"Le Quotidien Jurassien · lingua obiettivo FR · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0453,media,https://www.arcinfo.ch/,NE,accessibile,2026-12-14,"ArcInfo · lingua obiettivo FR · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0454,media,https://www.laliberte.ch/,FR,accessibile,2026-12-14,"La Liberté · lingua obiettivo FR · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0455,media,https://www.lenouvelliste.ch/,VS,accessibile,2026-12-14,"Le Nouvelliste · lingua obiettivo FR · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0456,statistiche,https://www.astra.admin.ch/it/dati-sui-veicoli,CH,accessibile,2026-12-14,"USTRA dati sui veicoli · lingua obiettivo IT · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+CH-F0463,forum,https://www.ticinoforum.com/,TI,bloccata,2026-12-14,"Forum Ticino candidato · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+CH-F0464,forum,https://www.ticinoracing.ch/,TI,bloccata,2026-12-14,"Ticino Forum motori · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+CH-F0465,annunci,https://www.autoscout24.ch/fr/,CH,accessibile,2026-12-14,"AutoScout24 FR · lingua obiettivo FR · GET HTTPS 200 · Prezzi richiesti, nessuna vendita osservata"
+CH-F0466,associazioni,https://www.acs.ch/fr/,CH,accessibile,2026-12-14,Club automobile de Suisse · lingua obiettivo FR · GET HTTPS 200 · Verificare competenza territoriale e servizi
+CH-F0467,associazioni,https://www.tcs.ch/it/test-consigli/consigli/acquisto-vendita-automobili/,CH,bloccata,2026-12-14,TCS guide acquisto · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0482,settore,https://www.swiss-emobility.ch/,CH,accessibile,2026-12-14,Elektromobilität Schweiz · lingua obiettivo DE · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+CH-F0483,settore,https://www.tcs.ch/de/testberichte-ratgeber/ratgeber/fahrzeug-kaufen-verkaufen/,CH,accessibile,2026-12-14,Touring Club occasioni · lingua obiettivo DE · GET HTTPS 200 · Controllare metodo e disponibilità gratuita
+CH-F0484,offerte,https://www.comparis.ch/autoversicherung,CH,accessibile,2026-12-14,"Comparis assicurazione · lingua obiettivo DE · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0485,norme,https://www.finma.ch/it/finma-public/,CH,accessibile,2026-12-14,Finma consumatori · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0486,consumatori,https://www.acsi.ch/consigli/,TI,bloccata,2026-12-14,ACSI archivio consigli · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0493,offerte,https://www.tarcisiopasta.ch/,TI,bloccata,2026-12-14,Garage Tarcisio Pasta · lingua obiettivo IT · GET HTTPS 503 · Errore o accesso limitato alla data del test
+CH-F0494,offerte,https://www.porsche-lugano.ch/,TI,accessibile,2026-12-14,"Centro Porsche Lugano · lingua obiettivo IT · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0495,offerte,https://www.facchinetti.ch/,CH,accessibile,2026-12-14,"Facchinetti Romandia · lingua obiettivo FR · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+CH-F0496,directory,https://www.local.ch/it/q/cadempino/garage,TI,accessibile,2026-12-14,"local.ch Cadempino · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0497,directory,https://www.local.ch/it/q/canobbio/garage,TI,accessibile,2026-12-14,"local.ch Canobbio · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0498,directory,https://www.local.ch/it/q/castione/garage,TI,accessibile,2026-12-14,"local.ch Castione · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0499,directory,https://www.local.ch/it/q/pregassona/garage,TI,accessibile,2026-12-14,"local.ch Pregassona · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0500,directory,https://www.local.ch/it/q/riazzino/garage,TI,accessibile,2026-12-14,"local.ch Riazzino · lingua obiettivo IT · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0508,forum,https://www.expat.com/it/forum/europa/svizzera/zurigo/,ZH,accessibile,2026-12-14,Expat Svizzera Zurigo · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+CH-F0509,associazioni,https://www.teslaclub.ch/,CH,accessibile,2026-12-14,Tesla Owners Switzerland · lingua obiettivo DE · GET HTTPS 200 · Verificare competenza territoriale e servizi
+CH-F0510,forum,https://www.expat.com/fr/forum/europe/suisse/,CH,accessibile,2026-12-14,Expat Suisse · lingua obiettivo FR · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+CH-F0511,media,https://www.passion-autos.ch/,CH,accessibile,2026-12-14,"Mag-autos · lingua obiettivo FR · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0519,directory,https://www.local.ch/de/q/schattdorf/garage,UR,accessibile,2026-12-14,"local.ch Schattdorf · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0520,directory,https://www.local.ch/de/q/altdorf%20ur/garage,UR,accessibile,2026-12-14,"local.ch Altdorf UR · lingua obiettivo DE · GET HTTPS 200 · Solo elenco locale, nessuna scheda contata"
+CH-F0521,media,https://www.urnerwochenblatt.ch/,UR,accessibile,2026-12-14,"Urner Wochenblatt · lingua obiettivo DE · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+CH-F0522,norme,https://asa.ch/strassenverkehrsaemter/adressen/,CH,accessibile,2026-12-14,ASA uffici cantonali · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0523,norme,https://www.zh.ch/de/sicherheitsdirektion/strassenverkehrsamt.html,ZH,accessibile,2026-12-14,Zurigo Strassenverkehrsamt · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0524,norme,https://www.svsa.sid.be.ch/de/start.html,BE,bloccata,2026-12-14,Berna SVSA · lingua obiettivo DE · GET HTTPS 503 · Errore o accesso limitato alla data del test
+CH-F0525,norme,https://strassenverkehrsamt.lu.ch/,LU,accessibile,2026-12-14,Lucerna Strassenverkehrsamt · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0526,norme,https://www.ur.ch/,UR,accessibile,2026-12-14,Uri amministrazione · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0527,norme,https://www.sz.ch/verkehrsamt,SZ,bloccata,2026-12-14,Svitto Verkehrsamt · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0528,norme,https://www.vsz.ch/,OW,accessibile,2026-12-14,Obvaldo Nidvaldo Verkehrssicherheitszentrum · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0529,norme,https://www.gl.ch/verwaltung/sicherheit-und-justiz/strassenverkehrs-und-schifffahrtsamt.html,GL,bloccata,2026-12-14,Glarona Strassenverkehrsamt · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0530,norme,https://www.zg.ch/behoerden/sicherheitsdirektion/strassenverkehrsamt,ZG,bloccata,2026-12-14,Zugo Strassenverkehrsamt · lingua obiettivo DE · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0531,norme,https://so.ch/verwaltung/bau-und-justizdepartement/motorfahrzeugkontrolle/,SO,accessibile,2026-12-14,Soletta Motorfahrzeugkontrolle · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0532,norme,https://www.bs.ch/jsd/polizei/motorfahrzeugkontrolle,BS,bloccata,2026-12-14,Basilea Città Motorfahrzeugkontrolle · lingua obiettivo DE · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0533,norme,https://www.baselland.ch/politik-und-behorden/direktionen/sicherheitsdirektion/motorfahrzeugkontrolle,BL,accessibile,2026-12-14,Basilea Campagna Motorfahrzeugkontrolle · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0534,norme,https://www.sh.ch/CMS/Webseite/Kanton-Schaffhausen/Behoerde/Verwaltung/Departement-des-Innern/Strassenverkehrs-und-Schifffahrtsamt-7218-DE.html,SH,bloccata,2026-12-14,Sciaffusa Strassenverkehrsamt · lingua obiettivo DE · GET HTTPS 500 · Errore o accesso limitato alla data del test
+CH-F0535,norme,https://www.ar.ch/,AR,accessibile,2026-12-14,Appenzello Esterno amministrazione · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0536,norme,https://www.ai.ch/,AI,bloccata,2026-12-14,Appenzello Interno amministrazione · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0537,norme,https://www.sg.ch/verkehr/strassenverkehr.html,SG,accessibile,2026-12-14,San Gallo Strassenverkehrsamt · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0538,norme,https://www.gr.ch/DE/institutionen/verwaltung/djsg/stva/Seiten/default.aspx,GR,bloccata,2026-12-14,Grigioni Strassenverkehrsamt · lingua obiettivo DE · GET HTTPS 404 · Errore o accesso limitato alla data del test
+CH-F0539,norme,https://www.ag.ch/de/verwaltung/dvi/strassenverkehr,AG,accessibile,2026-12-14,Argovia Strassenverkehrsamt · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0540,norme,https://strassenverkehrsamt.tg.ch/,TG,accessibile,2026-12-14,Turgovia Strassenverkehrsamt · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0541,norme,https://www.nw.ch/,NW,accessibile,2026-12-14,Nidvaldo amministrazione · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0542,norme,https://www.ge.ch/organisation/office-cantonal-vehicules-ocv,GE,accessibile,2026-12-14,Genève véhicules · lingua obiettivo FR · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0543,norme,https://www.vd.ch/mobilite/automobile,VD,accessibile,2026-12-14,Vaud SAN · lingua obiettivo FR · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0544,norme,https://www.jura.ch/ovj,JU,accessibile,2026-12-14,Jura OVJ · lingua obiettivo FR · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0545,norme,https://www.scan-ne.ch/,NE,accessibile,2026-12-14,Neuchâtel SCAN · lingua obiettivo FR · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0546,norme,https://www.ocn.ch/,FR,accessibile,2026-12-14,Fribourg OCN · lingua obiettivo FR · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0547,norme,https://www.vs.ch/web/scn,VS,accessibile,2026-12-14,Valais SCN · lingua obiettivo FR · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0548,norme,https://www.ar.ch/verwaltung/departement-inneres-und-sicherheit/strassenverkehrsamt/,AR,accessibile,2026-12-14,Appenzello Esterno ufficio da ASA · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0549,norme,https://www.ai.ch/verwaltung/justiz-polizei-und-militaerdepartement/strassenverkehrsamt,AI,bloccata,2026-12-14,Appenzello Interno ufficio da ASA · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0550,norme,https://www.polizei.bs.ch/verkehr/motorfahrzeugkontrolle,BS,accessibile,2026-12-14,Basilea Città ufficio da ASA · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0551,norme,https://www.gl.ch/verwaltung/sicherheit-und-justiz/justiz/strassenverkehrsamt.html/466,GL,bloccata,2026-12-14,Glarona ufficio da ASA · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0552,norme,https://www.gr.ch/DE/institutionen/verwaltung/djsg/stva/Seiten/Start.aspx,GR,accessibile,2026-12-14,Grigioni ufficio da ASA · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0553,norme,https://sh.ch/CMS/Webseite/Kanton-Schaffhausen/Beh-rde/Verwaltung/Baudepartement/Strassenverkehrs--und-Schifffahrtsamt-3612-DE.html,SH,accessibile,2026-12-14,Sciaffusa ufficio da ASA · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0554,norme,https://www.sz.ch/behoerden/verwaltung/baudepartement/verkehrsamt.html/8756-8758-8802-9276-9293,SZ,bloccata,2026-12-14,Svitto ufficio da ASA · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
+CH-F0555,norme,https://www.ur.ch/verkehr/4372,UR,accessibile,2026-12-14,Uri ufficio da ASA · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0556,norme,https://zg.ch/de/sicherheitsdirektion/strassenverkehrsamt,ZG,accessibile,2026-12-14,Zugo ufficio da ASA · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso

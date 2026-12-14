@@ -1,1 +1,44 @@
 id,canale,url,territorio,stato,verifica,limite
+TF-F0206,norme,https://www.bazg.admin.ch/bazg/it/home/informazioni-per-privati/veicoli-stradali-e-imbarcazioni.html,CH-IT,accessibile,2026-12-14,UDSC importazione veicoli · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+TF-F0207,norme,https://www.bazg.admin.ch/it,CH-IT,accessibile,2026-12-14,UDSC · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+TF-F0208,norme,https://www.adm.gov.it/portale/,CH-IT,bloccata,2026-12-14,ADM · lingua obiettivo IT · GET HTTPS 403 · Errore o accesso limitato alla data del test
+TF-F0209,norme,https://www.aci.it/i-servizi/guide-utili/guida-pratiche-auto/registro-dei-veicoli-esteri-reve.html,CH-IT,bloccata,2026-12-14,ACI REVE · lingua obiettivo IT · GET HTTPS 503 · Errore o accesso limitato alla data del test
+TF-F0210,norme,https://www.ch.ch/it/veicoli-e-traffico/,CH-IT,accessibile,2026-12-14,Svizzera ch.ch · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+TF-F0211,norme,https://ecc-netitalia.it/,CH-IT,accessibile,2026-12-14,Centro europeo consumatori Italia · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+TF-F0212,norme,https://www.euroconsumatori.org/it,CH-IT,accessibile,2026-12-14,Centro europeo consumatori Bolzano · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+TF-F0213,norme,https://www.swisschamber.it/,CH-IT,accessibile,2026-12-14,Camera di commercio svizzera in Italia · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+TF-F0214,norme,https://www.ccis.ch/,CH-IT,accessibile,2026-12-14,Camera di commercio italiana in Svizzera · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+TF-F0215,norme,https://www.interreg-italiasvizzera.eu/,CH-IT,accessibile,2026-12-14,Interreg Italia Svizzera · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+TF-F0216,statistiche,https://www.ti.ch/ustat,CH-IT,parziale,2026-12-14,"Ustat per ricerca frontalieri · lingua obiettivo IT · GET HTTPS 200 · Stesso ingresso di CH Ustat, specializzare per frontalieri"
+TF-F0218,statistiche,https://www.regioinsubrica.org/,CH-IT,accessibile,2026-12-14,"Regio Insubrica · lingua obiettivo IT · GET HTTPS 200 · Verificare periodo, territorio e denominatore"
+TF-F0219,media,https://www.varesenews.it/aree-geografiche/svizzera/,CH-IT,parziale,2026-12-14,"VareseNews Svizzera · lingua obiettivo IT · GET HTTPS 200 · Redirect a foto dei lettori, preferire TF-F0505"
+TF-F0220,media,https://www.laprovinciadicomo.it/,CH-IT,accessibile,2026-12-14,"La Provincia di Como · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+TF-F0221,media,https://www.quicomo.it/,CH-IT,accessibile,2026-12-14,"QuiComo · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+TF-F0222,media,https://www.ticinofinanza.ch/,CH-IT,accessibile,2026-12-14,"Ticino Finanza · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+TF-F0223,media,https://www.vcoazzurratv.it/,CH-IT,accessibile,2026-12-14,"VCO Azzurra TV · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+TF-F0224,media,https://www.ossolanews.it/,CH-IT,accessibile,2026-12-14,"OssolaNews · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+TF-F0225,associazioni,https://www.ocst.ch/frontalieri,CH-IT,accessibile,2026-12-14,OCST frontalieri · lingua obiettivo IT · GET HTTPS 200 · Verificare competenza territoriale e servizi
+TF-F0226,associazioni,https://www.unia.ch/it/,CH-IT,accessibile,2026-12-14,Unia · lingua obiettivo IT · GET HTTPS 200 · Verificare competenza territoriale e servizi
+TF-F0228,associazioni,https://www.uilfrontaliere.org/,CH-IT,bloccata,2026-12-14,"UIL frontalieri · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+TF-F0229,associazioni,https://www.frontalieri.it/,CH-IT,bloccata,2026-12-14,Portale frontalieri candidato · lingua obiettivo IT · GET HTTPS 503 · Errore o accesso limitato alla data del test
+TF-F0230,forum,https://www.italianinsvizzera.com/,CH-IT,bloccata,2026-12-14,"Italiani in Svizzera · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+TF-F0232,offerte,https://www.auto-import-schweiz.ch/,CH-IT,bloccata,2026-12-14,Auto import Schweiz · lingua obiettivo DE · GET HTTPS 302 · Redirect HTTP non seguito
+TF-F0233,offerte,https://import-butler.ch/,CH-IT,accessibile,2026-12-14,"Import Butler · lingua obiettivo DE · GET HTTPS 200 · Fonte commerciale, condizioni da verificare"
+TF-F0425,social,https://www.facebook.com/search/groups/?q=frontalieri%20svizzera,CH-IT,bloccata,2026-12-14,Facebook frontalieri · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+TF-F0426,associazioni,https://syna.ch/it/,CH-IT,accessibile,2026-12-14,Sindacato Syna · lingua obiettivo IT · GET HTTPS 200 · Verificare competenza territoriale e servizi
+TF-F0427,associazioni,https://www.frontalieri.info/,CH-IT,bloccata,2026-12-14,"Sito frontalieri · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+TF-F0428,associazioni,https://www.sit-lugano.ch/,CH-IT,bloccata,2026-12-14,"Sindacato SIT · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+TF-F0429,norme,https://aci.gov.it/pratica-auto/reve/,CH-IT,bloccata,2026-12-14,ACI portale REVE · lingua obiettivo IT · GET HTTPS 503 · Errore o accesso limitato alla data del test
+TF-F0430,norme,https://www.bazg.admin.ch/it/importazione-in-svizzera-di-veicoli-acquistati-allestero,CH-IT,bloccata,2026-12-14,UDSC importazione auto · lingua obiettivo IT · GET HTTPS 404 · Errore o accesso limitato alla data del test
+TF-F0431,statistiche,https://www.interreg-italiasvizzera.eu/progetti/,CH-IT,bloccata,2026-12-14,Interreg osservatorio Insubria · lingua obiettivo IT · GET HTTPS 403 · Errore o accesso limitato alla data del test
+TF-F0457,norme,https://www.astra.admin.ch/it/importazione-veicoli,CH-IT,accessibile,2026-12-14,USTRA importazione · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+TF-F0458,norme,https://www.bazg.admin.ch/it/importazione-veicoli-svizzera-regole,CH-IT,accessibile,2026-12-14,UDSC regole per i privati · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+TF-F0459,norme,https://www.bazg.admin.ch/it/domande-piu-frequenti-veicoli-stradali-e-imbarcazioni,CH-IT,accessibile,2026-12-14,UDSC FAQ veicoli · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+TF-F0460,norme,https://www.bazg.admin.ch/it/importazione-svizzera-veicoli-stradali-ditte,CH-IT,accessibile,2026-12-14,UDSC importazione imprese · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+TF-F0461,norme,https://www.bazg.admin.ch/it/esportazione-svizzera-veicoli-stradali-ditte,CH-IT,accessibile,2026-12-14,UDSC esportazione imprese · lingua obiettivo IT · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+TF-F0501,forum,https://www.expat.com/it/forum/europa/svizzera/,CH-IT,accessibile,2026-12-14,"Expat Svizzera IT, filtrare solo episodi di confine · lingua obiettivo IT · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto"
+TF-F0503,forum,https://www.frontalieri.net/,CH-IT,bloccata,2026-12-14,"Forum frontalieri · lingua obiettivo IT · GET HTTPS 000 · Nessuna risposta HTTP utile, esistenza da confermare"
+TF-F0504,forum,https://www.expat.com/en/forum/europe/switzerland/,CH-IT,accessibile,2026-12-14,"Expat Switzerland EN, filtrare solo episodi di confine · lingua obiettivo EN · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto"
+TF-F0505,media,https://www.varesenews.it/tag/frontalieri/,CH-IT,accessibile,2026-12-14,"VareseNews tag frontalieri · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"
+TF-F0506,media,https://www.tio.ch/tag/frontalieri,CH-IT,parziale,2026-12-14,Ticinonline tag frontalieri · lingua obiettivo IT · GET HTTPS 200 · Ricerca generica. Verificare esiti
+TF-F0507,media,https://www.laprovinciadivarese.it/,CH-IT,accessibile,2026-12-14,"La Provincia di Varese · lingua obiettivo IT · GET HTTPS 200 · Separare voci dirette e redazione, verificare paywall"

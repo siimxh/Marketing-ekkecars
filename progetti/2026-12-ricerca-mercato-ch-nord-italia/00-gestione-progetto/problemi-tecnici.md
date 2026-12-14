@@ -3,3 +3,12 @@
 Proposta personale · 14 dicembre 2026 · Spesa esterna 0 $.
 
 Nessun accesso di ricerca avviato. Registrare per ogni futuro ostacolo data, mercato, fonte, limite, esito ed eventuale punto di ripresa. Non inserire cookie, chiavi o riferimenti personali.
+
+## 01B · 14 dicembre 2026
+
+Spesa cumulata 0 $. Primo controllo di rete nella sandbox non disponibile. Proseguito con accesso autorizzato alle sole pagine pubbliche. I 132 esiti classificati bloccati comprendono 34 senza risposta HTTP utile (000 è un segnaposto), 31 HTTP 404, 30 HTTP 403, 17 HTTP 503, 8 redirect non completati, 5 login o controlli browser con HTTP 200, 2 HTTP 429, 2 HTTP 500, un 202, un 418 e un 410.
+
+- Google Maps CH e IT ha risposto 429. I percorsi YouTube non hanno restituito una pagina verificabile. Facebook e la libreria inserzioni hanno restituito 404 o 403, Instagram e TikTok login. Nessuna conclusione sulla quantità di commenti.
+- Reddit ha restituito un contenitore generico per 13 indirizzi CH e 14 NI. Tutti marcati parziali. FinanzaOnline forum richiede verifica del browser.
+- Recuperati percorsi alternativi per USTRA, Ustat TI, ASSL, auto-svizzera, IVASS, ANFIA, ACI parco, Ayvens Italia, normativa doganale e diversi uffici cantonali. Conservati anche i tentativi falliti. La vecchia URL TCS italiana non sostituisce la pagina tedesca.
+- Verificare a parte le fonti dinamiche, i paywall e gli articoli dei media. Non aggirare restrizioni. Registrare nuovi controlli in un file datato, senza modificare la fotografia 01B.
