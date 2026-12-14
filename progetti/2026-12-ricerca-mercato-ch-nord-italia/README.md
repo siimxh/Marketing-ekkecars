@@ -1,6 +1,6 @@
 # Acquisto e possesso dell’auto in Svizzera e nel Nord Italia
 
-**Proposta personale · 14 dicembre 2026 · Blocco 02 concluso · Spesa esterna cumulata 0 $.**
+**Proposta personale · 14 dicembre 2026 · Blocco 03 concluso · Spesa esterna cumulata 0 $.**
 
 [Stato](00-gestione-progetto/STATO-ATTUALE.md) · [Come riprendere](00-gestione-progetto/istruzioni-ripresa.md) · [Brief](brief.md) · [Metodo e schema](01-metodologia-comune/README.md) · [Inventario storico](00-gestione-progetto/inventario-storico.csv)
 
@@ -12,6 +12,6 @@
 
 **[Mappa del censimento 01B e lacune](00-gestione-progetto/MAPPA-01B.md)**
 
-556 URL controllati, 365 ingressi accessibili, 47 parziali, 132 bloccati e 12 esclusi. Nei registri restano 544 indirizzi candidati. Il [pilota svizzero](02-SVIZZERA/02-archivio-testimonianze/01C1.md) ha salvato 100 estratti in locale. Il [pilota Nord Italia](03-NORD-ITALIA/02-archivio-testimonianze/01C2.md) ne ha salvati altri 100 nel proprio archivio, 15 con luogo esplicito e 85 legati al contesto. Il [pilota recensioni ticinesi](02-SVIZZERA/02-archivio-testimonianze/01C3.md) porta CH a 115 voci con 15 recensioni di 12 sedi. Il [controllo Trustpilot](02-SVIZZERA/02-archivio-testimonianze/01C4.md) riguarda 233 righe preesistenti, senza nuove importazioni. Il [blocco 02](02-SVIZZERA/02-archivio-testimonianze/02.md) aggiunge 81 voci CH in 61 gruppi e porta il totale svizzero a 196. Analisi dei problemi rinviata. Nessun documento creato su Drive. I contenuti privati restano fuori dal branch pubblico.
+556 URL controllati, 365 ingressi accessibili, 47 parziali, 132 bloccati e 12 esclusi. Nei registri restano 544 indirizzi candidati. Il [pilota svizzero](02-SVIZZERA/02-archivio-testimonianze/01C1.md) ha salvato 100 estratti in locale. Il [pilota Nord Italia](03-NORD-ITALIA/02-archivio-testimonianze/01C2.md) ne ha salvati altri 100 nel proprio archivio, 15 con luogo esplicito e 85 legati al contesto. Il [pilota recensioni ticinesi](02-SVIZZERA/02-archivio-testimonianze/01C3.md) porta CH a 115 voci con 15 recensioni di 12 sedi. Il [controllo Trustpilot](02-SVIZZERA/02-archivio-testimonianze/01C4.md) riguarda 233 righe preesistenti, senza nuove importazioni. Il [blocco 02](02-SVIZZERA/02-archivio-testimonianze/02.md) aggiunge 81 voci CH in 61 gruppi e porta il totale svizzero a 196. Il [blocco 03](02-SVIZZERA/02-archivio-testimonianze/03.md) porta CH a 201 e tiene a parte quattro casi storici. Analisi dei problemi rinviata. Nessun documento creato su Drive. I contenuti privati restano fuori dal branch pubblico.
 
-[Guida rapida](07-MEMORIA-AI/LEGGIMI-PRIMA.md) · [Proposta 03 in attesa](00-gestione-progetto/PROSSIMO-BLOCCO.md)
+[Guida rapida](07-MEMORIA-AI/LEGGIMI-PRIMA.md) · [Prossimo blocco](00-gestione-progetto/PROSSIMO-BLOCCO.md)

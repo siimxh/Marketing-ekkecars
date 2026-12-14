@@ -17,3 +17,5 @@ Archivio indipendente. Il database locale è in `02-archivio-testimonianze/local
 [01C.4 · Audit Trustpilot](02-archivio-testimonianze/01C4.md) · 233 righe storiche, nessuna nuova acquisizione.
 
 [Blocco 02 · Decisioni di acquisto](02-archivio-testimonianze/02.md) · 81 nuove voci, 61 gruppi. Totale CH 196 voci.
+
+[03 · Verifica della soglia](02-archivio-testimonianze/03.md) · Cinque nuovi estratti. Totale CH 201 voci.
