@@ -1,0 +1,11 @@
+percorso_dal_repo,ruolo,righe,con_codice,escluse_per_duplicato,sha256
+progetti/2026-12-ricerca-pain-mercato/fonti/voci-codificate.csv,storico,674,536,,9a5ab0d8a0e17347437f7e82341ca2854827dbaf29abff4c62ea5c34d3976f96
+progetti/stress test 6.3 astra statiche ekkecars/fonti/replica.csv,replica,672,298,4,1cd5b075f997a0d414682cb3c98853ae1e1ca38a7af99e721b8ba493e9765f7b
+progetti/stress test 6.3 astra statiche ekkecars/fonti/fo.csv,partizione di replica,203,72,,9dd26bea88e2fd2f2a973a9fcd348dc2e177e5de14500c2b24fa9646bf81d623
+progetti/stress test 6.3 astra statiche ekkecars/fonti/fo2.csv,partizione di replica,214,67,,051951153ead8ea448fa605636edcd25eb1b77e9e71b6444b6a87041004716fb
+progetti/stress test 6.3 astra statiche ekkecars/fonti/tp.csv,partizione di replica,102,81,,43a514a708715934b501beadc816d9e94599e40e54d6ffbbda1d973e4de5e9ad
+progetti/stress test 6.3 astra statiche ekkecars/fonti/ti.csv,partizione di replica,8,5,,4b596479306157f4598024ed2ee930d52c2e0a90935ca2557459d4eddc650303
+progetti/stress test 6.3 astra statiche ekkecars/fonti/ch.csv,partizione di replica,57,43,,6df5cb094ed76d254eea9310049159dfb29b4cfbcc3b448f2b6e5f294967f44a
+progetti/stress test 6.3 astra statiche ekkecars/fonti/ev.csv,partizione di replica,88,30,,2cf27533e1d2ada513506af47cd0564959ef48de3fb7e29f81ef8c7ff404a3d8
+progetti/stress test 6.3 astra statiche ekkecars/fonti/lingua1.csv,metadati storico,351,,,a4c1a702115fd85a53f78d4d1e8784b2f8baaca7fd068b4e8f8719603cf605e8
+progetti/stress test 6.3 astra statiche ekkecars/fonti/lingua2.csv,metadati storico,323,,,04489e9838597fc66153644eb3e2cbe191f34a6ad955bbd863927699042d2eec

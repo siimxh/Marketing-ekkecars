@@ -1,0 +1,20 @@
+# Stato al 14 dicembre 2026
+
+**Proposta personale · 01A completato · Fonti esterne 0 $.**
+
+Branch `codex/ricerca-ch-nord-italia` a partire dalla versione pubblica Astra `dad4072`. I due commit locali successivi di Astra restano sul loro branch. Nessuna modifica a contesto, alle creative o ai dati preesistenti.
+
+| Voce | Situazione |
+|---|---|
+| Base precedente | 10 CSV indicizzati e verificati con SHA-256. Nessuna copia negli archivi nuovi. |
+| CH / NI / TF | Per ciascuno 0 fonti, 0 lotti, 0 testimonianze. Nessuna classificazione avviata. |
+| Controlli | Test su dati sintetici in cartelle temporanee. Verifica di integrità e copia locale separata per mercato. |
+| Arresto | Prima di 01B. Controllare il residuo della finestra con l’utente prima di pianificare i blocchi successivi. |
+
+### Mappa dello storico
+
+[Metodo originale](../../2026-12-ricerca-pain-mercato/GUIDA-METODO.md) · [Classifica Astra](../../stress%20test%206.3%20astra%20statiche%20ekkecars/report/02-classifica.md) · [Manifesto dei dati](inventario-storico.csv)
+
+Le 674 righe del progetto iniziale includono 105 rimandi privi di estratto. I sei lotti di Astra sono già inclusi nelle 672 righe di replica. I due file lingua aggiungono metadati. Dopo quattro duplicati esclusi si ritrovano 1’342 righe e 831 codificate. Queste cifre servono solo alla riconciliazione. Non sono persone uniche né risultati della nuova raccolta. Non sommare versioni dello stesso file.
+
+Il progetto interno sulle conversazioni è sotto `archivio/2026-11-riattivazione-whatsapp/lead/`. Il controllo locale Astra si trova nel commit `d9283cf`, sotto `report/05-*` del progetto precedente. Non pubblicare né importare questi dati. Le ipotesi di `contesto/02` e i fatti aziendali di `contesto/03` restano distinti dalle osservazioni. Nessun dataset NI autonomo tra i dieci CSV verificati.

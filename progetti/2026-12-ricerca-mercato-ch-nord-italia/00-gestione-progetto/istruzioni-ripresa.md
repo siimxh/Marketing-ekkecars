@@ -1,0 +1,32 @@
+# Ripresa e salvataggio
+
+**Proposta personale · Spesa esterna 0 $.** Eseguire i comandi dalla cartella del progetto con Python 3.11 o successivo. Solo libreria standard. Gli strumenti non scaricano dati.
+
+### Controllo iniziale
+
+```sh
+git status -sb
+python3 strumenti/inventario.py
+python3 strumenti/test_archivio.py
+python3 strumenti/archivio.py stato
+```
+
+Su un nuovo clone del solo 01A, eseguire prima `python3 strumenti/archivio.py init`. Crea tre archivi vuoti e conserva i registri preesistenti. Se risultano raccolte successive, recuperare invece i database dalle copie. Confrontare lo stato con l’ultima sessione e riprendere dal cursore per fonte. Non rieseguire la ricerca da pagina uno.
+
+### Dal blocco 01B
+
+Compilare i registri di fonti in ciascun mercato. Usare `python3 strumenti/archivio.py sincronizza`. L’operazione aggiunge o aggiorna le schede senza azzerare i cursori e non cancella le fonti omesse. Nessuna acquisizione di voci in 01B.
+
+### Dal pilota 01C
+
+Preparare un documento JSON anonimizzato per lotto in una sottocartella locale ignorata da Git. Vedere [schema ed esempio](../01-metodologia-comune/README.md). Usare il codice dell’area e il percorso effettivo con `python3 strumenti/archivio.py importa CH percorso-lotto.json`. Il cursore iniziale è la stringa vuota. I lotti successivi devono ripartire dal valore prossimo salvato. Usare fine per l’ultima pagina. In caso di errore il lotto viene annullato compreso l’avanzamento. Si può rilanciare il file identico.
+
+### Copia e ripristino
+
+Eseguire fra lotti, a importazioni ferme, `python3 strumenti/salvataggio.py`. Copia in una nuova directory locale datata i tre database, i registri e gli export CSV separati. Eseguire `sha256sum -c SHA256SUMS` nella copia. Una copia locale non protegge dalla perdita dell’ambiente. Prima di archiviare dati reali va prevista una destinazione privata persistente. Non inviare database, file di lavoro o materiali interni al repository pubblico.
+
+Per il ripristino verificare il manifesto e lavorare su una nuova copia del progetto. Per ogni area riposizionare archivio.sqlite nella relativa sottocartella 02-archivio-testimonianze/locale e registro.csv in 01-fonti. Eseguire stato e controllare i cursori. Conservare i vecchi archivi finché la verifica non è conclusa. Gli export CSV sono dati, importare le colonne testuali come testo nei fogli elettronici.
+
+### Uso e spesa
+
+Il budget esterno è zero. La misurazione della finestra di cinque ore rimane locale in `locale/limite.csv`. Il consumo osservato in punti è il residuo iniziale meno quello finale soltanto senza ripristino o attività concorrenti. Non ricavare token assoluti o consumi dei futuri blocchi da una singola lettura.
