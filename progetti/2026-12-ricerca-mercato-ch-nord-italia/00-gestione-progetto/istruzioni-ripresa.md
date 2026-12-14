@@ -30,3 +30,7 @@ Per il ripristino verificare il manifesto e lavorare su una nuova copia del prog
 ### Uso e spesa
 
 Il budget esterno è zero. La misurazione della finestra di cinque ore rimane locale in `locale/limite.csv`. Il consumo osservato in punti è il residuo iniziale meno quello finale soltanto senza ripristino o attività concorrenti. Non ricavare token assoluti o consumi dei futuri blocchi da una singola lettura.
+
+### Dopo il blocco 02
+
+La copia privata 02 sostituisce le precedenti solo per CH. Contiene 196 voci. NI conserva la sua copia 01C.2 da 100 voci. Tenere il file integrazioni-storiche-escluse.json separato dalle importazioni. Se si riparte su database vuoti e sincronizzati, per CH importare CH-01C1-001.json, poi i due CH-01C3-*.json, infine i cinque CH-02-*.json. Verificare che siano presenti gli otto lotti. In alternativa ripristinare direttamente la copia SQLite di CH. I controlli pubblici si eseguono con `python3 strumenti/verifica_02.py`. I controlli completi usano `python3 strumenti/verifica_02.py --copia /percorso/cartella` sul pacchetto estratto. Non inserire gli archivi privati in Git.

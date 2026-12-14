@@ -6,3 +6,5 @@ Proposta personale · Fonti gratuite · Spesa cumulata 0 $.
 2. Verificare branch, copie locali e ultimo cursore. Un clone pubblico non include i database privati. Se mancano dopo l’inizio della raccolta, recuperare la copia prima di ricominciare.
 3. Tenere separati CH, NI, TF e dati aziendali. Gli ID delle testimonianze collegano risultati e provenienza. Nessuna nuova conclusione sui clienti è stata prodotta in 01A.
 4. Archiviare prima di misurare. Conservare i casi contrari e non ricavare il domicilio dalla lingua. Nessuna attività creativa in questo progetto.
+
+Dopo 02, leggere [il rapporto sugli acquisti](../02-SVIZZERA/02-archivio-testimonianze/02.md) e usare indice-02.csv della copia privata per raggruppare gli aggiornamenti. I 61 gruppi del blocco 02 non equivalgono a persone uniche. Delle 10 cifre complessive in CHF, le quattro sopra 30’000 sono due basi di leasing, una proposta e un prezzo online. Non usarle come prezzi pagati o budget. Nessuna misura di prevalenza nel mercato.

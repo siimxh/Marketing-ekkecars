@@ -1,17 +1,17 @@
 # Stato al 14 dicembre 2026
 
-**Proposta personale · 01C.4 audit storico concluso · Fonti esterne 0 $.**
+**Proposta personale · Blocco 02 concluso · Fonti esterne 0 $.**
 
 Branch `codex/ricerca-ch-nord-italia` a partire dalla versione pubblica Astra `dad4072`. I due commit locali successivi di Astra restano sul loro branch. Nessuna modifica a contesto, alle creative o ai dati preesistenti.
 
 | Voce | Situazione |
 |---|---|
 | Base precedente | 10 CSV indicizzati e verificati con SHA-256. Nessuna copia negli archivi nuovi. |
-| CH / NI / TF | 283, 218 e 43 indirizzi a registro rispettivamente. CH 3 lotti di 115 voci complessive, incluse 15 recensioni ticinesi. NI 1 lotto di 100 estratti. TF vuoto. Nessuna classificazione avviata. |
+| CH / NI / TF | 283, 218 e 43 indirizzi a registro rispettivamente. CH 8 lotti di 196 voci complessive, incluse le 81 del blocco 02. NI 1 lotto di 100 estratti. TF vuoto. Nessuna classificazione avviata. |
 | Controlli | Test su dati sintetici in cartelle temporanee. Verifica di integrità e copia locale separata per mercato. |
-| Arresto | Prima della proposta 02.1. Controllare il residuo della finestra con l’utente prima di pianificare i blocchi successivi. |
+| Arresto | Prima della proposta 03. Controllare il residuo della finestra con l’utente prima di pianificare i blocchi successivi. |
 
-[Audit Trustpilot](../02-SVIZZERA/02-archivio-testimonianze/01C4.md) · [Recensioni TI](../02-SVIZZERA/02-archivio-testimonianze/01C3.md) · [Pilota NI](../03-NORD-ITALIA/02-archivio-testimonianze/01C2.md) · [Pilota CH](../02-SVIZZERA/02-archivio-testimonianze/01C1.md) · [Mappa 01B](MAPPA-01B.md) · [Limiti tecnici](problemi-tecnici.md) · [Ripresa](istruzioni-ripresa.md)
+[Acquisto CH 02](../02-SVIZZERA/02-archivio-testimonianze/02.md) · [Audit Trustpilot](../02-SVIZZERA/02-archivio-testimonianze/01C4.md) · [Recensioni TI](../02-SVIZZERA/02-archivio-testimonianze/01C3.md) · [Pilota NI](../03-NORD-ITALIA/02-archivio-testimonianze/01C2.md) · [Pilota CH](../02-SVIZZERA/02-archivio-testimonianze/01C1.md) · [Mappa 01B](MAPPA-01B.md) · [Limiti tecnici](problemi-tecnici.md) · [Ripresa](istruzioni-ripresa.md)
 
 ### Mappa dello storico
 

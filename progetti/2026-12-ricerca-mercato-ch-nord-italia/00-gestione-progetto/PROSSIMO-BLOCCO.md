@@ -1,7 +1,9 @@
-# Proposta 02.1 · Acquisto in Svizzera, priorità Ticino
+# Proposta 03 · Verifica della fascia da 30’000 CHF in Svizzera
 
-Proposta personale · Spesa esterna cumulata 0 $. Attendere la lettura del residuo e il via dell’utente. Verificare [stato](STATO-ATTUALE.md), [copie](istruzioni-ripresa.md) e [mappa](MAPPA-01B.md). Totali CH 115 voci, NI 100, TF 0. Le 233 righe storiche di Trustpilot rimangono a parte.
+Proposta personale · Spesa esterna cumulata 0 $. Attendere la lettura del residuo e il via dell’utente. Il [blocco 02](../02-SVIZZERA/02-archivio-testimonianze/02.md) è concluso. Stato da ripristinare CH 196 voci, NI 100, TF 0.
 
-Nella prossima raccolta gratuita cercare episodi svizzeri in cui chi acquista descrive la decisione, le alternative e il budget. Priorità alle testimonianze ticinesi. Controllare le fonti pubbliche in italiano a partire da ACSI CH-F0010, Patti chiari CH-F0011 e dalla sezione multilingue CH-F0376. Distinguere citazioni dirette, interventi personali e sintesi redazionali. Verificare condizioni d’uso e sovrapposizioni con lo storico. Tenere separati luogo dell’episodio, mercato di acquisto e residenza.
+Il blocco 02 non ha trovato un prezzo puntuale pagato sopra soglia o un budget esplicito sopra soglia in CHF. La priorità proposta è una raccolta complementare mirata a casi documentati di preventivo, prezzo a contratto, acquisto o abbandono. Partire da fonti svizzere di consumatori e comunità di proprietari diverse dai forum più rappresentati nel 02. Cercare esempi in Ticino e nelle altre regioni linguistiche. Tenere un gruppo di confronto sotto soglia e registrare i valori esatti e a cavallo della soglia separatamente.
 
-Archiviare prima di misurare. Registrare importo, valuta, natura e limiti solo quando documentati. Distinguere budget, prezzo pagato, rata e costi di officina. Includere anche i casi senza cifra e quelli contrari alle ipotesi. Riportare la resa per fonte, quante voci hanno una cifra d’acquisto esplicita e quante hanno un esito. Nessuna classificazione di problemi o avatar. Non rilanciare automaticamente i due canali di recensioni limitati.
+Verificare usabilità e provenienza prima di raccogliere. Separare prezzo del veicolo, anticipo, rata, saldo e permuta. Importi senza valuta, listini e annunci non dimostrano il budget. Tracciare cosa è davvero successo e in quale anno. Se si aggiungono listini o statistiche per contestualizzare le cifre, conservarli nelle cartelle dedicate e fuori dal conteggio delle testimonianze.
+
+Per riprendere leggere [stato](STATO-ATTUALE.md), [copie](istruzioni-ripresa.md) e [mappa](MAPPA-01B.md). Nessun lancio automatico delle fonti limitate. Nessuna classificazione di avatar o creazione di annunci.

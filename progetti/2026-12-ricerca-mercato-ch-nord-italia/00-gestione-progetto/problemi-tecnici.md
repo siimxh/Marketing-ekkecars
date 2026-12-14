@@ -20,3 +20,7 @@ local.ch CH-F0287–0292. Sei elenchi leggibili, 38 schede lette, 37 HTTP 429 e 
 ## 01C.4 · 14 dicembre 2026
 
 Trustpilot CH-F0082–0093. Accessibilità pubblica dei profili e possibilità di estrazione sono distinte. [Condizioni verificate](https://legal.trustpilot.com/for-reviewers/terms-of-use-for-consumers). Autorizzazione espressa per l’estrazione sistematica non documentata. [Verifica sul materiale preesistente](../02-SVIZZERA/02-archivio-testimonianze/01C4.md). Nessuna nuova richiesta alle pagine di recensioni in 01C.4. Spesa 0 $.
+
+## 02 · 14 dicembre 2026
+
+Accesso pubblico gratuito. Sezione Patti chiari sotto /la1/ esclusa dalla scansione in base alle direttive RSI. Nelle mappe story da 140 a 262, 87 file con indirizzi utili e 36 senza esito utilizzabile. Ticinonline, due percorsi storici con risposta 404. Condizioni di Swiss Forum e TFF limitano l’automazione. Nessuna acquisizione di interventi da questi due portali. Il controllo della sezione multilingue di Mustachian Post non ha prodotto singoli interventi utili. I link di discussione storici di Asphalte non sempre puntano al post. Confrontare anche il testo e le date. [Registro di ripresa](../02-SVIZZERA/02-archivio-testimonianze/02-forum-ripresa.csv).

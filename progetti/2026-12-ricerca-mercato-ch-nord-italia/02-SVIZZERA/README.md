@@ -15,3 +15,5 @@ Archivio indipendente. Il database locale è in `02-archivio-testimonianze/local
 [01C.3 concluso · 15 recensioni ticinesi da 12 schede](02-archivio-testimonianze/01C3.md) · Totale CH 115 voci.
 
 [01C.4 · Audit Trustpilot](02-archivio-testimonianze/01C4.md) · 233 righe storiche, nessuna nuova acquisizione.
+
+[Blocco 02 · Decisioni di acquisto](02-archivio-testimonianze/02.md) · 81 nuove voci, 61 gruppi. Totale CH 196 voci.
