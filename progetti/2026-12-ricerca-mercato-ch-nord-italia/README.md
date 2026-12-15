@@ -1,6 +1,8 @@
 # Acquisto e possesso dell’auto in Svizzera e nel Nord Italia
 
-**Proposta personale · 14 dicembre 2026 · Blocco 10 concluso · Spesa esterna cumulata 0 $.**
+**Proposta personale · 14 dicembre 2026 · Raccolta 12/12 conclusa · Spesa esterna cumulata 0 $.**
+
+**[Consuntivo dei 12 blocchi](00-gestione-progetto/CONSUNTIVO-12.md)** · [Audit 11](00-gestione-progetto/11.md) · [Recupero TI 12](02-SVIZZERA/02-archivio-testimonianze/12.md). Ultime copie private CH 12 con 214 voci e NI 08 con 127. Materiali TF separati. Le consistenze dei singoli blocchi riportate di seguito sono storiche.
 
 [Stato](00-gestione-progetto/STATO-ATTUALE.md) · [Come riprendere](00-gestione-progetto/istruzioni-ripresa.md) · [Brief](brief.md) · [Metodo e schema](01-metodologia-comune/README.md) · [Inventario storico](00-gestione-progetto/inventario-storico.csv)
 

@@ -2,6 +2,8 @@
 
 Proposta personale · Fonti gratuite · Spesa cumulata 0 $.
 
+**[Consuntivo dei 12 blocchi](../00-gestione-progetto/CONSUNTIVO-12.md)** · [Audit 11](../00-gestione-progetto/11.md) · [Recupero TI 12](../02-SVIZZERA/02-archivio-testimonianze/12.md). Ultime copie private CH 12 con 214 voci e NI 08 con 127. Materiali TF separati. Le consistenze dei singoli blocchi riportate di seguito sono storiche.
+
 1. Leggere [stato](../00-gestione-progetto/STATO-ATTUALE.md), [prossimo blocco](../00-gestione-progetto/PROSSIMO-BLOCCO.md) e [ripresa](../00-gestione-progetto/istruzioni-ripresa.md).
 2. Verificare branch, copie locali e ultimo cursore. Un clone pubblico non include i database privati. Se mancano dopo l’inizio della raccolta, recuperare la copia prima di ricominciare.
 3. Tenere separati CH, NI, TF e dati aziendali. Gli ID delle testimonianze collegano risultati e provenienza. Nessuna nuova conclusione sui clienti è stata prodotta in 01A.

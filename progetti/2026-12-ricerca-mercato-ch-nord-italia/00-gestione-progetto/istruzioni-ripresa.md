@@ -40,3 +40,9 @@ La copia privata 02 sostituisce le precedenti solo per CH. Contiene 196 voci. NI
 La copia CH 03 sostituisce la 02 e contiene 201 voci. NI ha ancora la copia 01C.2. I blocchi statistici 04–07 si riproducono tramite i manifesti delle fonti e gli script nei rispettivi rapporti. Le serie mobili USTRA vengono aggiornate sullo stesso indirizzo. Non sovrascrivere una versione precedente se le impronte cambiano.
 
 La copia NI 08 successiva contiene entrambi i lotti e sostituisce la 01C.2. Ripristino verificato di 127 voci. Per CH usare la 03 con 201 voci. I manifesti delle fonti statistiche non sono lotti di voci.
+
+### Versioni da usare a chiusura
+
+Ripristinare **ekkecars-12-CH-privato.zip** e **ekkecars-08-NI-privato.zip**. Sostituiscono le copie intermedie dei rispettivi mercati. Attesi 214 e 127 record. Verificare SHA256SUMS di ogni pacchetto, mantenere i due database separati e leggere incroci-11-12.csv prima di unire lo storico. Le prove di ripristino dai lotti hanno confrontato tutte le tabelle con le copie SQLite. Il file 12-copertura.csv si riproduce con python3 strumenti/audit_11.py su un nuovo percorso di uscita.
+
+Le copie statistiche private ekkecars-CH-fonti-statistiche-20261214.zip e ekkecars-NI-fonti-statistiche-20261214.zip conservano 32 e 77 documenti sorgente, oltre alle tabelle e alle impronte. I file grezzi USTRA restano privati, usare solo aggregazioni. Gli strumenti di estrazione aggiuntivi usano xlrd 2 e PyMuPDF 1.26.6. I dati dei sondaggi, dei report trimestrali e dei passaggi regionali sono trascritti dalle pagine indicate nei rapporti. Le pagine doganali hanno un registro di URL separato. Verificarne l’attualità a ogni riutilizzo.

@@ -23,3 +23,5 @@ Archivio indipendente. Il database locale è in `02-archivio-testimonianze/local
 [04 · Cantoni e finanziamento](03-statistiche/04.md) · 2018–2025, T3 2026 separato e sondaggio soci TCS.
 
 [06 · Usato importato e canali del nuovo](../02-SVIZZERA/03-statistiche/06.md) · [07 · Cambi di detentore](../02-SVIZZERA/03-statistiche/07.md). La prima immatricolazione in Italia non identifica la regione del venditore. Un cambio di detentore può avvenire senza vendita.
+
+[12 · Recupero TI](02-archivio-testimonianze/12.md) · 214 voci CH complessive. [Consuntivo](../00-gestione-progetto/CONSUNTIVO-12.md).
