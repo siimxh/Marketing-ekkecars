@@ -1,4 +1,6 @@
-# Stato al 14 dicembre 2026
+# Stato al 15 dicembre 2026
+
+**15 dicembre 2026 · [Fase 2, 1A concluso](../02-SVIZZERA/02-archivio-testimonianze/F2-1A.md)** · Copie correnti CH F2-1A con 220 voci, NI 08 con 127, TF 0. Pausa per misurare il consumo. Le cifre del primo ciclo restano storiche. Spesa esterna cumulata 0 $.
 
 **Proposta personale · Raccolta 12/12 conclusa · Fonti esterne 0 $.**
 

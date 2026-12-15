@@ -46,3 +46,7 @@ La copia NI 08 successiva contiene entrambi i lotti e sostituisce la 01C.2. Ripr
 Ripristinare **ekkecars-12-CH-privato.zip** e **ekkecars-08-NI-privato.zip**. Sostituiscono le copie intermedie dei rispettivi mercati. Attesi 214 e 127 record. Verificare SHA256SUMS di ogni pacchetto, mantenere i due database separati e leggere incroci-11-12.csv prima di unire lo storico. Le prove di ripristino dai lotti hanno confrontato tutte le tabelle con le copie SQLite. Il file 12-copertura.csv si riproduce con python3 strumenti/audit_11.py su un nuovo percorso di uscita.
 
 Le copie statistiche private ekkecars-CH-fonti-statistiche-20261214.zip e ekkecars-NI-fonti-statistiche-20261214.zip conservano 32 e 77 documenti sorgente, oltre alle tabelle e alle impronte. I file grezzi USTRA restano privati, usare solo aggregazioni. Gli strumenti di estrazione aggiuntivi usano xlrd 2 e PyMuPDF 1.26.6. I dati dei sondaggi, dei report trimestrali e dei passaggi regionali sono trascritti dalle pagine indicate nei rapporti. Le pagine doganali hanno un registro di URL separato. Verificarne l’attualità a ogni riutilizzo.
+
+### Fase 2 · 1A
+
+La copia privata ekkecars-F2-1A-CH-privato.zip contiene 220 voci CH in 14 lotti e sostituisce la copia 12 per il ripristino corrente. Non sommare i due database. La copia NI 08 resta invariata. In caso di confronto temporale conservare la fotografia 12 separata. Il registro delle schede tedesche è nella copia privata.
