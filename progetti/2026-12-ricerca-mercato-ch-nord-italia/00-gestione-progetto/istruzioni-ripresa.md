@@ -2,6 +2,10 @@
 
 **Proposta personale · Spesa esterna 0 $.** Eseguire i comandi dalla cartella del progetto con Python 3.11 o successivo. Solo libreria standard. Gli strumenti non scaricano dati.
 
+### Fase 2 · 1B · Ripristino corrente
+
+Usare ekkecars-F2-1B-CH-privato.zip per CH (235 voci, 17 lotti) ed ekkecars-08-NI-privato.zip per NI (127 voci). TF vuoto. Le copie precedenti restano fotografie storiche. Verificare SHA256SUMS e ripristinare per ciascun mercato il database oppure i lotti in ordine, una sola volta. Per riprodurre i conteggi eseguire `python3 strumenti/audit_11.py /tmp/controllo-1B.csv` e confrontare con F2-1B-copertura.csv. Il registro privato 1B distingue pagine campionate e complete. Non importare revisione-1B.csv.
+
 ### Controllo iniziale
 
 ```sh
@@ -47,6 +51,6 @@ Ripristinare **ekkecars-12-CH-privato.zip** e **ekkecars-08-NI-privato.zip**. So
 
 Le copie statistiche private ekkecars-CH-fonti-statistiche-20261214.zip e ekkecars-NI-fonti-statistiche-20261214.zip conservano 32 e 77 documenti sorgente, oltre alle tabelle e alle impronte. I file grezzi USTRA restano privati, usare solo aggregazioni. Gli strumenti di estrazione aggiuntivi usano xlrd 2 e PyMuPDF 1.26.6. I dati dei sondaggi, dei report trimestrali e dei passaggi regionali sono trascritti dalle pagine indicate nei rapporti. Le pagine doganali hanno un registro di URL separato. Verificarne l’attualità a ogni riutilizzo.
 
-### Fase 2 · 1A
+### Fase 2 · 1A · Storico
 
 La copia privata ekkecars-F2-1A-CH-privato.zip contiene 220 voci CH in 14 lotti e sostituisce la copia 12 per il ripristino corrente. Non sommare i due database. La copia NI 08 resta invariata. In caso di confronto temporale conservare la fotografia 12 separata. Il registro delle schede tedesche è nella copia privata.

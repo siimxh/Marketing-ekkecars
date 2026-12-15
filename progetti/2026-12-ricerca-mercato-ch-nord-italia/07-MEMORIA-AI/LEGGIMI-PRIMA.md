@@ -1,6 +1,6 @@
 # Ripresa per ChatGPT, Claude e altre sessioni
 
-**15 dicembre 2026 · [Fase 2, 1A concluso](../02-SVIZZERA/02-archivio-testimonianze/F2-1A.md)** · Copie correnti CH F2-1A con 220 voci, NI 08 con 127, TF 0. Pausa per misurare il consumo. Le cifre del primo ciclo restano storiche. Spesa esterna cumulata 0 $.
+**15 dicembre 2026 · [Fase 2, 1B concluso](../02-SVIZZERA/02-archivio-testimonianze/F2-1B.md)** · Copie correnti CH F2-1B con 235 voci, NI 08 con 127, TF 0. Pausa per misurare il consumo. Le cifre del primo ciclo restano storiche. Spesa esterna cumulata 0 $.
 
 Proposta personale · Fonti gratuite · Spesa cumulata 0 $.
 

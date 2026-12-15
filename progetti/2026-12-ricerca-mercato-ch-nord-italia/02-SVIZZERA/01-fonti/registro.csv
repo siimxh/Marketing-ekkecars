@@ -282,3 +282,7 @@ CH-F0553,norme,https://sh.ch/CMS/Webseite/Kanton-Schaffhausen/Beh-rde/Verwaltung
 CH-F0554,norme,https://www.sz.ch/behoerden/verwaltung/baudepartement/verkehrsamt.html/8756-8758-8802-9276-9293,SZ,bloccata,2026-12-14,Svitto ufficio da ASA · lingua obiettivo DE · GET HTTPS 403 · Errore o accesso limitato alla data del test
 CH-F0555,norme,https://www.ur.ch/verkehr/4372,UR,accessibile,2026-12-14,Uri ufficio da ASA · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
 CH-F0556,norme,https://zg.ch/de/sicherheitsdirektion/strassenverkehrsamt,ZG,accessibile,2026-12-14,Zugo ufficio da ASA · lingua obiettivo DE · GET HTTPS 200 · Verificare versione e ambito prima dell’uso
+CH-F0601,forum,https://www.enyaq-forum.de/forum/board/10-skoda-enyaq-forum-kaufberatung-konfigurator-rabatt-bestellung-und-co/,CH,accessibile,2026-12-15,F2-1B · Enyaq DE · GET HTTPS 200 · Solo singoli casi con legame CH verificato
+CH-F0602,forum,https://www.ev6-forum.de/forum/board/12-kia-ev6-forum-kaufberatung-preis-konfigurator-leasing-uvm/,CH,accessibile,2026-12-15,F2-1B · EV6 DE · GET HTTPS 200 · Verificare paese e fase della negoziazione
+CH-F0603,forum,https://www.meinid.com/,CH,accessibile,2026-12-15,F2-1B · MeinID DE · GET HTTPS 200 · Sei sezioni di acquisto. Tenere separati acquisti esteri
+CH-F0604,forum,https://www.g20-forum.de/forum/board/12-kaufberatung-konfiguration-bestellungen/,CH,accessibile,2026-12-15,F2-1B · G20 DE · GET HTTPS 200 · Nessuna voce eleggibile nel campione
