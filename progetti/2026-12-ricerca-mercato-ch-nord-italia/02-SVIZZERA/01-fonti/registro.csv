@@ -286,3 +286,6 @@ CH-F0601,forum,https://www.enyaq-forum.de/forum/board/10-skoda-enyaq-forum-kaufb
 CH-F0602,forum,https://www.ev6-forum.de/forum/board/12-kia-ev6-forum-kaufberatung-preis-konfigurator-leasing-uvm/,CH,accessibile,2026-12-15,F2-1B · EV6 DE · GET HTTPS 200 · Verificare paese e fase della negoziazione
 CH-F0603,forum,https://www.meinid.com/,CH,accessibile,2026-12-15,F2-1B · MeinID DE · GET HTTPS 200 · Sei sezioni di acquisto. Tenere separati acquisti esteri
 CH-F0604,forum,https://www.g20-forum.de/forum/board/12-kaufberatung-konfiguration-bestellungen/,CH,accessibile,2026-12-15,F2-1B · G20 DE · GET HTTPS 200 · Nessuna voce eleggibile nel campione
+CH-F0605,directory,https://www.local.ch/de/q/schweiz/autodirektimport,CH,parziale,2026-12-15,F2-1C · DE · Indice accessibile. Prima scheda ottenuta e seconda HTTP 429. Nessuna inclusione
+CH-F0606,norme,https://www.seco.admin.ch/dam/de/sd-web/i3XIJQQMce2F/PBV-Brosch%C3%BCren-Motorfahrzeuge-SECO-DE.pdf,CH,accessibile,2026-12-15,F2-1C · SECO DE · Indicazione prezzi dei veicoli pp. 5 e 11 e confronto concorrenza p. 17
+CH-F0607,norme,https://www.weko.admin.ch/dam/de/sd-web/QDARV3J5C1jS/erlaeuterungen_zur_kfz_verordnung.pdf,CH,accessibile,2026-12-15,F2-1C · COMCO DE · Spiegazioni del 4 dicembre 2023 sulla KFZV nn. 7–9
