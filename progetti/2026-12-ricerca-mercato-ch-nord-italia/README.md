@@ -1,6 +1,6 @@
 # Acquisto e possesso dell’auto in Svizzera e nel Nord Italia
 
-**15 dicembre 2026 · [Fase 2, 1C concluso](02-SVIZZERA/02-archivio-testimonianze/F2-1C.md)** · Copie correnti CH F2-1C con 241 voci, NI 08 con 127, TF 0. Prima tranche in tedesco chiusa, 31 voci DE cumulative. Le cifre del primo ciclo restano storiche. Spesa esterna cumulata 0 $.
+**15 dicembre 2026 · [Fase 2, blocco 2 concluso](02-SVIZZERA/02-archivio-testimonianze/F2-2.md)** · Copie correnti CH F2-2 con 267 voci, NI 08 con 127, TF 0. 26 interventi aggiunti in quattro lingue. Per il ripristino seguire ordine-importazione.txt. Le cifre del primo ciclo restano storiche. Spesa esterna cumulata 0 $.
 
 **Proposta personale · 14 dicembre 2026 · Raccolta 12/12 conclusa · Spesa esterna cumulata 0 $.**
 

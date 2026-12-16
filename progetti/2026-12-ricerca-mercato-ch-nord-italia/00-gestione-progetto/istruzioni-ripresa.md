@@ -2,7 +2,11 @@
 
 **Proposta personale · Spesa esterna 0 $.** Eseguire i comandi dalla cartella del progetto con Python 3.11 o successivo. Solo libreria standard. Gli strumenti non scaricano dati.
 
-### Fase 2 · 1C · Ripristino corrente
+### Fase 2 · Blocco 2 · Ripristino corrente
+
+Copia privata ekkecars-F2-2-CH-privato.zip per CH con 267 voci e 29 lotti. NI resta alla copia 08 con 127 voci, TF è vuoto. Verificare SHA256SUMS e usare il database oppure ricostruire da zero con il registro corrente nella sequenza esatta di ordine-importazione.txt. L’ordine alfabetico non è sufficiente perché CH-F22 deve seguire CH-F2B. Le tabelle di lavoro, il confronto storico e la giurisprudenza sono separati dai lotti. Il foglio privato collega 44 interventi in 18 righe di analisi. Per riprodurre i conteggi eseguire `python3 strumenti/audit_11.py /tmp/controllo-F2-2.csv` e confrontare con F2-2-copertura.csv. Il nuovo blocco non ha sostituito gli estratti precedenti.
+
+### Fase 2 · 1C · Storico
 
 Usare ekkecars-F2-1C-CH-privato.zip per CH (241 voci, 20 lotti) ed ekkecars-08-NI-privato.zip per NI (127 voci). TF vuoto. Le copie precedenti restano fotografie storiche. Verificare SHA256SUMS e ripristinare per ciascun mercato il database oppure i lotti in ordine, una sola volta. Per riprodurre i conteggi eseguire `python3 strumenti/audit_11.py /tmp/controllo-1C.csv` e confrontare con F2-1C-copertura.csv. Il registro privato 1B distingue pagine campionate e complete. Nel registro 1C distinguere recensioni e articoli. I file revisione e documenti non sono lotti.
 

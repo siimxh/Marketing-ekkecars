@@ -1,4 +1,10 @@
-# Fase 2 · Svizzera tedesca in tre parti
+# Fase 2 · Svizzera · Blocco 2 completato
+
+**Proposta personale · Spesa esterna cumulata 0 $.** [Confronti del blocco 2](../02-SVIZZERA/02-archivio-testimonianze/F2-2.md) · [Metodo](../02-SVIZZERA/02-archivio-testimonianze/F2-2-metodo.md) · [Ripristino](istruzioni-ripresa.md).
+
+Il blocco 2 ha approfondito il passaggio dall’offerta alla decisione sopra i 30’000 CHF. Copia CH F2-2 con 267 voci. Nel file privato dei percorsi sono collegati 44 interventi. Evitare doppi conteggi di episodi, rate, residui e prezzi ripetuti. Rimangono da cercare condizioni contrattuali complete, rinunce e acquisti nel mercato ticinese fuori dall’elettrico. Copertura dei compratori sopra soglia ancora limitata. Nessun avvio di campagne o modifica dei claim.
+
+## Blocco 1 · Svizzera tedesca in tre parti
 
 Proposta personale · 15 dicembre 2026 · Spesa esterna cumulata 0 $. [Pilota 1A](../02-SVIZZERA/02-archivio-testimonianze/F2-1A.md).
 
@@ -6,7 +12,7 @@ Proposta personale · 15 dicembre 2026 · Spesa esterna cumulata 0 $. [Pilota 1A
 2. **[1B completato](../02-SVIZZERA/02-archivio-testimonianze/F2-1B.md).** Quindici interventi, due percorsi fino alla scelta. Offerta in CHF per uno dei due, totale pagato ignoto per entrambi.
 3. **[1C completato](../02-SVIZZERA/02-archivio-testimonianze/F2-1C.md).** Sei casi, tre diretti e tre di stampa. Un acquisto da 18’000 CHF. In un caso il forfait è stato apprezzato alla consegna. Restano aperti i motivi di scelta della rete e il totale pagato sopra soglia.
 
-**Prima tranche conclusa.** Prossimo approfondimento proposto, ancora da concordare. Cercare coppie preventivo–decisione sullo stesso veicolo da 30’000 CHF in su, incluse rinunce e condizioni di garanzia. La copertura delle fonti sull’importazione è parziale.
+**Prima tranche conclusa.** I punti aperti su preventivi, rinunce e garanzia sono stati ripresi nel blocco 2.
 
 ## Chiusura storica dei dodici blocchi
 
