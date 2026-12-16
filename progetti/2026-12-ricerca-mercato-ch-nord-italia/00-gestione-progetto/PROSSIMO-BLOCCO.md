@@ -1,4 +1,12 @@
-# Fase 2 · Svizzera · Passo 3 completato
+# Fase 2 · Svizzera · Passo 4 completato
+
+**Proposta personale · 16 dicembre 2026 · Spesa esterna cumulata 0 $.** [Risultati](../02-SVIZZERA/02-archivio-testimonianze/F2-4.md) · [Metodo](../02-SVIZZERA/02-archivio-testimonianze/F2-4-metodo.md) · [Ripristino](istruzioni-ripresa.md).
+
+**Passo 5 proposto.** Verificare su trattative anonimizzate già disponibili cosa cambia tra una chiusura e una rinuncia. Priorità Ticino e Svizzera tedesca, motore non elettrico, prezzo di almeno 30’000 CHF esplicito, ordine su richiesta. Confrontare data della conferma delle dotazioni, data vincolante o stimata, beneficiario e scadenza del versamento, permuta e continuità del trasporto. Separare le spiegazioni del cliente dalle interpretazioni del venditore. Se ci sono solo note aggregate, documentare la lacuna. Chiarire per quali clienti valgano eventuali deroghe scritte al ripensamento. Nessun contatto, nuova spesa, campagna o modifica dei claim autorizzati.
+
+Usare CH attivo 292, NI 127 e TF 0. Escludere CH-F23-0002 e il precedente G01. Non riprendere la raccolta su CH-F0002. Non unire fonti italiane al mercato CH senza una prova geografica.
+
+## Passo 3 · Storico
 
 **Proposta personale · 16 dicembre 2026 · Spesa esterna cumulata 0 $.** [Risultati](../02-SVIZZERA/02-archivio-testimonianze/F2-3.md) · [Metodo](../02-SVIZZERA/02-archivio-testimonianze/F2-3-metodo.md) · [Ripristino](istruzioni-ripresa.md).
 

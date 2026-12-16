@@ -1,5 +1,7 @@
 # Passo 3 · Metodo, fonti e controlli
 
+> Aggiornamento del [passo 4](F2-4-metodo.md). Il lotto CH-F23-0002 è sospeso. Non riutilizzare i 20 post o le conclusioni che ne dipendono, incluso G01. Questo documento è storico.
+
 Proposta personale · 16 dicembre 2026 · Spesa esterna cumulata 0 $. [Risultati](F2-3.md) · [Inventario](../../00-gestione-progetto/F2-3-copertura.csv) · [Registro CH](../01-fonti/registro.csv)
 
 Il promemoria precedente non assegnava un titolo al passo 3. La scelta riprende il [punto 3 del consuntivo](../../00-gestione-progetto/CONSUNTIVO-12.md) e i limiti del blocco 2. Separare timore, copertura e assistenza. Cercare anche controesempi ticinesi non elettrici e verificare se l’importazione spiega da sola l’esitazione. Periodo dei post dal 1° gennaio 2020 al 16 dicembre 2026, giorno finale parziale. Le decisioni giudiziarie hanno limite superiore 15 dicembre 2026. Possono riferirsi a fatti precedenti.

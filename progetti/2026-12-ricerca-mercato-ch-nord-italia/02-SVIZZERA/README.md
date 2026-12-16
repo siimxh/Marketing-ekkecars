@@ -1,8 +1,10 @@
 # Svizzera · CH
 
-**16 dicembre 2026 · [Fase 2, passo 3 concluso](../02-SVIZZERA/02-archivio-testimonianze/F2-3.md)** · [Metodo e controlli](../02-SVIZZERA/02-archivio-testimonianze/F2-3-metodo.md). Copie correnti CH F2-3 con 297 voci e 32 lotti, NI 08 con 127, TF 0. Spesa esterna cumulata 0 $. Pagamento, garanzia e assistenza sono verifiche distinte. Nessun nuovo prezzo pagato sopra 30’000 CHF. Seguire ordine-importazione.txt per la copia CH.
+**16 dicembre 2026 · [Fase 2, passo 4 concluso](../02-SVIZZERA/02-archivio-testimonianze/F2-4.md)** · [Metodo](../02-SVIZZERA/02-archivio-testimonianze/F2-4-metodo.md) · [Dati attivi](../00-gestione-progetto/F2-4-attivo.csv) · [Ripristino](../00-gestione-progetto/istruzioni-ripresa.md). Proposta personale. Spesa esterna cumulata 0 $. CH attivo 292 messaggi in 33 lotti. NI 127 e TF 0 invariati. Aggiunti 15 post in 7 vicende. Sospesi i 20 di CH-F23-0002, incluso G01. Usare solo la copia CH F2-4. Nessun nuovo prezzo pagato confermato da 30’000 CHF in su. Prima di usare i claim verificare le condizioni scritte applicabili.
 
 ### Blocchi precedenti
+
+**16 dicembre 2026 · [Fase 2, passo 3 concluso](../02-SVIZZERA/02-archivio-testimonianze/F2-3.md)** · [Metodo e controlli](../02-SVIZZERA/02-archivio-testimonianze/F2-3-metodo.md). Copie correnti CH F2-3 con 297 voci e 32 lotti, NI 08 con 127, TF 0. Spesa esterna cumulata 0 $. Pagamento, garanzia e assistenza sono verifiche distinte. Nessun nuovo prezzo pagato sopra 30’000 CHF. Seguire ordine-importazione.txt per la copia CH.
 
 **15 dicembre 2026 · [Fase 2, blocco 2 concluso](../02-SVIZZERA/02-archivio-testimonianze/F2-2.md)** · Copie correnti CH F2-2 con 267 voci, NI 08 con 127, TF 0. 26 interventi aggiunti in quattro lingue. Per il ripristino seguire ordine-importazione.txt. Le cifre del primo ciclo restano storiche. Spesa esterna cumulata 0 $.
 

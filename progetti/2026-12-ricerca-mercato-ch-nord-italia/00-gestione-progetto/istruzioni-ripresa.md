@@ -2,7 +2,13 @@
 
 **Proposta personale · Spesa esterna 0 $.** Eseguire i comandi dalla cartella del progetto con Python 3.11 o successivo. Solo libreria standard. Gli strumenti non scaricano dati.
 
-### Fase 2 · Passo 3 · Ripristino corrente
+### Fase 2 · Passo 4 · Ripristino corrente
+
+Usare solo **ekkecars-F2-4-CH-privato.zip** per CH. Verificare SHA256SUMS nella cartella estratta. La copia è autonoma. Ripristinare archivio.sqlite nel percorso privato CH oppure usare il registro incluso e importare in una copia vuota solo i 33 JSON di ordine-importazione.txt in sequenza. Non sommare versioni. Non caricare i CSV come voci. NI conserva la copia 08, TF resta vuota. Eseguire `python3 strumenti/audit_11.py /tmp/controllo-F2-4.csv` e confrontare con `00-gestione-progetto/F2-4-attivo.csv`. Attesi 292 messaggi CH, 116 importi e zero righe da CH-F0002. Il file F2-4-copertura.csv conserva i totali lordi di riconciliazione, inclusi i 20 sospesi. Non usarlo per l’analisi.
+
+Escludere CH-F23-0002 anche dalle analisi sui periodi precedenti. Nel foglio privato E01–E07 sono nuovi, E08–E10 sono precedenti. La numerazione locale delle righe SQLite può cambiare. Usare le chiavi stabili delle voci. Il pacchetto contiene i dati e i controlli del passo 4. Per gli altri passi usare i resoconti metodologici in Git rispettando le esclusioni correnti.
+
+### Fase 2 · Passo 3 · Storico, non ripristinare per l’analisi corrente
 
 Copia privata ekkecars-F2-3-CH-privato.zip per CH con 297 voci e 32 lotti. NI resta a 127 e TF a 0. Controllare SHA256SUMS. Usare il database o ricostruire in una cartella vuota con il registro corrente e i soli JSON elencati in ordine-importazione.txt. I tre CH-F23 vengono dopo i nove CH-F22. Mai importare i CSV di lavoro come nuove testimonianze. Per l’audit sui tre mercati eseguire `python3 strumenti/audit_11.py /tmp/controllo-F2-3.csv` e confrontare con F2-3-copertura.csv. Il foglio privato collega 30 voci del passo 3 e cinque precedenti. D01–D04 sono controlli separati. I risultati precedenti restano fotografie storiche.
 

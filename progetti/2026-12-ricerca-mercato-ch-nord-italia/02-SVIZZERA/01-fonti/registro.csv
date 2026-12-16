@@ -1,6 +1,6 @@
 id,canale,url,territorio,stato,verifica,limite
 CH-F0001,forum,https://forum.mustachianpost.com/,CH,accessibile,2026-12-14,Mustachian Post · lingua obiettivo EN · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
-CH-F0002,forum,https://swissforum.co.uk/,CH,accessibile,2026-12-14,Swiss Forum · lingua obiettivo EN · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
+CH-F0002,forum,https://swissforum.co.uk/,CH,sospeso,2026-12-16,"F2-4 · Raccolta e riutilizzo sospesi. Vedere https://swissforum.co.uk/tos e F2-4-metodo.md. Non includere CH-F23-0002 nei dati attivi."
 CH-F0003,forum,https://www.englishforum.ch/,CH,bloccata,2026-12-14,English Forum storico · lingua obiettivo EN · GET HTTPS 503 · Errore o accesso limitato alla data del test
 CH-F0004,forum,https://www.asphalte.ch/forum/,CH,accessibile,2026-12-14,Asphalte · lingua obiettivo FR · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
 CH-F0005,forum,https://tff-forum.de/,CH,accessibile,2026-12-14,TFF Forum · lingua obiettivo DE · GET HTTPS 200 · Verificare il singolo episodio e il luogo di acquisto
@@ -301,3 +301,6 @@ CH-F0617,norme,https://www.weko.admin.ch/dam/it/sd-web/QDARV3J5C1jS/erlaeuterung
 CH-F0618,settore,https://www.tcs.ch/de/testberichte-ratgeber/ratgeber/fahrzeug-kaufen-verkaufen/tipps-occasion-autos.php,CH,accessibile,2026-12-16,"F2-3 · TCS DE, raccomandazioni usato, distinguere pezzi e lavoro. Nessuna voce."
 CH-F0619,settore,https://www.tcs.ch/de/testberichte-ratgeber/ratgeber/fahrzeug-kaufen-verkaufen/direktimport.php,CH,accessibile,2026-12-16,"F2-3 · TCS DE, pagina di orientamento. Per le condizioni verificare la documentazione corrente del veicolo."
 CH-F0620,settore,https://www.tcs.ch/de/testberichte-ratgeber/ratgeber/fahrzeug-kaufen-verkaufen/neues-auto-kaufen.php,CH,accessibile,2026-12-16,"F2-3 · TCS DE, acquisto del nuovo. Orientamento, nessuna nuova voce."
+CH-F0621,forum,https://www.teslari.it/forum/,CH,accessibile,2026-12-16,"F2-4 · Forum italiano. Solo episodi con riscontro svizzero, area della vicenda distinta dal paese del sito."
+CH-F0622,settore,https://www.tesla.com/it_ch/support/faq,CH,accessibile,2026-12-16,"F2-4 · Pagamenti e consegne in Svizzera. Procedura di un singolo operatore, nessuna testimonianza."
+CH-F0623,settore,https://www.ekkecars.ch/condizioni-generali,CH,accessibile,2026-12-16,"F2-4 · Condizioni pubbliche, verificare versione e deroghe del contratto individuale. Nessuna voce."
