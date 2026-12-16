@@ -1,5 +1,9 @@
 # Ripresa per ChatGPT, Claude e altre sessioni
 
+**16 dicembre 2026 · [Fase 2, passo 3 concluso](../02-SVIZZERA/02-archivio-testimonianze/F2-3.md)** · [Metodo e controlli](../02-SVIZZERA/02-archivio-testimonianze/F2-3-metodo.md). Copie correnti CH F2-3 con 297 voci e 32 lotti, NI 08 con 127, TF 0. Spesa esterna cumulata 0 $. Pagamento, garanzia e assistenza sono verifiche distinte. Nessun nuovo prezzo pagato sopra 30’000 CHF. Seguire ordine-importazione.txt per la copia CH.
+
+### Blocchi precedenti
+
 **15 dicembre 2026 · [Fase 2, blocco 2 concluso](../02-SVIZZERA/02-archivio-testimonianze/F2-2.md)** · Copie correnti CH F2-2 con 267 voci, NI 08 con 127, TF 0. 26 interventi aggiunti in quattro lingue. Per il ripristino seguire ordine-importazione.txt. Le cifre del primo ciclo restano storiche. Spesa esterna cumulata 0 $.
 
 Proposta personale · Fonti gratuite · Spesa cumulata 0 $.

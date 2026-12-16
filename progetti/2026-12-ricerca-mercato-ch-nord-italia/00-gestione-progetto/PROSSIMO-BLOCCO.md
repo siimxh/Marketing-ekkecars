@@ -1,4 +1,10 @@
-# Fase 2 · Svizzera · Blocco 2 completato
+# Fase 2 · Svizzera · Passo 3 completato
+
+**Proposta personale · 16 dicembre 2026 · Spesa esterna cumulata 0 $.** [Risultati](../02-SVIZZERA/02-archivio-testimonianze/F2-3.md) · [Metodo](../02-SVIZZERA/02-archivio-testimonianze/F2-3-metodo.md) · [Ripristino](istruzioni-ripresa.md).
+
+**Passo 4 proposto, da avviare alla ripresa.** Cercare riscontri indipendenti in italiano, tedesco e francese su come si paga un’auto su richiesta in Svizzera. Distinguere acconto, contratto, verifica dell’esemplare, saldo e ritiro. Confrontare clienti che si fermano e clienti che pagano prima senza obiezioni. Verificare chi presta l’assistenza, l’eventuale permuta e il motivo del cambio. Priorità Ticino, veicoli non elettrici e importi comparabili di almeno 30’000 CHF. Il gruppo G01 resta un solo episodio senza esito. Nessuna autorizzazione a contattare persone o cambiare i claim. CH 297, NI 127 e TF 0.
+
+## Blocco 2 completato · Storico
 
 **Proposta personale · Spesa esterna cumulata 0 $.** [Confronti del blocco 2](../02-SVIZZERA/02-archivio-testimonianze/F2-2.md) · [Metodo](../02-SVIZZERA/02-archivio-testimonianze/F2-2-metodo.md) · [Ripristino](istruzioni-ripresa.md).
 

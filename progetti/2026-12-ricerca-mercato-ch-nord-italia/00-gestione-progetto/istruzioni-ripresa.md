@@ -2,7 +2,11 @@
 
 **Proposta personale · Spesa esterna 0 $.** Eseguire i comandi dalla cartella del progetto con Python 3.11 o successivo. Solo libreria standard. Gli strumenti non scaricano dati.
 
-### Fase 2 · Blocco 2 · Ripristino corrente
+### Fase 2 · Passo 3 · Ripristino corrente
+
+Copia privata ekkecars-F2-3-CH-privato.zip per CH con 297 voci e 32 lotti. NI resta a 127 e TF a 0. Controllare SHA256SUMS. Usare il database o ricostruire in una cartella vuota con il registro corrente e i soli JSON elencati in ordine-importazione.txt. I tre CH-F23 vengono dopo i nove CH-F22. Mai importare i CSV di lavoro come nuove testimonianze. Per l’audit sui tre mercati eseguire `python3 strumenti/audit_11.py /tmp/controllo-F2-3.csv` e confrontare con F2-3-copertura.csv. Il foglio privato collega 30 voci del passo 3 e cinque precedenti. D01–D04 sono controlli separati. I risultati precedenti restano fotografie storiche.
+
+### Fase 2 · Blocco 2 · Storico
 
 Copia privata ekkecars-F2-2-CH-privato.zip per CH con 267 voci e 29 lotti. NI resta alla copia 08 con 127 voci, TF è vuoto. Verificare SHA256SUMS e usare il database oppure ricostruire da zero con il registro corrente nella sequenza esatta di ordine-importazione.txt. L’ordine alfabetico non è sufficiente perché CH-F22 deve seguire CH-F2B. Le tabelle di lavoro, il confronto storico e la giurisprudenza sono separati dai lotti. Il foglio privato collega 44 interventi in 18 righe di analisi. Per riprodurre i conteggi eseguire `python3 strumenti/audit_11.py /tmp/controllo-F2-2.csv` e confrontare con F2-2-copertura.csv. Il nuovo blocco non ha sostituito gli estratti precedenti.
 
