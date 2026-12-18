@@ -100,7 +100,7 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
 .done .ck{width:56px;height:56px;border-radius:50%;background:var(--o-s);color:var(--o);display:grid;place-items:center;font-size:1.6rem;margin:0 auto 16px}
 
 /* NUMERI + VIDEO */
-.figs ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;border-bottom:1px solid var(--nl);padding-bottom:44px}
+.figs ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;border-bottom:1px solid var(--nl);padding-bottom:44px}
 .figs .n{font-family:var(--fd);font-size:2.6rem;font-weight:700;color:#fff;line-height:1}
 .figs .n span{font-size:1.1rem;color:var(--o-l);margin-left:4px}
 .figs li p:last-child{font-size:.9rem;margin-top:8px}
@@ -175,7 +175,7 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
   .hero{padding:32px 0 48px}
   .hero .wrap,.prob .wrap,.safe .wrap,.duo .wrap{grid-template-columns:1fr;gap:32px}
   .tailored li{font-size:.68rem;padding:4px 7px}
-  .figs ul{grid-template-columns:1fr 1fr;gap:26px 16px}
+  .figs ul{grid-template-columns:repeat(3,1fr);gap:12px}.figs .n{font-size:2rem}
   .vgrid{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
   .v{scroll-snap-align:start}
   .vids .hd{display:block}
@@ -201,8 +201,8 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
     <div>
       <div class="eyebrow o">Cerchi un'auto da più di 30'000 franchi?</div>
       <h1>Quell'auto la stai scegliendo tu, <strong>o te la sta scegliendo il piazzale?</strong></h1>
-      <p class="pain">Il concessionario classico vende le auto che ha già comprato. Ogni mese che restano ferme perdono valore e gli costano interessi e spazio. Così il venditore non parte da quello che serve a te: parte da <b>quello che deve uscire dal piazzale</b>. Non è cattiveria, è matematica. E quei costi finiscono nel prezzo che paghi tu.</p>
-      <p class="turn">Noi auto da piazzare non ne abbiamo. Prima arrivi tu, poi arriva l'auto: la cerchiamo tra fornitori fidati in tutta Europa, trattiamo noi il prezzo e in massimo 48 ore te la proponiamo.</p>
+      <p class="pain">Il concessionario deve vendere <b>le auto che ha già pagato</b>, non quella che serve a te. E i mesi che restano ferme li paghi tu nel prezzo.</p>
+      <p class="turn">Noi un piazzale da svuotare non l'abbiamo: ci dici che auto vuoi e in 48 ore te la troviamo in Europa.</p>
       <a class="btn" href="#richiesta">Trova la mia auto <span aria-hidden="true">→</span></a>
       <p class="proof"><span class="stars" aria-hidden="true">★★★★★</span> Più di 400 auto vendute dal 2020</p>
     </div>
@@ -214,7 +214,7 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
         <li style="left:75.6%;top:90%">Cerchi neri</li>
         <li style="left:24%;top:90%">Nel suo budget</li>
       </ul></div>
-      <figcaption><b>Non l'auto che c'era. Quella che voleva lui.</b> Colore, optional e budget li ha decisi il cliente, noi l'abbiamo trovata.</figcaption>
+      <figcaption><b>Non l'auto che c'era. Quella che voleva lui.</b></figcaption>
     </figure>
   </div>
 </section>
@@ -224,7 +224,7 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
   <div class="wrap">
     <div class="head">
       <h2>Raccontaci che auto cerchi</h2>
-      <p>Un minuto. Poi ti chiama un consulente e la cerchiamo per te.</p>
+      <p>Un minuto, poi ti chiamiamo noi.</p>
     </div>
     <div class="card">
       <div class="bar" aria-hidden="true"><i id="bar"></i></div>
@@ -258,7 +258,7 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
 
         <div class="step" data-s="pagamento">
           <h3>Come pensi di pagarla?</h3>
-          <p class="sub">Se scegli il leasing, ti diciamo noi con sincerità se la rata regge, oggi e quando la rivenderai.</p>
+          
           <div class="choices" data-group="payment">
             <button type="button" class="choice" data-next="permuta"><span>In leasing</span><span>→</span></button>
             <button type="button" class="choice" data-next="permuta"><span>In un'unica soluzione</span><span>→</span></button>
@@ -269,7 +269,7 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
 
         <div class="step" data-s="permuta">
           <h3>Hai un'auto da dare in permuta?</h3>
-          <p class="sub">La valutiamo gratis, così sai subito su che cifra puoi contare.</p>
+          <p class="sub">La valutiamo gratis.</p>
           <div class="choices" data-group="tradein">
             <button type="button" class="choice" data-next="permuta_dati"><span>Sì, ho un'auto da dare via</span><span>→</span></button>
             <button type="button" class="choice" data-next="fine"><span>No</span><span>→</span></button>
@@ -279,7 +279,7 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
 
         <div class="step" data-s="permuta_dati">
           <h3>Com'è la tua auto attuale?</h3>
-          <p class="sub">Tre dati e ce la valutiamo. Il resto lo vediamo al telefono.</p>
+          
           <label class="f">Marca e modello<input name="tradeCar" placeholder="Es. VW Tiguan 2.0 TDI"></label>
           <div class="two">
             <label class="f">Anno<input name="tradeYear" inputmode="numeric" placeholder="Es. 2020"></label>
@@ -287,7 +287,7 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
           </div>
           <div class="photos">
             <div class="t"><span>Foto dell'auto</span><span class="tag">Facoltative</span></div>
-            <p>Se le hai sottomano la valutazione è più precisa. Se no, ce le mandi dopo su WhatsApp.</p>
+            <p>Puoi mandarcele anche dopo su WhatsApp.</p>
             <label>+ Aggiungi foto<input type="file" accept="image/jpeg,image/png,image/webp" multiple id="photos"></label>
             <span id="pcount" class="micro"></span>
           </div>
@@ -298,7 +298,7 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
         <div class="step done" data-s="fine">
           <div class="ck" aria-hidden="true">✓</div>
           <h3>Fatto. Ora la cerchiamo noi.</h3>
-          <p class="sub">Entro 24 ore ti chiama un consulente ekkecars per capire bene cosa ti serve. Tieni il telefono a portata di mano.</p>
+          <p class="sub">Entro 24 ore ti chiama un consulente ekkecars.</p>
         </div>
 
       </form>
@@ -310,10 +310,9 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
 <section class="figs dark">
   <div class="wrap">
     <ul>
-      <li><p class="n">400<span>+</span></p><p><b>auto vendute</b> a clienti in tutta la Svizzera</p></li>
-      <li><p class="n">48<span>ore</span></p><p><b>al massimo</b> per trovarti l'auto e proportela</p></li>
-      <li><p class="n">20<span>giorni</span></p><p><b>e l'auto è sotto casa tua</b>, pratiche comprese</p></li>
-      <li><p class="n">0<span>CHF</span></p><p><b>per la consulenza</b>, compri solo se ti convince</p></li>
+      <li><p class="n">400<span>+</span></p><p><b>auto vendute</b> dal 2020</p></li>
+      <li><p class="n">48<span>ore</span></p><p><b>per trovarti l'auto</b></p></li>
+      <li><p class="n">20<span>giorni</span></p><p><b>e la hai sotto casa</b></p></li>
     </ul>
     <div class="vids">
       <div class="hd">
@@ -331,40 +330,20 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
   </div>
 </section>
 
-<!-- 4. IL PROBLEMA, SPIEGATO -->
-<section class="prob light">
-  <div class="wrap">
-    <div>
-      <div class="eyebrow o">Perché succede</div>
-      <h2>Hai fatto il giro dei concessionari <strong>e l'auto giusta non c'era?</strong></h2>
-      <p>Non è sfortuna. Un concessionario può venderti <b>solo quello che ha già in piazzale</b>. Se il modello che vuoi non c'è, la frase la conosci: "Quel modello al momento non ce l'abbiamo, ma guardi questa."</p>
-      <ul class="pains">
-        <li>Sabati in giro e sere su AutoScout, senza trovare quella giusta</li>
-        <li>Esci con un'auto che non volevi, perché "era quella disponibile"</li>
-        <li>Paghi anche i mesi che è rimasta ferma, e la rivendi peggio</li>
-      </ul>
-      <p class="math">Prima arrivi tu, poi arriva l'auto. Da noi l'ordine è questo.</p>
-    </div>
-    <div class="ph" role="img" aria-label="Un venditore insiste per far firmare un cliente"></div>
-  </div>
-</section>
-
 <!-- 5. IL METODO -->
 <section class="method dark">
   <div class="wrap">
     <div class="top2">
       <div class="eyebrow o">Come funziona</div>
-      <h2>Nessuna auto che deve uscire. <strong>Solo quella che cerchi tu.</strong></h2>
-      <p>Compriamo l'auto solo dopo aver capito cosa ti serve. Per questo non abbiamo niente da piazzarti, e possiamo dirti la verità anche quando la risposta è no.</p>
+      <h2>Prima arrivi tu, <strong>poi arriva l'auto.</strong></h2>
     </div>
     <ol class="steps">
-      <li><span class="k">01</span><h3>Ci racconti cosa ti serve</h3><p>Al telefono: come usi l'auto, cosa ti piace, quanto vuoi spendere e cosa hai da dare in permuta, che valutiamo gratis.</p></li>
-      <li><span class="k">02</span><h3>La cerchiamo in tutta Europa</h3><p>Tra i nostri fornitori fidati, senza vincoli di marchio. Il prezzo lo trattiamo noi. In massimo 48 ore te la proponiamo.</p></li>
-      <li><span class="k">03</span><h3>La vedi e decidi tu</h3><p>Te la presentiamo dettaglio per dettaglio in videochiamata. Non ti convince? Si riparte a cercare.</p></li>
-      <li><span class="k">04</span><h3>In 20 giorni è sotto casa</h3><p>Importazione, trasporto e burocrazia sono affari nostri. Prima della consegna passa dai nostri tecnici.</p></li>
+      <li><span class="k">01</span><h3>Ci racconti cosa ti serve</h3><p>Una telefonata: che auto, che budget, che permuta.</p></li>
+      <li><span class="k">02</span><h3>La cerchiamo in tutta Europa</h3><p>Trattiamo noi il prezzo. In 48 ore hai la proposta.</p></li>
+      <li><span class="k">03</span><h3>La vedi e decidi tu</h3><p>Non ti convince? Cerchiamo ancora.</p></li>
+      <li><span class="k">04</span><h3>In 20 giorni è sotto casa</h3><p>Trasporto e pratiche li facciamo noi.</p></li>
     </ol>
-    <div class="center"><a class="btn" href="#richiesta">Trova la mia auto <span aria-hidden="true">→</span></a></div>
-  </div>
+      </div>
 </section>
 
 <!-- 6. OBIEZIONE "È TUTTO ONLINE": gestita qui, non nella CTA -->
@@ -373,43 +352,12 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
     <div>
       <div class="eyebrow o">"Ma è tutto online?"</div>
       <h2>Sì, tutto a distanza. <strong>No, non compri a scatola chiusa.</strong></h2>
-      <p class="lead">È la domanda che ci fanno tutti, ed è giusta. Prima di dire sì hai in mano tutto quello che ti serve per decidere, senza perdere un sabato in giro.</p>
     </div>
     <ul>
-      <li><h3>La vedi prima di firmare</h3><p>In videochiamata, dettaglio per dettaglio: interni, chilometri, storico dei tagliandi.</p></li>
-      <li><h3>I difetti li sistemiamo noi, prima</h3><p>Prima della consegna l'auto passa dai nostri tecnici. Se c'è qualcosa che non va, non lo risolvi tu dopo: lo sistemiamo noi prima.</p></li>
-      <li><h3>Garanzia e restituzione</h3><p>Ogni auto ha almeno 12 mesi di garanzia, e puoi restituirla entro 14 giorni dalla firma.</p></li>
+      <li><h3>La vedi prima di firmare</h3><p>In videochiamata, dettaglio per dettaglio.</p></li>
+      <li><h3>Passa dai nostri tecnici</h3><p>Se c'è un difetto, lo sistemiamo noi prima della consegna.</p></li>
+      <li><h3>14 giorni per restituirla</h3><p>E almeno 12 mesi di garanzia.</p></li>
     </ul>
-  </div>
-</section>
-
-<!-- 7. PERMUTA E LEASING -->
-<section class="duo">
-  <div class="wrap">
-    <article>
-      <div class="eyebrow o">Permuta</div>
-      <h2>Hai un'auto da dare via?</h2>
-      <p>La valutiamo gratis e ti diciamo una cifra vera, anche quando non è quella che speravi. Se c'è ancora un leasing aperto, guardiamo insieme come chiuderlo senza rimetterci.</p>
-    </article>
-    <article>
-      <div class="eyebrow o">Leasing</div>
-      <h2>Vuoi pagarla a rate?</h2>
-      <p>Ti spieghiamo ogni cifra del leasing. Una rata bassa con una maxi rata finale può costarti migliaia di franchi quando cambi auto: se è così, te lo diciamo prima.</p>
-    </article>
-  </div>
-</section>
-
-<!-- 8. RECENSIONI -->
-<section class="revs light">
-  <div class="wrap">
-    <div class="eyebrow o">Recensioni Google</div>
-    <h2>Cosa dicono <strong>i nostri clienti.</strong></h2>
-    <div class="grid">
-      <figure><p class="st" aria-label="5 stelle su 5">★★★★★</p><blockquote>Giuseppe lo ha seguito a distanza per il leasing, tenendolo aggiornato fino all'arrivo dell'auto a casa.</blockquote><figcaption><b>Nazzaro Di Puoti</b> · Google</figcaption></figure>
-      <figure><p class="st" aria-label="5 stelle su 5">★★★★★</p><blockquote>Ha ricevuto la configurazione che cercava e ha apprezzato l'assistenza anche dopo la consegna.</blockquote><figcaption><b>Stefano Tonini</b> · Google</figcaption></figure>
-      <figure><p class="st" aria-label="5 stelle su 5">★★★★★</p><blockquote>Il team ha seguito sia la trattativa sia il trasporto. La serietà dimostrata lo ha convinto.</blockquote><figcaption><b>Mauro Caverzasio</b> · Google</figcaption></figure>
-    </div>
-    <p class="note">Recensioni Google in sintesi</p>
   </div>
 </section>
 
@@ -419,11 +367,9 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
     <div class="eyebrow o">Domande frequenti</div>
     <h2>Prima di iniziare.</h2>
     <div style="margin-top:20px">
-      <details open><summary>Quanto costa la consulenza?</summary><p>Niente. È gratis e senza impegno: compri solo se l'auto che ti proponiamo ti convince.</p></details>
-      <details><summary>E se non so ancora che auto voglio?</summary><p>Capita a quasi tutti. Parti da come usi l'auto e da quanto vuoi spendere: il modello giusto lo troviamo insieme al telefono.</p></details>
-      <details><summary>Posso vedere l'auto prima di comprarla?</summary><p>Te la presentiamo in videochiamata, dettaglio per dettaglio, prima che tu decida. Dal vivo la vedi alla consegna, dopo il controllo dei nostri tecnici. E hai 14 giorni per restituirla.</p></details>
-      <details><summary>Siete i più economici della Svizzera?</summary><p>No, e non lo diciamo. Siamo competitivi perché cerchiamo in tutta Europa, trattiamo noi il prezzo e non abbiamo uno stock da ripagare.</p></details>
-      <details><summary>Consegnate in tutta la Svizzera?</summary><p>Sì. In circa 20 giorni l'auto è sotto casa tua.</p></details>
+      <details open><summary>Quanto costa?</summary><p>La consulenza è gratis. Compri solo se l'auto ti convince.</p></details>
+      <details><summary>E se non so ancora che auto voglio?</summary><p>Normale. La scegliamo insieme al telefono.</p></details>
+      <details><summary>Siete i più economici?</summary><p>No. Siamo competitivi perché cerchiamo in tutta Europa e trattiamo noi.</p></details>
     </div>
   </div>
 </section>
@@ -432,7 +378,7 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
 <section class="closing dark">
   <div class="wrap">
     <h2>Dicci che auto vuoi. <strong>Al resto pensiamo noi.</strong></h2>
-    <p>Un minuto per raccontarcela. Entro 24 ore ti chiamiamo.</p>
+    <p>Entro 24 ore ti chiamiamo.</p>
     <a class="btn" href="#richiesta">Trova la mia auto <span aria-hidden="true">→</span></a>
   </div>
 </section>

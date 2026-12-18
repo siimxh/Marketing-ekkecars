@@ -24,3 +24,10 @@ Altro: tolto "salone" (lessico), numeri aggiornati con 48 ore, aggiunta una sezi
 ## Headline alternative (hook approvati)
 - S5: "Quando entri in un concessionario per un'auto da più di 30'000 franchi, la scelta è già stata fatta. Solo che non l'hai fatta tu."
 - S18: "'Quel modello al momento non ce l'abbiamo, ma guardi questa.' Se cerchi un'auto da più di 30'000 franchi, questa frase l'hai già sentita."
+
+## Seconda revisione (18/12/2026)
+Feedback: testi troppo lunghi, landing troppo lunga e ripetitiva.
+- Hero: 2 frasi corte al posto di 2 paragrafi.
+- Tolte le sezioni "Perché succede", "Permuta / Leasing" e "Recensioni" (ripetevano hero, form e video).
+- Numeri da 4 a 3. Metodo, obiezione online e FAQ (da 5 a 3) ridotti a una riga per voce. Tolta la CTA a metà pagina.
+- Restano 7 blocchi: hero, form, numeri + video, metodo, obiezione online, FAQ, chiusura.
