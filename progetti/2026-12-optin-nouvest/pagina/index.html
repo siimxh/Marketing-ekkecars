@@ -96,6 +96,22 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
 .photos label{display:inline-block;font-size:.88rem;font-weight:600;color:var(--o-d);cursor:pointer;text-decoration:underline}
 .photos input{display:none}
 .after{font-size:.82rem;color:var(--faint);text-align:center;margin-top:12px}
+.days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:6px 0 16px}
+.day,.slot{font:inherit;border:1.5px solid var(--line);border-radius:8px;background:#fff;cursor:pointer;color:var(--ink);padding:10px 4px;text-align:center}
+.day small{display:block;font-size:.72rem;color:var(--mut);text-transform:capitalize}
+.day b{font-size:1.05rem}
+.day.sel,.slot.sel{border-color:var(--o);background:var(--o-s)}
+.slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:6px 0 18px}
+.slot{font-weight:600;font-size:.92rem}
+.btn:disabled{background:var(--line);color:var(--faint);cursor:not-allowed}
+.vsl{aspect-ratio:16/9;border-radius:12px;background:var(--n);color:#C9CFDA;display:grid;place-content:center;text-align:center;font-weight:600;font-size:.95rem;margin:16px 0 20px}
+.vsl small{color:var(--faint);font-weight:400}
+.next-t{text-align:left;margin-bottom:8px}
+.next{list-style:none;counter-reset:n;text-align:left;display:grid;gap:12px}
+.next li{counter-increment:n;display:grid;grid-template-columns:32px 1fr;column-gap:12px}
+.next li::before{content:counter(n);grid-row:span 2;width:32px;height:32px;border-radius:50%;background:var(--o);color:#fff;font-weight:700;display:grid;place-items:center}
+.next b{font-size:.98rem}
+.next span{font-size:.9rem;color:var(--mut)}
 .done{text-align:center;padding:10px 0}
 .done .ck{width:56px;height:56px;border-radius:50%;background:var(--o-s);color:var(--o);display:grid;place-items:center;font-size:1.6rem;margin:0 auto 16px}
 
@@ -232,7 +248,7 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
 
         <div class="step on" data-s="contatti">
           <h3>A chi telefoniamo?</h3>
-          <p class="sub">Ti richiama un consulente ekkecars entro 24 ore.</p>
+          <p class="sub">Alla fine scegli tu quando chiamarti.</p>
           <label class="f">Nome e cognome<input name="name" autocomplete="name" required></label>
           <label class="f">Telefono<input name="phone" type="tel" autocomplete="tel" required></label>
           <label class="f">E-mail<input name="email" type="email" autocomplete="email" required></label>
@@ -272,7 +288,7 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
           <p class="sub">La valutiamo gratis.</p>
           <div class="choices" data-group="tradein">
             <button type="button" class="choice" data-next="permuta_dati"><span>Sì, ho un'auto da dare via</span><span>→</span></button>
-            <button type="button" class="choice" data-next="fine"><span>No</span><span>→</span></button>
+            <button type="button" class="choice" data-next="chiamata"><span>No</span><span>→</span></button>
           </div>
           <button class="back" type="button" data-back>← Indietro</button>
         </div>
@@ -291,14 +307,33 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
             <label>+ Aggiungi foto<input type="file" accept="image/jpeg,image/png,image/webp" multiple id="photos"></label>
             <span id="pcount" class="micro"></span>
           </div>
-          <button class="btn full" type="button" data-next="fine" id="sendTrade">Invia, le foto non servono <span aria-hidden="true">→</span></button>
+          <button class="btn full" type="button" data-next="chiamata" id="sendTrade">Continua, le foto non servono <span aria-hidden="true">→</span></button>
+          <button class="back" type="button" data-back>← Indietro</button>
+        </div>
+
+        <div class="step" data-s="chiamata">
+          <h3>Quando ti chiamiamo?</h3>
+          <p class="sub">Scegli giorno e ora. Ti chiama un consulente ekkecars.</p>
+          <p class="lbl">Giorno</p>
+          <div class="days" id="days"></div>
+          <p class="lbl">Ora</p>
+          <div class="slots" id="slots"></div>
+          <button class="btn full" type="button" id="book" disabled>Prenota la chiamata <span aria-hidden="true">→</span></button>
           <button class="back" type="button" data-back>← Indietro</button>
         </div>
 
         <div class="step done" data-s="fine">
           <div class="ck" aria-hidden="true">✓</div>
-          <h3>Fatto. Ora la cerchiamo noi.</h3>
-          <p class="sub">Entro 24 ore ti chiama un consulente ekkecars.</p>
+          <h3>Chiamata prenotata</h3>
+          <p class="sub" id="when"></p>
+          <div class="vsl">Video di Beppe: cosa succede nella chiamata<br><small>da girare</small></div>
+          <p class="lbl next-t">Cosa succede adesso</p>
+          <ol class="next">
+            <li><b>Ricevi la conferma</b><span>Con giorno e ora della chiamata. Tieni il telefono a portata di mano.</span></li>
+            <li><b>Ti chiamiamo</b><span>Il consulente capisce con te che auto ti serve, il budget, la permuta e come pagarla.</span></li>
+            <li><b>Te la troviamo in 48 ore</b><span>La cerchiamo tra i nostri fornitori in tutta Europa e trattiamo noi il prezzo.</span></li>
+            <li><b>Decidi tu</b><span>Te la presentiamo in videochiamata. Se dici sì, in 20 giorni è sotto casa tua.</span></li>
+          </ol>
         </div>
 
       </form>
@@ -378,7 +413,7 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
 <section class="closing dark">
   <div class="wrap">
     <h2>Dicci che auto vuoi. <strong>Al resto pensiamo noi.</strong></h2>
-    <p>Entro 24 ore ti chiamiamo.</p>
+    <p>Scegli tu giorno e ora della chiamata.</p>
     <a class="btn" href="#richiesta">Trova la mia auto <span aria-hidden="true">→</span></a>
   </div>
 </section>
@@ -389,7 +424,7 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
 (function(){
   const form=document.getElementById('f');
   const steps=[...form.querySelectorAll('.step')];
-  const order=['contatti','auto','pagamento','permuta','permuta_dati','fine'];
+  const order=['contatti','auto','pagamento','permuta','permuta_dati','chiamata','fine'];
   const hist=[];
   const data={};
   const bar=document.getElementById('bar');
@@ -419,11 +454,28 @@ label.f input:focus,label.f textarea:focus{outline:2px solid var(--o);border-col
     }
     if(e.target.closest('[data-back]')){ const prev=hist.pop(); if(prev){ steps.forEach(s=>s.classList.toggle('on',s.dataset.s===prev)); bar.style.width=Math.round((order.indexOf(prev)+1)/order.length*100)+'%'; } }
   });
+  // prenotazione chiamata: prossimi 5 giorni lavorativi
+  const daysEl=document.getElementById('days'),slotsEl=document.getElementById('slots'),book=document.getElementById('book');
+  const times=['09:00','10:00','11:00','14:00','15:00','16:00','17:00','18:00'];
+  const fmt=(d,o)=>d.toLocaleDateString('it-CH',o);
+  const days=[];
+  for(let d=new Date(),i=0;days.length<5&&i<14;i++){d=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1);if(d.getDay()%6)days.push(d);}
+  daysEl.innerHTML=days.map((d,i)=>`<button type="button" class="day" data-i="${i}"><small>${fmt(d,{weekday:'short'})}</small><b>${d.getDate()}</b></button>`).join('');
+  slotsEl.innerHTML=times.map(t=>`<button type="button" class="slot">${t}</button>`).join('');
+  const pick=(el,sel)=>{el.parentElement.querySelectorAll(sel).forEach(b=>b.classList.remove('sel'));el.classList.add('sel');book.disabled=!(daysEl.querySelector('.sel')&&slotsEl.querySelector('.sel'));};
+  daysEl.addEventListener('click',e=>{const b=e.target.closest('.day');if(b)pick(b,'.day')});
+  slotsEl.addEventListener('click',e=>{const b=e.target.closest('.slot');if(b)pick(b,'.slot')});
+  book.addEventListener('click',()=>{
+    const d=days[daysEl.querySelector('.sel').dataset.i],t=slotsEl.querySelector('.sel').textContent;
+    data.call=fmt(d,{weekday:'long',day:'numeric',month:'long'})+' alle '+t;
+    document.getElementById('when').textContent='Ti chiamiamo '+data.call+'.';
+    show('fine');
+  });
   const photos=document.getElementById('photos');
   photos.addEventListener('change',()=>{
     const n=photos.files.length;
     document.getElementById('pcount').textContent=n?(' '+n+' foto pronte'):'';
-    document.getElementById('sendTrade').innerHTML=n?('Invia con '+n+' foto <span aria-hidden="true">→</span>'):'Invia, le foto non servono <span aria-hidden="true">→</span>';
+    document.getElementById('sendTrade').innerHTML=n?('Continua con '+n+' foto <span aria-hidden="true">→</span>'):'Continua, le foto non servono <span aria-hidden="true">→</span>';
   });
   function submit(){
     new FormData(form).forEach((v,k)=>{ if(!(v instanceof File)) data[k]=v; });

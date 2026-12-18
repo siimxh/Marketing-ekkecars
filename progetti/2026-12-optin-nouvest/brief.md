@@ -31,3 +31,8 @@ Feedback: testi troppo lunghi, landing troppo lunga e ripetitiva.
 - Tolte le sezioni "Perché succede", "Permuta / Leasing" e "Recensioni" (ripetevano hero, form e video).
 - Numeri da 4 a 3. Metodo, obiezione online e FAQ (da 5 a 3) ridotti a una riga per voce. Tolta la CTA a metà pagina.
 - Restano 7 blocchi: hero, form, numeri + video, metodo, obiezione online, FAQ, chiusura.
+
+## Terza revisione (18/12/2026)
+- Il modulo finisce con "Prenota la chiamata" (giorno e ora) e poi la pagina di grazie con lo spazio per il video di Beppe e i 4 passi dopo la prenotazione: conferma, chiamata, auto trovata in 48 ore, decidi tu (videochiamata, 20 giorni).
+- `pagina/artifact.html` è la versione per l'artefatto privato (https://claude.ai/artifact/4ZD1TJAsVYK3bu1DUeEHh7): logo incorporato, al posto della foto c'è una scheda "La tua richiesta" (esempio), perché l'artefatto non carica immagini da altri siti.
+- Il calendario è finto: va collegato al calendario vero (GoHighLevel).
